@@ -1,0 +1,58 @@
+---
+schema_version: 1
+id: TC-3533
+title: Device - Tests for attributes under General (Device Identity)
+product: Advanced Analytics
+feature: The Major Data Collections Device Events a.k.a Client Status Events
+component: unassigned
+owner: '@ns-qlo'
+priority: P3
+category:
+- functional
+test_layer: e2e
+automation_status: automated
+automation:
+  test_refs: []
+traceability:
+  covers:
+  - C48869446
+  jira: []
+---
+
+## Objective
+
+Device - Tests for attributes under General (Device Identity)
+
+## Preconditions
+
+- Ingest the event via the data-qe repo
+
+## Test Data
+
+```json
+{}
+```
+
+## Steps
+
+| # | Action | Expected |
+|---|---|---|
+| 1 | Navigate to the Looker | Make sure each of the dimensions has data and not query error |
+| 2 | Open the Explorer | — |
+| 3 | Go to Device/Client Status Event | — |
+| 4 | Check the device identity related dimensions: | — |
+| 5 | a. device_classification_status | — |
+| 6 | b. device_id | — |
+| 7 | c. device_make | — |
+| 8 | d. device_management_id | — |
+| 9 | e. device_model | — |
+| 10 | f. hostname | — |
+| 11 | Click Run | — |
+
+## Expected Results
+
+- Make sure each of the dimensions has data and not query error
+
+## Notes
+
+Migrated from TestRail C48869446. Source section: Looker functionality > Events > Data Collections > The Major Data Collections > Device Events a.k.a Client Status Events.

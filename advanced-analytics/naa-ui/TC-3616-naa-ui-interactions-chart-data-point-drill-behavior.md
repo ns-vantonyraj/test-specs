@@ -1,0 +1,49 @@
+---
+schema_version: 1
+id: TC-3616
+title: NAA UI interactions — chart data point drill behavior
+product: Advanced Analytics
+feature: NAA UI
+component: unassigned
+owner: '@ns-qlo'
+priority: P1
+category:
+- functional
+test_layer: e2e
+automation_status: automated
+automation:
+  test_refs: []
+traceability:
+  covers:
+  - C51096785
+  jira: []
+---
+
+## Objective
+
+NAA UI interactions — chart data point drill behavior
+
+## Preconditions
+
+- The target dashboard renders a chart tile with data in the embed.
+
+## Test Data
+
+```json
+{}
+```
+
+## Steps
+
+| # | Action | Expected |
+|---|---|---|
+| 1 | Open CISO Dashboard. | A drill modal opens, matching the pinned baseline from Looker 26.0.58. |
+| 2 | Click a chart data point. | — |
+
+## Expected Results
+
+- A drill modal opens, matching the pinned baseline from Looker 26.0.58.
+
+## Notes
+
+Migrated from TestRail C51096785. Source section: NAA UI.

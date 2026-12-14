@@ -1,0 +1,64 @@
+---
+schema_version: 1
+id: TC-1016
+title: Alerts - Dimensions under Anomaly Section
+product: Advanced Analytics
+feature: The Major Data Collections Alerts
+component: unassigned
+owner: '@ns-qlo'
+priority: P3
+category:
+- functional
+test_layer: e2e
+automation_status: automated
+automation:
+  test_refs: []
+traceability:
+  covers:
+  - C1502482
+  jira: []
+---
+
+## Objective
+
+Alerts - Dimensions under Anomaly Section
+
+## Preconditions
+
+- Ingest the event via the data-qe repo
+
+## Test Data
+
+```json
+{}
+```
+
+## Steps
+
+| # | Action | Expected |
+|---|---|---|
+| 1 | Navigate to the Looker | Make sure the each of the dimension has the data and no query error |
+| 2 | Open the Explorer | — |
+| 3 | Go to Alert Event | — |
+| 4 | Check the Anamoly related dimensions | — |
+| 5 | a. Anamoly Severity | — |
+| 6 | b. Anamoly Severity ID | — |
+| 7 | c. Anamoly Type | — |
+| 8 | d. Exfiltration - Download Application | — |
+| 9 | e. Proximity - Last Application | — |
+| 10 | f. Proximity - Last City | — |
+| 11 | g. Proximity - Last Country | — |
+| 12 | h. Proximity - Last Country Code | — |
+| 13 | i. Proximity - Last Device | — |
+| 14 | j. Proximity - Last Region | — |
+| 15 | k. Proximity - Last Timestamp | — |
+| 16 | l. Threshold | — |
+| 17 | m. Threshold Time | — |
+
+## Expected Results
+
+- Make sure the each of the dimension has the data and no query error
+
+## Notes
+
+Migrated from TestRail C1502482. Source section: Looker functionality > Events > Data Collections > The Major Data Collections > Alerts.

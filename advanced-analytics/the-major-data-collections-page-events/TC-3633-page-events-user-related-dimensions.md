@@ -1,0 +1,46 @@
+---
+schema_version: 1
+id: TC-3633
+title: Page events, User related dimensions
+product: Advanced Analytics
+feature: The Major Data Collections Page Events
+component: unassigned
+owner: '@ns-qlo'
+priority: P2
+category:
+- functional
+test_layer: e2e
+automation_status: automated
+automation:
+  test_refs: []
+traceability:
+  covers:
+  - C51318573
+  jira: []
+---
+
+## Objective
+
+Page events, User related dimensions
+
+## Preconditions
+
+_None recorded in TestRail._
+
+## Test Data
+
+```json
+{}
+```
+
+## Steps
+
+_No steps recorded in TestRail._
+
+## Expected Results
+
+_Derived from the steps above._
+
+## Notes
+
+Migrated from TestRail C51318573. Source section: Looker functionality > Events > Data Collections > The Major Data Collections > Page Events.

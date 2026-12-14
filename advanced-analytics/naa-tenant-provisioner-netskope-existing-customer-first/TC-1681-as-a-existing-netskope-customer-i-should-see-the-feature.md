@@ -1,0 +1,53 @@
+---
+schema_version: 1
+id: TC-1681
+title: As a existing Netskope Customer, I should see the feature flag table's feature flag enabled to
+  1 after provision when first purchase NAA
+product: Advanced Analytics
+feature: NAA Tenant Provisioner Netskope Existing Customer First Purchase NAA
+component: unassigned
+owner: '@ns-qlo'
+priority: P2
+category:
+- functional
+test_layer: api
+automation_status: automated
+automation:
+  test_refs: []
+traceability:
+  covers:
+  - C2456818
+  jira: []
+---
+
+## Objective
+
+As a existing Netskope Customer, I should see the feature flag table's feature flag enabled to 1 after provision when first purchase NAA
+
+## Preconditions
+
+- MP Provisioned
+- FF premium_reports_licensing_status = 1
+
+## Test Data
+
+```json
+{}
+```
+
+## Steps
+
+| # | Action | Expected |
+|---|---|---|
+| 1 | PUT /api/v1/tenants/{tenant_id}/features/raven with feature_flag="1" | — |
+| 2 | GET /api/v1/features/raven/tenants → verify tenant is in list (premium_report 2→1) | — |
+| 3 | GET /api/v1/provision/tenant → verify tenant is in list (UI enabled) | — |
+| 4 | Verify UI page -> Overview -> View: Advanced Analytics | — |
+
+## Expected Results
+
+_Derived from the steps above._
+
+## Notes
+
+Migrated from TestRail C2456818. Source section: NAA Tenant Provisioner > Netskope Existing Customer First Purchase NAA.

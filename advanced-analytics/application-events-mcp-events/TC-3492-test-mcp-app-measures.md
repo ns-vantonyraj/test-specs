@@ -1,0 +1,46 @@
+---
+schema_version: 1
+id: TC-3492
+title: test_mcp_app_measures
+product: Advanced Analytics
+feature: Application Events MCP Events
+component: unassigned
+owner: '@ns-qlo'
+priority: P2
+category:
+- functional
+test_layer: api
+automation_status: automated
+automation:
+  test_refs: []
+traceability:
+  covers:
+  - C48626158
+  jira: []
+---
+
+## Objective
+
+test_mcp_app_measures
+
+## Preconditions
+
+_None recorded in TestRail._
+
+## Test Data
+
+```json
+{}
+```
+
+## Steps
+
+_No steps recorded in TestRail._
+
+## Expected Results
+
+_Derived from the steps above._
+
+## Notes
+
+Migrated from TestRail C48626158. Source section: Looker functionality > Events > Data Collections > The Major Data Collections > Application Events > MCP Events.

@@ -1,0 +1,52 @@
+---
+schema_version: 1
+id: TC-1536
+title: App Events - Check app info sanctioned and app name match to the app info db
+product: Advanced Analytics
+feature: The Major Data Collections Application Events
+component: unassigned
+owner: '@ns-qlo'
+priority: P3
+category:
+- functional
+test_layer: api
+automation_status: automated
+automation:
+  test_refs: []
+traceability:
+  covers:
+  - C2298584
+  jira: []
+---
+
+## Objective
+
+App Events - Check app info sanctioned and app name match to the app info db
+
+## Preconditions
+
+- Generate the data with the app name does not match to the current app name e.g. (AWS Lambda)
+- Make sure app info pipeline works properly
+
+## Test Data
+
+```json
+{}
+```
+
+## Steps
+
+| # | Action | Expected |
+|---|---|---|
+| 1 | Check the BQ appinfo table fixed and current app name is not match | Looker Application Event App Name should match to the current app name of appinfo |
+| 2 | Check the  sanctioned eql to yes | sanctioned value = yes |
+| 3 | Looker query | — |
+
+## Expected Results
+
+- Looker Application Event App Name should match to the current app name of appinfo
+- sanctioned value = yes
+
+## Notes
+
+Migrated from TestRail C2298584. Source section: Looker functionality > Events > Data Collections > The Major Data Collections > Application Events.

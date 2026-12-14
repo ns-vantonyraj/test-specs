@@ -1,0 +1,46 @@
+---
+schema_version: 1
+id: TC-3658
+title: App Events  - Dimensions under User Section
+product: Advanced Analytics
+feature: The Major Data Collections Application Events
+component: unassigned
+owner: '@ns-qlo'
+priority: P2
+category:
+- functional
+test_layer: api
+automation_status: automated
+automation:
+  test_refs: []
+traceability:
+  covers:
+  - C51318606
+  jira: []
+---
+
+## Objective
+
+App Events  - Dimensions under User Section
+
+## Preconditions
+
+_None recorded in TestRail._
+
+## Test Data
+
+```json
+{}
+```
+
+## Steps
+
+_No steps recorded in TestRail._
+
+## Expected Results
+
+_Derived from the steps above._
+
+## Notes
+
+Migrated from TestRail C51318606. Source section: Looker functionality > Events > Data Collections > The Major Data Collections > Application Events.

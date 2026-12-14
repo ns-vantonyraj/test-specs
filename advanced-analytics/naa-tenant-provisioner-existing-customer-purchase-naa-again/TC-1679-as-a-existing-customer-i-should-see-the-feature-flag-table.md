@@ -1,0 +1,51 @@
+---
+schema_version: 1
+id: TC-1679
+title: As a existing customer, I should see the feature flag table's feature flag enabled to 1 after provision
+product: Advanced Analytics
+feature: NAA Tenant Provisioner Existing Customer Purchase NAA again
+component: unassigned
+owner: '@ns-qlo'
+priority: P2
+category:
+- functional
+test_layer: api
+automation_status: automated
+automation:
+  test_refs: []
+traceability:
+  covers:
+  - C2456816
+  jira: []
+---
+
+## Objective
+
+As a existing customer, I should see the feature flag table's feature flag enabled to 1 after provision
+
+## Preconditions
+
+_None recorded in TestRail._
+
+## Test Data
+
+```json
+{}
+```
+
+## Steps
+
+| # | Action | Expected |
+|---|---|---|
+| 1 | POST /api/v1/provision/tenant {tenant_id, mp_name} → expect 201 | — |
+| 2 | GET /api/v1/provision/tenant → verify tenant is in list | — |
+| 3 | (optional) S3 bucket check → verify bucket exists (skipped if no AWS creds) | — |
+| 4 | Trino query icebergnaa.information_schema.tables → verify all expected tables/views created | — |
+
+## Expected Results
+
+_Derived from the steps above._
+
+## Notes
+
+Migrated from TestRail C2456816. Source section: NAA Tenant Provisioner > Existing Customer Purchase NAA again.

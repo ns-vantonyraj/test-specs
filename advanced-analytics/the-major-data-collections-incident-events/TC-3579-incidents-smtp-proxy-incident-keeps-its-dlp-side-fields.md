@@ -1,0 +1,52 @@
+---
+schema_version: 1
+id: TC-3579
+title: Incidents - SMTP-proxy incident keeps its DLP-side fields in the Incidents view
+product: Advanced Analytics
+feature: The Major Data Collections Incident Events
+component: unassigned
+owner: '@ns-qlo'
+priority: P1
+category:
+- functional
+test_layer: api
+automation_status: automated
+automation:
+  test_refs: []
+traceability:
+  covers:
+  - C50116889
+  jira:
+  - id: ENG-1274618
+    type: plan
+  - id: DTE-9996
+    type: plan
+---
+
+## Objective
+
+Incidents - SMTP-proxy incident keeps its DLP-side fields in the Incidents view
+
+## Preconditions
+
+- The ENG-1274618 fixture pair (data/raven-incident-dlp-sourcecode-events.json) is ingested in setup_class of raven_incidents_tests.py under a unique sentinel user (raven_incident_src__@netskope.com) via gRPC service-dlp-incident: event A dlp_incident_id=2420054891979114994 carries array-shaped dlp_data_identifiers (content-inspection DLP-SourceCode profile; rides raw_json_data because the proto DlpRulesEntry.dlp_data_identifiers Struct cannot carry a top-level array); event B dlp_incident_id=2420054891979114995 carries the map-shaped control on the typed proto dlp_match_info field.
+- Both events carry scope-neutral values otherwise, and the pair-ingestion gate (incidents.user = sentinel over 90 minutes) must pass first, proving the batch reached NAA BigQuery.
+- The stack's incident pipeline must have the data-eng PR 1645 fix (DlpDataIdentifiersDeserializer) deployed; pre-fix, the array-shaped event aborts the IncidentFeatureFetcher batch write and neither event lands.
+
+## Test Data
+
+```json
+{}
+```
+
+## Steps
+
+_No steps recorded in TestRail._
+
+## Expected Results
+
+_Derived from the steps above._
+
+## Notes
+
+Migrated from TestRail C50116889. Source section: Looker functionality > Events > Data Collections > The Major Data Collections > Incident Events.

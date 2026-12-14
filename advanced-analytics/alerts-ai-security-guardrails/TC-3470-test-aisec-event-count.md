@@ -1,0 +1,46 @@
+---
+schema_version: 1
+id: TC-3470
+title: Test aisec_event count
+product: Advanced Analytics
+feature: Alerts AI Security Guardrails
+component: unassigned
+owner: '@ns-qlo'
+priority: P2
+category:
+- functional
+test_layer: api
+automation_status: automated
+automation:
+  test_refs: []
+traceability:
+  covers:
+  - C48354356
+  jira: []
+---
+
+## Objective
+
+Test aisec_event count
+
+## Preconditions
+
+_None recorded in TestRail._
+
+## Test Data
+
+```json
+{}
+```
+
+## Steps
+
+_No steps recorded in TestRail._
+
+## Expected Results
+
+_Derived from the steps above._
+
+## Notes
+
+Migrated from TestRail C48354356. Source section: Looker functionality > Events > Data Collections > The Major Data Collections > Alerts > AI Security Guardrails.

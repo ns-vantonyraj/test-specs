@@ -1,0 +1,53 @@
+---
+schema_version: 1
+id: TC-3889
+title: mp_name verbatim storage - unknown MP name (DTE-10477)
+product: Advanced Analytics
+feature: NAA Tenant Provisioner
+component: unassigned
+owner: '@ns-qlo'
+priority: P1
+category:
+- functional
+test_layer: api
+automation_status: automated
+automation:
+  test_refs: []
+traceability:
+  covers:
+  - C51596477
+  jira: []
+---
+
+## Objective
+
+mp_name verbatim storage - unknown MP name (DTE-10477)
+
+## Preconditions
+
+- STG01 stack. Dedicated tenant 118080 exists but is NOT provisioned. NAA Provisioner API reachable; provisioner password from vault raven/provisioner.
+
+## Test Data
+
+```json
+{}
+```
+
+## Steps
+
+| # | Action | Expected |
+|---|---|---|
+| 1 | If tenant 118080 is already provisioned, DELETE /provision/tenant (deprovision) and wait for propagation. | POST returns 201 (unknown MP name is not validated or rejected - locked in as observed behavior). The Iceberg tracking row exists and mp_name reads back EXACTLY as POSTed. Cleanup DELETE leaves the tenant deprovisioned. |
+| 2 | Verify via Trino that ns_tenant_account_provisioned has NO row for tenant 118080. | — |
+| 3 | POST /provision/tenant with payload {"tenant_id": "118080", "mp_name": "<pop_name>-nonexistent"} (unknown MP name). | — |
+| 4 | GET /provision/tenant and confirm 118080 is in the provisioned list. | — |
+| 5 | Via Trino, SELECT mp_name FROM ns_tenant_account_provisioned WHERE ns_tenant_id = 118080. | — |
+| 6 | DELETE /provision/tenant (cleanup) and re-assert 118080 is absent from the provisioned list. | — |
+
+## Expected Results
+
+- POST returns 201 (unknown MP name is not validated or rejected - locked in as observed behavior). The Iceberg tracking row exists and mp_name reads back EXACTLY as POSTed. Cleanup DELETE leaves the tenant deprovisioned.
+
+## Notes
+
+Migrated from TestRail C51596477. Source section: NAA Tenant Provisioner.

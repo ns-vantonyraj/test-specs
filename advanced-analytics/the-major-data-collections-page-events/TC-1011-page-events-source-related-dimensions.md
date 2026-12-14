@@ -1,0 +1,60 @@
+---
+schema_version: 1
+id: TC-1011
+title: Page events - Source related Dimensions
+product: Advanced Analytics
+feature: The Major Data Collections Page Events
+component: unassigned
+owner: '@ns-qlo'
+priority: P3
+category:
+- functional
+test_layer: e2e
+automation_status: automated
+automation:
+  test_refs: []
+traceability:
+  covers:
+  - C1502477
+  jira: []
+---
+
+## Objective
+
+Page events - Source related Dimensions
+
+## Preconditions
+
+- 1. Ingest the test event via the data-qe
+- 2. Use the default filter
+
+## Test Data
+
+```json
+{}
+```
+
+## Steps
+
+| # | Action | Expected |
+|---|---|---|
+| 1 | Navigate to the Looker | 1. There is no Looker ML Query Error |
+| 2 | Open the Explorer | 2. Each of the dimension should have the data. |
+| 3 | Go to Page Event | — |
+| 4 | Check the Source related dimensions | — |
+| 5 | a. Source City | — |
+| 6 | b. Source Country | — |
+| 7 | c. Source Country Code | — |
+| 8 | d. Source IP | — |
+| 9 | e Source Location | — |
+| 10 | f. Source region / State | — |
+| 11 | g. Source Zipcode | — |
+
+## Expected Results
+
+- 1. There is no Looker ML Query Error
+- 2. Each of the dimension should have the data.
+
+## Notes
+
+Migrated from TestRail C1502477. Source section: Looker functionality > Events > Data Collections > The Major Data Collections > Page Events.

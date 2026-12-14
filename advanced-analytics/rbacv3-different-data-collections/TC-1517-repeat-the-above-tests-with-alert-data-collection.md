@@ -1,0 +1,48 @@
+---
+schema_version: 1
+id: TC-1517
+title: Repeat the above tests with Alert data collection
+product: Advanced Analytics
+feature: RBACv3 Different Data collections
+component: unassigned
+owner: '@ns-qlo'
+priority: P3
+category:
+- functional
+test_layer: api
+automation_status: automated
+automation:
+  test_refs: []
+traceability:
+  covers:
+  - C2197982
+  jira: []
+---
+
+## Objective
+
+Repeat the above tests with Alert data collection
+
+## Preconditions
+
+_None recorded in TestRail._
+
+## Test Data
+
+```json
+{}
+```
+
+## Steps
+
+| # | Action | Expected |
+|---|---|---|
+| 1 | — | All the above tests should pass |
+
+## Expected Results
+
+- All the above tests should pass
+
+## Notes
+
+Migrated from TestRail C2197982. Source section: Looker functionality > System & Integration Testing > RBACv3 > Different Data collections.

@@ -1,0 +1,51 @@
+---
+schema_version: 1
+id: TC-1683
+title: As a user, I should see tenant table schema expected created.
+product: Advanced Analytics
+feature: Deprecated
+component: unassigned
+owner: '@ns-qlo'
+priority: P2
+category:
+- functional
+test_layer: api
+automation_status: manual-backlog
+automation:
+  test_refs: []
+traceability:
+  covers:
+  - C2456820
+  jira: []
+---
+
+## Objective
+
+As a user, I should see tenant table schema expected created.
+
+## Preconditions
+
+_None recorded in TestRail._
+
+## Test Data
+
+```json
+{}
+```
+
+## Steps
+
+| # | Action | Expected |
+|---|---|---|
+| 1 | Provision the tenant with NAA feature. | — |
+| 2 | 2-a. For GCP, access the BigQuery and check for tenant tables | — |
+| 3 | 2-b. For AWS, access the Athena Query and check for tenant tables | — |
+| 4 | Access Looker, then go to SQLRunnuer and check for tenant tables. | — |
+
+## Expected Results
+
+_Derived from the steps above._
+
+## Notes
+
+Migrated from TestRail C2456820. Source section: Deprecated.

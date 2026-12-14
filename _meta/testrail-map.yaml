@@ -1,0 +1,45 @@
+# TestRail project 17 field map.
+#
+# Sources: data_qe/testrail_sync/testrail-fields.project17.json and the
+# 2026-12-01 coverage run. Option sets are PER PROJECT — call get_case_fields
+# and re-derive this file before pointing at any project other than 17.
+
+host: "https://netskope.testrail.net"
+project: 17
+
+fields:
+  automation_type: custom_automation_type
+  automatable: custom_automatable
+  automated: custom_automated
+  deprecated: custom_deprecatedtestcase
+  jira_escalated: custom_hack_jira_escalated
+  test_categories: custom_hack_test_categories
+  ui_case: custom_ui_case
+  appliance_support: custom_appliance_support
+
+# custom_automation_type option id -> label, as observed on 2026-12-01.
+automation_type_options:
+  "0": pylark
+  "2": jsLark
+  "6": "Not Defined"
+  "10": Pytest
+
+# Labels that count as automated. Everything else (unset, "Not Defined") is not.
+automated_labels:
+  - pylark
+  - jsLark
+  - Pytest
+
+flags:
+  # custom_automatable / custom_automated are required dropdowns, 0=No 1=Yes.
+  # Both required means a value outside {0,1} is a data defect, never a bucket:
+  # report it rather than letting it fall silently between manual and gap.
+  type: dropdown
+  required: true
+  values:
+    0: "No"
+    1: "Yes"
+
+# Verification aid, not a binding: this is the flag a test last pushed, not a
+# statement about current code. Corroborate against code bindings before use.
+trust: "hypothesis"

@@ -1,0 +1,52 @@
+---
+schema_version: 1
+id: TC-1677
+title: As a user, I should see the Tenant table status enable to 1 updated after new netskope customer
+  onboard
+product: Advanced Analytics
+feature: NAA Tenant Provisioner New Customer Onboarding (Not Enabled the NAA)
+component: unassigned
+owner: '@ns-qlo'
+priority: P2
+category:
+- functional
+test_layer: api
+automation_status: automated
+automation:
+  test_refs: []
+traceability:
+  covers:
+  - C2456811
+  jira: []
+---
+
+## Objective
+
+As a user, I should see the Tenant table status enable to 1 updated after new netskope customer onboard
+
+## Preconditions
+
+_None recorded in TestRail._
+
+## Test Data
+
+```json
+{}
+```
+
+## Steps
+
+| # | Action | Expected |
+|---|---|---|
+| 1 | POST /api/v1/provision/tenant {tenant_id, mp_name} → expect 201 | — |
+| 2 | GET /api/v1/provision/tenant → verify tenant is in list | — |
+| 3 | (optional) S3 bucket check → verify bucket exists (skipped if no AWS creds) | — |
+| 4 | Trino query icebergnaa.information_schema.tables → verify all expected tables/views created | — |
+
+## Expected Results
+
+_Derived from the steps above._
+
+## Notes
+
+Migrated from TestRail C2456811. Source section: NAA Tenant Provisioner > New Customer Onboarding (Not Enabled the NAA).

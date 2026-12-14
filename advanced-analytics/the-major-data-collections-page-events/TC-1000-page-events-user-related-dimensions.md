@@ -1,0 +1,66 @@
+---
+schema_version: 1
+id: TC-1000
+title: Page events, User related dimensions
+product: Advanced Analytics
+feature: The Major Data Collections Page Events
+component: unassigned
+owner: '@ns-qlo'
+priority: P3
+category:
+- functional
+test_layer: e2e
+automation_status: automated
+automation:
+  test_refs: []
+traceability:
+  covers:
+  - C1502464
+  jira: []
+---
+
+## Objective
+
+Page events, User related dimensions
+
+## Preconditions
+
+- Ingest the event via the data-qe repo
+
+## Test Data
+
+```json
+{}
+```
+
+## Steps
+
+| # | Action | Expected |
+|---|---|---|
+| 1 | Navigate to the Looker | Make sure the each of the dimension has the data and not query error |
+| 2 | Open the Explorer | — |
+| 3 | Go to Page Event | — |
+| 4 | Check the User related dimensions | — |
+| 5 | a. Browser | — |
+| 6 | b. Browser Version | — |
+| 7 | c. Device Type | — |
+| 8 | d. Hostname | — |
+| 9 | e. Organization Unit | — |
+| 10 | f. Organization Unit Level 1 | — |
+| 11 | g. Organization Unit Level 2 | — |
+| 12 | h. Organization Unit Level 3 | — |
+| 13 | i. Organization Unit Level 4 | — |
+| 14 | j. OS | — |
+| 15 | k. OS Version | — |
+| 16 | l. User | — |
+| 17 | m. User Agent | — |
+| 18 | n. User Group | — |
+| 19 | o. User IP | — |
+
+## Expected Results
+
+- Make sure the each of the dimension has the data and not query error
+
+## Notes
+
+Migrated from TestRail C1502464. Source section: Looker functionality > Events > Data Collections > The Major Data Collections > Page Events.

@@ -1,0 +1,43 @@
+# Product -> spec folder, owner, TC id range, and the TestRail suites it owns.
+#
+# PROVISIONAL. The suite mapping below is inferred from the 2026-12-01 coverage
+# report (project 17 "Data"). Suite -> product is the human worksheet from the
+# plan (section 10.4): confirm each line with the owning team before the M1
+# import of suite 929.
+#
+# id_range is per product and must not overlap across products. Ranges are wide
+# on purpose — exhausting one is a design smell, not a capacity problem.
+# Suite 73472 "Log Streaming (DEPRECATED)" is deliberately absent.
+
+products:
+  advanced-analytics:
+    display_name: "Advanced Analytics"
+    owner: "@ns-qlo"
+    id_range: [1000, 9999]
+    testrail:
+      project: 17
+      suites: [929]
+
+  data-dem:
+    display_name: "Data DEM"
+    owner: "@ns-qlo"
+    id_range: [10000, 19999]
+    testrail:
+      project: 17
+      suites: [827, 4175, 83251]
+
+  skopeit:
+    display_name: "SkopeIT"
+    owner: "@ns-qlo"
+    id_range: [20000, 29999]
+    testrail:
+      project: 17
+      suites: [821, 828, 884, 91094]
+
+  data-platform:
+    display_name: "Data Platform"
+    owner: "@ns-qlo"
+    id_range: [30000, 39999]
+    testrail:
+      project: 17
+      suites: [792, 826, 833, 871, 880, 969, 3040, 3045, 3560, 3640, 91053, 87538]

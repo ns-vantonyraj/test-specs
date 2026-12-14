@@ -1,0 +1,56 @@
+---
+schema_version: 1
+id: TC-1545
+title: 'App Events - #Instances'
+product: Advanced Analytics
+feature: The Major Data Collections Application Events
+component: unassigned
+owner: '@ns-qlo'
+priority: P3
+category:
+- functional
+test_layer: e2e
+automation_status: automated
+automation:
+  test_refs: []
+traceability:
+  covers:
+  - C2364071
+  jira: []
+---
+
+## Objective
+
+App Events - #Instances
+
+## Preconditions
+
+- Ingest the test event via the data-qe
+- Use the default filter
+
+## Test Data
+
+```json
+{}
+```
+
+## Steps
+
+| # | Action | Expected |
+|---|---|---|
+| 1 | Navigate to the Looker | There is no Looker ML Query Error |
+| 2 | Open the Explorer | Each of the dimension and measures should have the data. |
+| 3 | Go to Application Event | — |
+| 4 | Check the Instance measures | — |
+| 5 | a. Select Application Instance ID dimension | — |
+| 6 | b. Select #Instances | — |
+| 7 | Click Run | — |
+
+## Expected Results
+
+- There is no Looker ML Query Error
+- Each of the dimension and measures should have the data.
+
+## Notes
+
+Migrated from TestRail C2364071. Source section: Looker functionality > Events > Data Collections > The Major Data Collections > Application Events.

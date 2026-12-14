@@ -1,0 +1,55 @@
+---
+schema_version: 1
+id: TC-1015
+title: Alerts - Dimensions under Alert Section
+product: Advanced Analytics
+feature: The Major Data Collections Alerts
+component: unassigned
+owner: '@ns-qlo'
+priority: P3
+category:
+- functional
+test_layer: e2e
+automation_status: automated
+automation:
+  test_refs: []
+traceability:
+  covers:
+  - C1502481
+  jira: []
+---
+
+## Objective
+
+Alerts - Dimensions under Alert Section
+
+## Preconditions
+
+- Ingest the event via the data-qe repo
+
+## Test Data
+
+```json
+{}
+```
+
+## Steps
+
+| # | Action | Expected |
+|---|---|---|
+| 1 | Navigate to the Looker | Make sure the each of the dimension has the data and no query error |
+| 2 | Open the Explorer | — |
+| 3 | Go to Alert Event | — |
+| 4 | Check the Alert related dimensions | — |
+| 5 | a. Alert Name | — |
+| 6 | b. Alert Type | — |
+| 7 | c. Justification Reason | — |
+| 8 | d. Justification Type | — |
+
+## Expected Results
+
+- Make sure the each of the dimension has the data and no query error
+
+## Notes
+
+Migrated from TestRail C1502481. Source section: Looker functionality > Events > Data Collections > The Major Data Collections > Alerts.

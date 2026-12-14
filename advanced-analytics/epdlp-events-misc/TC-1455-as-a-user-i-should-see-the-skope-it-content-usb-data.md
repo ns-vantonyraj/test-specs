@@ -1,0 +1,47 @@
+---
+schema_version: 1
+id: TC-1455
+title: As a user, I should see the Skope IT Content USB data display same as looker
+product: Advanced Analytics
+feature: EPDLP Events MISC
+component: unassigned
+owner: '@ns-qlo'
+priority: P3
+category:
+- functional
+test_layer: api
+automation_status: automated
+automation:
+  test_refs: []
+traceability:
+  covers:
+  - C2157098
+  jira: []
+---
+
+## Objective
+
+As a user, I should see the Skope IT Content USB data display same as looker
+
+## Preconditions
+
+- Simulate the EPDLP data. Compare with USB/Printer Control data
+- https://docs.google.com/spreadsheets/d/1n8YwwqQ2jwggbtmPptibJdkwLvECqzTxlWELPCmjias/edit?gid=1848614994#gid=1848614994
+
+## Test Data
+
+```json
+{}
+```
+
+## Steps
+
+_No steps recorded in TestRail._
+
+## Expected Results
+
+_Derived from the steps above._
+
+## Notes
+
+Migrated from TestRail C2157098. Source section: Looker functionality > Events > Data Collections > The Major Data Collections > EPDLP Events > MISC.

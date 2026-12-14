@@ -1,0 +1,57 @@
+---
+schema_version: 1
+id: TC-3543
+title: SKU Deletion Retention - aig (AIG, 30d) DAG deletes backdated row, preserves control row
+product: Advanced Analytics
+feature: Data Pipeline SKU Retention
+component: unassigned
+owner: '@ns-qlo'
+priority: P3
+category:
+- functional
+test_layer: api
+automation_status: automated
+automation:
+  test_refs: []
+traceability:
+  covers:
+  - C49033460
+  jira:
+  - id: ENG-1011290
+    type: plan
+---
+
+## Objective
+
+SKU Deletion Retention - aig (AIG, 30d) DAG deletes backdated row, preserves control row
+
+## Preconditions
+
+- Test runs only on STG01 (module-level guard).
+- Tenant has an AIG retention row in ns_qe_common.retention_tenant_event_limit (verified by setup_class preflight). Failure here is fail-fast before any OTLP send.
+- mp Event Forwarder gRPC endpoint reachable on --ef_host (mpeventforwarder), default port 50051; resolves via stack.host('mpeventforwarder') if --ef_host is not given.
+- icebergnaa.<dataset>.aig exists for the tenant.
+- DAG filter is DATE(x_cs_timestamp) < cutoff only — there is NO ns_creation_timestamp clause for aig, so producer-side backdate via AIGTransactionGeneratorV2(start_time=...) is sufficient (no manual UPDATE needed).
+
+## Test Data
+
+```json
+{}
+```
+
+## Steps
+
+| # | Action | Expected |
+|---|---|---|
+| 1 | Step 1: Ingest two events, one within data retention date, one without. | The event within data retention date should persist while the other one should be removed by the sku_delete_tenant_data AWS DAG job |
+| 2 | Step 2. Both rows visible in icebergnaa.<dataset>.aig under sentinel x_aig_gateway_id (count=2 within 30 polls of 60s). | — |
+| 3 | Step 3: control row shows x_cs_timestamp = now; backdated row shows x_cs_timestamp ~50d in the past — confirms the OTLP gRPC path did not rewrite the producer-side timestamp. | — |
+| 4 | Step 4. Validate both events after the DAG job's execution | — |
+
+## Expected Results
+
+- The event within data retention date should persist while the other one should be removed by the sku_delete_tenant_data AWS DAG job
+
+## Notes
+
+Migrated from TestRail C49033460. Source section: Data Pipeline > SKU Retention.

@@ -1,0 +1,56 @@
+---
+schema_version: 1
+id: TC-1036
+title: App Events - Dimensions under Alert Section
+product: Advanced Analytics
+feature: The Major Data Collections Application Events
+component: unassigned
+owner: '@ns-qlo'
+priority: P3
+category:
+- functional
+test_layer: e2e
+automation_status: automated
+automation:
+  test_refs: []
+traceability:
+  covers:
+  - C1502505
+  jira: []
+---
+
+## Objective
+
+App Events - Dimensions under Alert Section
+
+## Preconditions
+
+- Ingest the event via the data-qe repo
+
+## Test Data
+
+```json
+{}
+```
+
+## Steps
+
+| # | Action | Expected |
+|---|---|---|
+| 1 | Navigate to the Looker | Make sure the each of the dimension has the data and no query error |
+| 2 | Open the Explorer | — |
+| 3 | Go to App Event | — |
+| 4 | Check the User related dimensions | — |
+| 5 | a. Alert (Yes/No) | — |
+| 6 | b. Alert Name | — |
+| 7 | c. Alert Type | — |
+| 8 | d. Justification Reason | — |
+| 9 | e. Justification Type | — |
+
+## Expected Results
+
+- Make sure the each of the dimension has the data and no query error
+
+## Notes
+
+Migrated from TestRail C1502505. Source section: Looker functionality > Events > Data Collections > The Major Data Collections > Application Events.

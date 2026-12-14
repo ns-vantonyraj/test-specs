@@ -1,0 +1,57 @@
+---
+schema_version: 1
+id: TC-3541
+title: SKU Deletion Retention - dlp_incident_new (INCIDENT, 180d) DAG deletes backdated row, preserves
+  control row
+product: Advanced Analytics
+feature: Data Pipeline SKU Retention
+component: unassigned
+owner: '@ns-qlo'
+priority: P3
+category:
+- functional
+test_layer: api
+automation_status: automated
+automation:
+  test_refs: []
+traceability:
+  covers:
+  - C49033458
+  jira:
+  - id: ENG-1011290
+    type: plan
+---
+
+## Objective
+
+SKU Deletion Retention - dlp_incident_new (INCIDENT, 180d) DAG deletes backdated row, preserves control row
+
+## Preconditions
+
+- Test runs only on STG01 (module-level guard).
+- Tenant has an INCIDENT retention row in ns_qe_common.retention_tenant_event_limit (verified by setup_class preflight via _get_tenant_retention_days). If absent, the test fails fast before sending events because the DAG silently skips unconfigured (tenant, event_type) pairs.
+- Kafka 'incidents' topic is reachable from the test runner.
+- icebergnaa.<dataset>.dlp_incident_new exists for the tenant.
+
+## Test Data
+
+```json
+{}
+```
+
+## Steps
+
+| # | Action | Expected |
+|---|---|---|
+| 1 | Step 1: Ingest two events, one within data retention date, one without. | The event within data retention date should persist while the other one should be removed by the sku_delete_tenant_data AWS DAG job |
+| 2 | Step 2. Both rows are visible in icebergnaa.<dataset>.dlp_incident_new under sentinel to_user (count=2 within 30 polls of 60s). | — |
+| 3 | Step 3: backdated_remaining = 0 (200d-old row deleted by DAG). | — |
+| 4 | Step 4: control_remaining = 1 (same-day row preserved).Failure modes that point at the DAG (not the test): backdated_remaining > 0 means the DAG missed the deletion or the row's timestamp wasn't backdated correctly; control_remaining = 0 means the DAG over-deleted same-day data. | — |
+
+## Expected Results
+
+- The event within data retention date should persist while the other one should be removed by the sku_delete_tenant_data AWS DAG job
+
+## Notes
+
+Migrated from TestRail C49033458. Source section: Data Pipeline > SKU Retention.

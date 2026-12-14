@@ -1,0 +1,46 @@
+---
+schema_version: 1
+id: TC-3724
+title: Attributes under Destination Section
+product: Advanced Analytics
+feature: The Major Data Collections Cloud Firewall events a.k.a CFW events
+component: unassigned
+owner: '@ns-qlo'
+priority: P1
+category:
+- functional
+test_layer: api
+automation_status: automated
+automation:
+  test_refs: []
+traceability:
+  covers:
+  - C51318748
+  jira: []
+---
+
+## Objective
+
+Attributes under Destination Section
+
+## Preconditions
+
+_None recorded in TestRail._
+
+## Test Data
+
+```json
+{}
+```
+
+## Steps
+
+_No steps recorded in TestRail._
+
+## Expected Results
+
+_Derived from the steps above._
+
+## Notes
+
+Migrated from TestRail C51318748. Source section: Looker functionality > Events > Data Collections > The Major Data Collections > Cloud Firewall events a.k.a CFW events.

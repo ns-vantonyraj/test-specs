@@ -1,0 +1,47 @@
+---
+schema_version: 1
+id: TC-3476
+title: As a User, I should see the Alert File Name and Alert File Paths Populate when use destination_file_name
+  / destination_file_path
+product: Advanced Analytics
+feature: The Major Data Collections Alerts
+component: unassigned
+owner: '@ns-qlo'
+priority: P1
+category:
+- functional
+test_layer: api
+automation_status: automated
+automation:
+  test_refs: []
+traceability:
+  covers:
+  - C48611337
+  jira: []
+---
+
+## Objective
+
+As a User, I should see the Alert File Name and Alert File Paths Populate when use destination_file_name / destination_file_path
+
+## Preconditions
+
+_None recorded in TestRail._
+
+## Test Data
+
+```json
+{}
+```
+
+## Steps
+
+_No steps recorded in TestRail._
+
+## Expected Results
+
+_Derived from the steps above._
+
+## Notes
+
+Migrated from TestRail C48611337. Source section: Looker functionality > Events > Data Collections > The Major Data Collections > Alerts.

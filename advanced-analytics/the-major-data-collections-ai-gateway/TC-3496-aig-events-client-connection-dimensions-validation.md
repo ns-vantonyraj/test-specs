@@ -1,0 +1,58 @@
+---
+schema_version: 1
+id: TC-3496
+title: AIG Events - Client Connection Dimensions Validation
+product: Advanced Analytics
+feature: The Major Data Collections AI Gateway
+component: unassigned
+owner: '@ns-qlo'
+priority: P1
+category:
+- functional
+test_layer: api
+automation_status: automated
+automation:
+  test_refs: []
+traceability:
+  covers:
+  - C48664437
+  jira: []
+---
+
+## Objective
+
+AIG Events - Client Connection Dimensions Validation
+
+## Preconditions
+
+_None recorded in TestRail._
+
+## Test Data
+
+```json
+{}
+```
+
+## Steps
+
+| # | Action | Expected |
+|---|---|---|
+| 1 | Generate AIG v2 transaction event with client connection attributes (x_cs_dst_ip, x_cs_dst_port, x_cs_src_ip, x_cs_src_port, cs_host, x_cs_uri_path, cs_uri_port, cs_uri_query, cs_uri_scheme, cs_method, x_cs_http_version, x_cs_ai_prompt, x_cs_ai_model, sc_status, x_cs_url) | All client connection attributes match between ingested event and Looker query results: |
+| 2 | Send event via EventForwarder gRPC OTLP to target environment | - x_cs_dst_ip, x_cs_dst_port, x_cs_src_ip, x_cs_src_port |
+| 3 | Wait for event to appear in Trino/Iceberg tables | - cs_host, x_cs_uri_path, cs_uri_port, cs_uri_query, cs_uri_scheme |
+| 4 | Query Looker API for the event using transaction_id and gateway_id filters | - cs_method, x_cs_http_version |
+| 5 | Extract client connection dimension fields from query results | - x_cs_ai_prompt, x_cs_ai_model |
+| 6 | Compare actual Looker results with expected event data | - sc_status, x_cs_url |
+
+## Expected Results
+
+- All client connection attributes match between ingested event and Looker query results:
+- - x_cs_dst_ip, x_cs_dst_port, x_cs_src_ip, x_cs_src_port
+- - cs_host, x_cs_uri_path, cs_uri_port, cs_uri_query, cs_uri_scheme
+- - cs_method, x_cs_http_version
+- - x_cs_ai_prompt, x_cs_ai_model
+- - sc_status, x_cs_url
+
+## Notes
+
+Migrated from TestRail C48664437. Source section: Looker functionality > Events > Data Collections > The Major Data Collections > AI Gateway.

@@ -1,0 +1,55 @@
+---
+schema_version: 1
+id: TC-1454
+title: Page events - the sum_total_bytes should not return limited count
+product: Advanced Analytics
+feature: The Major Data Collections Page Events
+component: unassigned
+owner: '@ns-qlo'
+priority: P2
+category:
+- functional
+test_layer: e2e
+automation_status: automated
+automation:
+  test_refs: []
+traceability:
+  covers:
+  - C2155416
+  jira: []
+---
+
+## Objective
+
+Page events - the sum_total_bytes should not return limited count
+
+## Preconditions
+
+- Ingest the test event via the data-qe
+- Use the default filter
+
+## Test Data
+
+```json
+{}
+```
+
+## Steps
+
+| # | Action | Expected |
+|---|---|---|
+| 1 | Navigate to the Looker | The Sum - Total Bytes = Bytes Downloaded + Sum - Bytes Uploaded |
+| 2 | Open the Explorer | No Looker Query fails |
+| 3 | Go to Page Event | — |
+| 4 | Check the sum_total_bytes measures | — |
+| 5 | a. Select Sum - Bytes Downloaded / Sum - Bytes Uploaded / Sum - Total Bytes | — |
+| 6 | Click Run | — |
+
+## Expected Results
+
+- The Sum - Total Bytes = Bytes Downloaded + Sum - Bytes Uploaded
+- No Looker Query fails
+
+## Notes
+
+Migrated from TestRail C2155416. Source section: Looker functionality > Events > Data Collections > The Major Data Collections > Page Events.

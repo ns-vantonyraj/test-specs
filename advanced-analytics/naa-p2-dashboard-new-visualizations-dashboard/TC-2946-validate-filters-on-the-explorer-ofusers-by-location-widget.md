@@ -1,0 +1,53 @@
+---
+schema_version: 1
+id: TC-2946
+title: Validate Filters on the explorer ofUsers by Location Widget
+product: Advanced Analytics
+feature: NAA P2 Dashboard New Visualizations Dashboard
+component: unassigned
+owner: '@ns-qlo'
+priority: P1
+category:
+- functional
+test_layer: e2e
+automation_status: manual-backlog
+automation:
+  test_refs: []
+traceability:
+  covers:
+  - C2463995
+  jira: []
+---
+
+## Objective
+
+Validate Filters on the explorer ofUsers by Location Widget
+
+## Preconditions
+
+- Data should be populated in the widgets
+
+## Test Data
+
+```json
+{}
+```
+
+## Steps
+
+| # | Action | Expected |
+|---|---|---|
+| 1 | Go to Explorer | Widget data should show : |
+| 2 | Update the values on the filter: | Dimensions - Page Events Source Location, Page Events Source City |
+| 3 | Page Events Source City | Measures - Page Events #Event,Page Events #Users,Page Events #Applications |
+| 4 | Page Events Event Date | — |
+
+## Expected Results
+
+- Widget data should show :
+- Dimensions - Page Events Source Location, Page Events Source City
+- Measures - Page Events #Event,Page Events #Users,Page Events #Applications
+
+## Notes
+
+Migrated from TestRail C2463995. Source section: Looker functionality > Dashboard (Netskope Lib) > NAA P2 Dashboard > New Visualizations Dashboard.

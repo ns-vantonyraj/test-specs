@@ -1,0 +1,69 @@
+---
+schema_version: 1
+id: TC-1037
+title: App Events - Dimensions under Application Section
+product: Advanced Analytics
+feature: The Major Data Collections Application Events
+component: unassigned
+owner: '@ns-qlo'
+priority: P3
+category:
+- functional
+test_layer: e2e
+automation_status: automated
+automation:
+  test_refs: []
+traceability:
+  covers:
+  - C1502507
+  jira: []
+---
+
+## Objective
+
+App Events - Dimensions under Application Section
+
+## Preconditions
+
+- Ingest the event via the data-qe repo
+
+## Test Data
+
+```json
+{}
+```
+
+## Steps
+
+| # | Action | Expected |
+|---|---|---|
+| 1 | Navigate to the Looker | Make sure the each of the dimension has the data and no query error |
+| 2 | Open the Explorer | — |
+| 3 | Go to App Event | — |
+| 4 | Check the Application related dimensions | — |
+| 5 | a. App Suite | — |
+| 6 | b. Application | — |
+| 7 | c. Application Company Name | — |
+| 8 | d. Application Fixed Name | — |
+| 9 | e. Application ID | — |
+| 10 | f. Application Instance ID | — |
+| 11 | g. Application Instance Name | — |
+| 12 | h. Application Instance Type | — |
+| 13 | i. Application Session Id | — |
+| 14 | j. Category | — |
+| 15 | k. CCI | — |
+| 16 | l. CCL | — |
+| 17 | m. Instance Tags | — |
+| 18 | n. Other Category | — |
+| 19 | o. Referer | — |
+| 20 | p. Site | — |
+| 21 | q. Telemetry App | — |
+| 22 | r. URL | — |
+
+## Expected Results
+
+- Make sure the each of the dimension has the data and no query error
+
+## Notes
+
+Migrated from TestRail C1502507. Source section: Looker functionality > Events > Data Collections > The Major Data Collections > Application Events.

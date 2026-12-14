@@ -1,0 +1,46 @@
+---
+schema_version: 1
+id: TC-1531
+title: As a user, I should see the incident events return value for shared_credential_user
+product: Advanced Analytics
+feature: The Major Data Collections Incident Events
+component: unassigned
+owner: '@ns-qlo'
+priority: P2
+category:
+- functional
+test_layer: api
+automation_status: automated
+automation:
+  test_refs: []
+traceability:
+  covers:
+  - C2239108
+  jira: []
+---
+
+## Objective
+
+As a user, I should see the incident events return value for shared_credential_user
+
+## Preconditions
+
+_None recorded in TestRail._
+
+## Test Data
+
+```json
+{}
+```
+
+## Steps
+
+_No steps recorded in TestRail._
+
+## Expected Results
+
+_Derived from the steps above._
+
+## Notes
+
+Migrated from TestRail C2239108. Source section: Looker functionality > Events > Data Collections > The Major Data Collections > Incident Events.

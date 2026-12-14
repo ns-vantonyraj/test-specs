@@ -1,0 +1,50 @@
+---
+schema_version: 1
+id: TC-3613
+title: NAA UI interactions — Schedule dialog opens
+product: Advanced Analytics
+feature: NAA UI
+component: unassigned
+owner: '@ns-qlo'
+priority: P1
+category:
+- functional
+test_layer: e2e
+automation_status: automated
+automation:
+  test_refs: []
+traceability:
+  covers:
+  - C51096782
+  jira: []
+---
+
+## Objective
+
+NAA UI interactions — Schedule dialog opens
+
+## Preconditions
+
+- The target dashboard renders in the embed.
+
+## Test Data
+
+```json
+{}
+```
+
+## Steps
+
+| # | Action | Expected |
+|---|---|---|
+| 1 | Open DLP Incidents Status Monitoring. | The Schedule dialog opens and renders its core fields. |
+| 2 | Open the dashboard actions menu. | — |
+| 3 | Click Schedule. | — |
+
+## Expected Results
+
+- The Schedule dialog opens and renders its core fields.
+
+## Notes
+
+Migrated from TestRail C51096782. Source section: NAA UI.

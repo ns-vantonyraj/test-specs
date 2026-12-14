@@ -1,0 +1,61 @@
+---
+schema_version: 1
+id: TC-1183
+title: Attributes under Destination Section
+product: Advanced Analytics
+feature: The Major Data Collections Incident Events
+component: unassigned
+owner: '@ns-qlo'
+priority: P2
+category:
+- functional
+test_layer: e2e
+automation_status: automated
+automation:
+  test_refs: []
+traceability:
+  covers:
+  - C1502667
+  jira: []
+---
+
+## Objective
+
+Attributes under Destination Section
+
+## Preconditions
+
+- Ingest the event via the data-qe repo
+
+## Test Data
+
+```json
+{}
+```
+
+## Steps
+
+| # | Action | Expected |
+|---|---|---|
+| 1 | 1.Navigate to the Looker | Make sure the each of the dimension has the data and no query error |
+| 2 | 2.Open the Explorer | — |
+| 3 | 3.Go to Incident Event | — |
+| 4 | 4.Check Destination related dimension | — |
+| 5 | a. Destination City | — |
+| 6 | b. Destination Country | — |
+| 7 | c. Destination Country Code | — |
+| 8 | d. Destination Host | — |
+| 9 | e. Destination IP | — |
+| 10 | f. Destination Location | — |
+| 11 | g. Destination Port | — |
+| 12 | h. Destination Region/State | — |
+| 13 | i. Destination Zipcode | — |
+| 14 | Click run | — |
+
+## Expected Results
+
+- Make sure the each of the dimension has the data and no query error
+
+## Notes
+
+Migrated from TestRail C1502667. Source section: Looker functionality > Events > Data Collections > The Major Data Collections > Incident Events.

@@ -1,0 +1,50 @@
+---
+schema_version: 1
+id: TC-1438
+title: As a user I should see EPDLP SKU updated properly
+product: Advanced Analytics
+feature: EPDLP Events EPDLP SKU
+component: unassigned
+owner: '@ns-qlo'
+priority: P1
+category:
+- functional
+test_layer: api
+automation_status: not-automatable
+not_automatable_reason: TestRail marks this case not automatable (custom_automatable=0); the original
+  reason was not recorded.
+automation:
+  test_refs: []
+traceability:
+  covers:
+  - C2104712
+  jira: []
+---
+
+## Objective
+
+As a user I should see EPDLP SKU updated properly
+
+## Preconditions
+
+_None recorded in TestRail._
+
+## Test Data
+
+```json
+{}
+```
+
+## Steps
+
+| # | Action | Expected |
+|---|---|---|
+| 1 | — | As a user I should see EPDLP SKU updated properly |
+
+## Expected Results
+
+- As a user I should see EPDLP SKU updated properly
+
+## Notes
+
+Migrated from TestRail C2104712. Source section: Looker functionality > Events > Data Collections > The Major Data Collections > EPDLP Events > EPDLP SKU.

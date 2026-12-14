@@ -1,0 +1,12 @@
+# Default owners. Placeholder until each product team claims its folder —
+# replace per-folder entries below before the M1 import lands.
+*  @ns-qlo @ns-ntayal
+
+/advanced-analytics/  @ns-qlo
+/data-dem/            @ns-qlo
+/skopeit/             @ns-qlo
+/data-platform/       @ns-qlo
+
+# Writes to these are bot-authored and reviewed by a human.
+/_meta/       @ns-qlo @ns-ntayal
+/_migration/  @ns-qlo @ns-ntayal

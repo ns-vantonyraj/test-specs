@@ -1,0 +1,46 @@
+---
+schema_version: 1
+id: TC-1448
+title: Tests for measures
+product: Advanced Analytics
+feature: The Major Data Collections SSPM
+component: unassigned
+owner: '@ns-qlo'
+priority: P2
+category:
+- functional
+test_layer: api
+automation_status: automated
+automation:
+  test_refs: []
+traceability:
+  covers:
+  - C2105683
+  jira: []
+---
+
+## Objective
+
+Tests for measures
+
+## Preconditions
+
+_None recorded in TestRail._
+
+## Test Data
+
+```json
+{}
+```
+
+## Steps
+
+_No steps recorded in TestRail._
+
+## Expected Results
+
+_Derived from the steps above._
+
+## Notes
+
+Migrated from TestRail C2105683. Source section: Looker functionality > Events > Data Collections > The Major Data Collections > SSPM.

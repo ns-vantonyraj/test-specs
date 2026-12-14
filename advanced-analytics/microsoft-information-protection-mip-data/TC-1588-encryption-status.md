@@ -1,0 +1,50 @@
+---
+schema_version: 1
+id: TC-1588
+title: Encryption Status
+product: Advanced Analytics
+feature: Microsoft Information Protection MIP Data
+component: unassigned
+owner: '@ns-qlo'
+priority: P2
+category:
+- functional
+test_layer: e2e
+automation_status: automated
+automation:
+  test_refs: []
+traceability:
+  covers:
+  - C2397746
+  jira: []
+---
+
+## Objective
+
+Encryption Status
+
+## Preconditions
+
+- NA
+
+## Test Data
+
+```json
+{}
+```
+
+## Steps
+
+| # | Action | Expected |
+|---|---|---|
+| 1 | Check attribute value | 1. Attribute value should match the value in the event |
+| 2 | Filter the attribute | 2. No errors when filter is added |
+
+## Expected Results
+
+- 1. Attribute value should match the value in the event
+- 2. No errors when filter is added
+
+## Notes
+
+Migrated from TestRail C2397746. Source section: Microsoft Information Protection > MIP Data.

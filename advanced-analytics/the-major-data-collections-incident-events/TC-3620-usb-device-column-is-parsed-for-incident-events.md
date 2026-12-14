@@ -1,0 +1,51 @@
+---
+schema_version: 1
+id: TC-3620
+title: usb_device column is parsed for incident events
+product: Advanced Analytics
+feature: The Major Data Collections Incident Events
+component: unassigned
+owner: '@ns-qlo'
+priority: P1
+category:
+- functional
+test_layer: api
+automation_status: not-automatable
+not_automatable_reason: TestRail marks this case not automatable (custom_automatable=0); the original
+  reason was not recorded.
+automation:
+  test_refs: []
+traceability:
+  covers:
+  - C51096789
+  jira: []
+---
+
+## Objective
+
+usb_device column is parsed for incident events
+
+## Preconditions
+
+- An incident event carrying usb_device ingested into dlp_incident_new.
+
+## Test Data
+
+```json
+{}
+```
+
+## Steps
+
+| # | Action | Expected |
+|---|---|---|
+| 1 | Ingest the incident event carrying usb_device. | usb_device is populated (not NULL) on the incident row. |
+| 2 | Query dlp_incident_new for usb_device. | — |
+
+## Expected Results
+
+- usb_device is populated (not NULL) on the incident row.
+
+## Notes
+
+Migrated from TestRail C51096789. Source section: Looker functionality > Events > Data Collections > The Major Data Collections > Incident Events.

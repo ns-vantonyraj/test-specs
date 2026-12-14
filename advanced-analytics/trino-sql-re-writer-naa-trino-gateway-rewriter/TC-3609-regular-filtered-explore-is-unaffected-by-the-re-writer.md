@@ -1,0 +1,52 @@
+---
+schema_version: 1
+id: TC-3609
+title: Regular filtered explore is unaffected by the re-writer
+product: Advanced Analytics
+feature: Trino SQL Re-Writer NAA Trino Gateway Rewriter
+component: unassigned
+owner: '@ns-qlo'
+priority: P1
+category:
+- functional
+test_layer: api
+automation_status: automated
+automation:
+  test_refs: []
+traceability:
+  covers:
+  - C51086857
+  jira:
+  - id: ENG-1343437
+    type: plan
+  - id: DTE-10256
+    type: plan
+---
+
+## Objective
+
+Regular filtered explore is unaffected by the re-writer
+
+## Preconditions
+
+- AWS NAA tenant (STG01 35120) with Looker/Trino access; --public_cloud aws.
+
+## Test Data
+
+```json
+{}
+```
+
+## Steps
+
+| # | Action | Expected |
+|---|---|---|
+| 1 | — | A regular explore carrying an explicit event_timestamp_date filter (every standard NAA suite query) executes and returns results unchanged — explore and dashboard results remain unchanged (ENG-1343437 acceptance). |
+
+## Expected Results
+
+- A regular explore carrying an explicit event_timestamp_date filter (every standard NAA suite query) executes and returns results unchanged — explore and dashboard results remain unchanged (ENG-1343437 acceptance).
+
+## Notes
+
+Migrated from TestRail C51086857. Source section: Trino SQL Re-Writer > NAA Trino Gateway Rewriter.

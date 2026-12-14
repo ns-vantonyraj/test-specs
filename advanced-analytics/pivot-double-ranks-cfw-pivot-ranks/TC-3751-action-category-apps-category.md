@@ -1,0 +1,46 @@
+---
+schema_version: 1
+id: TC-3751
+title: action-category-#apps-category
+product: Advanced Analytics
+feature: Pivot / Double Ranks CFW Pivot Ranks
+component: unassigned
+owner: '@ns-qlo'
+priority: P1
+category:
+- functional
+test_layer: api
+automation_status: automated
+automation:
+  test_refs: []
+traceability:
+  covers:
+  - C51318793
+  jira: []
+---
+
+## Objective
+
+action-category-#apps-category
+
+## Preconditions
+
+_None recorded in TestRail._
+
+## Test Data
+
+```json
+{}
+```
+
+## Steps
+
+_No steps recorded in TestRail._
+
+## Expected Results
+
+_Derived from the steps above._
+
+## Notes
+
+Migrated from TestRail C51318793. Source section: Looker functionality > Events > Looker Features > Pivot / Double Ranks > CFW Pivot Ranks.

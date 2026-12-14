@@ -1,0 +1,46 @@
+---
+schema_version: 1
+id: TC-3882
+title: src-filesz-app
+product: Advanced Analytics
+feature: Pivot / Double Ranks App - Double ranks
+component: unassigned
+owner: '@ns-qlo'
+priority: P2
+category:
+- functional
+test_layer: api
+automation_status: automated
+automation:
+  test_refs: []
+traceability:
+  covers:
+  - C51319410
+  jira: []
+---
+
+## Objective
+
+src-filesz-app
+
+## Preconditions
+
+_None recorded in TestRail._
+
+## Test Data
+
+```json
+{}
+```
+
+## Steps
+
+_No steps recorded in TestRail._
+
+## Expected Results
+
+_Derived from the steps above._
+
+## Notes
+
+Migrated from TestRail C51319410. Source section: Looker functionality > Events > Looker Features > Pivot / Double Ranks > App - Double ranks.

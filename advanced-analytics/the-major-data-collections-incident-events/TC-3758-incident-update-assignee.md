@@ -1,0 +1,53 @@
+---
+schema_version: 1
+id: TC-3758
+title: Incident update - assignee
+product: Advanced Analytics
+feature: The Major Data Collections Incident Events
+component: unassigned
+owner: '@ns-qlo'
+priority: P1
+category:
+- functional
+test_layer: api
+automation_status: automated
+automation:
+  test_refs: []
+traceability:
+  covers:
+  - C51318863
+  jira: []
+---
+
+## Objective
+
+Incident update - assignee
+
+## Preconditions
+
+_None recorded in TestRail._
+
+## Test Data
+
+```json
+{}
+```
+
+## Steps
+
+| # | Action | Expected |
+|---|---|---|
+| 1 | generate a batch of incidents sharing an object id | — |
+| 2 | mark incident in batch with latest timestamp | — |
+| 3 | post batch (by placing into  kafka) | — |
+| 4 | call API (using objectid ) to  update the incident batch. Request assginee field change (eg.reassign incident ) | — |
+| 5 | retrieve the batch using object-id | — |
+| 6 | Verify that the assignee change was applied to the incident in the batch with latest timestamp | — |
+
+## Expected Results
+
+_Derived from the steps above._
+
+## Notes
+
+Migrated from TestRail C51318863. Source section: Looker functionality > Events > Data Collections > The Major Data Collections > Incident Events.

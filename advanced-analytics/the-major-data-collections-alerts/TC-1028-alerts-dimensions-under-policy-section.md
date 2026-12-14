@@ -1,0 +1,56 @@
+---
+schema_version: 1
+id: TC-1028
+title: Alerts - Dimensions under Policy Section
+product: Advanced Analytics
+feature: The Major Data Collections Alerts
+component: unassigned
+owner: '@ns-qlo'
+priority: P3
+category:
+- functional
+test_layer: e2e
+automation_status: automated
+automation:
+  test_refs: []
+traceability:
+  covers:
+  - C1502496
+  jira: []
+---
+
+## Objective
+
+Alerts - Dimensions under Policy Section
+
+## Preconditions
+
+- Ingest the event via the data-qe repo
+
+## Test Data
+
+```json
+{}
+```
+
+## Steps
+
+| # | Action | Expected |
+|---|---|---|
+| 1 | Navigate to the Looker | Make sure the each of the dimension has the data and no query error |
+| 2 | Open the Explorer | — |
+| 3 | Go to Alert Event | — |
+| 4 | Check the Policy related dimensions | — |
+| 5 | a. Action | — |
+| 6 | b. Action Taken (Yes/No) | — |
+| 7 | c. Policy Name | — |
+| 8 | d. Signature | — |
+| 9 | e. Signature ID | — |
+
+## Expected Results
+
+- Make sure the each of the dimension has the data and no query error
+
+## Notes
+
+Migrated from TestRail C1502496. Source section: Looker functionality > Events > Data Collections > The Major Data Collections > Alerts.

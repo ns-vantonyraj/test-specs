@@ -1,0 +1,55 @@
+---
+schema_version: 1
+id: TC-3036
+title: Validate Filters on the explorer of  Exposed Storage Bucket (Metric) widget
+product: Advanced Analytics
+feature: NAA P2 Dashboard IaaS DLP Scan Dashboard
+component: unassigned
+owner: '@ns-qlo'
+priority: P1
+category:
+- functional
+test_layer: e2e
+automation_status: manual-backlog
+automation:
+  test_refs: []
+traceability:
+  covers:
+  - C2464086
+  jira: []
+---
+
+## Objective
+
+Validate Filters on the explorer of  Exposed Storage Bucket (Metric) widget
+
+## Preconditions
+
+- Data should be populated in the widgets
+
+## Test Data
+
+```json
+{}
+```
+
+## Steps
+
+| # | Action | Expected |
+|---|---|---|
+| 1 | Go to Explorer | Widget data should show : |
+| 2 | Update the values on the filter: | Measures -  Alerts #objects |
+| 3 | Alerts Event Date | — |
+| 4 | Alerts CSA Resource Category | — |
+| 5 | Alerts Application | — |
+| 6 | Alerts Access Method | — |
+| 7 | Alerts Object Name | — |
+
+## Expected Results
+
+- Widget data should show :
+- Measures -  Alerts #objects
+
+## Notes
+
+Migrated from TestRail C2464086. Source section: Looker functionality > Dashboard (Netskope Lib) > NAA P2 Dashboard > IaaS DLP Scan Dashboard.

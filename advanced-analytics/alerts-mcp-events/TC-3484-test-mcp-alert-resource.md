@@ -1,0 +1,46 @@
+---
+schema_version: 1
+id: TC-3484
+title: test_mcp_alert_resource
+product: Advanced Analytics
+feature: Alerts MCP Events
+component: unassigned
+owner: '@ns-qlo'
+priority: P3
+category:
+- functional
+test_layer: api
+automation_status: automated
+automation:
+  test_refs: []
+traceability:
+  covers:
+  - C48626150
+  jira: []
+---
+
+## Objective
+
+test_mcp_alert_resource
+
+## Preconditions
+
+_None recorded in TestRail._
+
+## Test Data
+
+```json
+{}
+```
+
+## Steps
+
+_No steps recorded in TestRail._
+
+## Expected Results
+
+_Derived from the steps above._
+
+## Notes
+
+Migrated from TestRail C48626150. Source section: Looker functionality > Events > Data Collections > The Major Data Collections > Alerts > MCP Events.

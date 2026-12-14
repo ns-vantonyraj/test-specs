@@ -1,0 +1,53 @@
+---
+schema_version: 1
+id: TC-1159
+title: Attributes under Policy section
+product: Advanced Analytics
+feature: The Major Data Collections Network events a.k.a NPA events
+component: unassigned
+owner: '@ns-qlo'
+priority: P3
+category:
+- functional
+test_layer: e2e
+automation_status: automated
+automation:
+  test_refs: []
+traceability:
+  covers:
+  - C1502635
+  jira: []
+---
+
+## Objective
+
+Attributes under Policy section
+
+## Preconditions
+
+- Ingest the event via the data-qe repo
+
+## Test Data
+
+```json
+{}
+```
+
+## Steps
+
+| # | Action | Expected |
+|---|---|---|
+| 1 | Navigate to the Looker | Make sure the each of the dimension has the data and no query error |
+| 2 | Open the Explorer | — |
+| 3 | Go to Network Event | — |
+| 4 | Check the Users related dimensions | — |
+| 5 | a. Action | — |
+| 6 | b. Policy Name | — |
+
+## Expected Results
+
+- Make sure the each of the dimension has the data and no query error
+
+## Notes
+
+Migrated from TestRail C1502635. Source section: Looker functionality > Events > Data Collections > The Major Data Collections > Network events a.k.a NPA events.

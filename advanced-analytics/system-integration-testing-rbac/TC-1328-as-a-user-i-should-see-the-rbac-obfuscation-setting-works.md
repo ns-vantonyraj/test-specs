@@ -1,0 +1,46 @@
+---
+schema_version: 1
+id: TC-1328
+title: As a user, I should see the Rbac obfuscation setting works on the BQ and looker
+product: Advanced Analytics
+feature: System & Integration Testing RBAC
+component: unassigned
+owner: '@ns-qlo'
+priority: P1
+category:
+- functional
+test_layer: api
+automation_status: manual-backlog
+automation:
+  test_refs: []
+traceability:
+  covers:
+  - C2083925
+  jira: []
+---
+
+## Objective
+
+As a user, I should see the Rbac obfuscation setting works on the BQ and looker
+
+## Preconditions
+
+_None recorded in TestRail._
+
+## Test Data
+
+```json
+{}
+```
+
+## Steps
+
+_No steps recorded in TestRail._
+
+## Expected Results
+
+_Derived from the steps above._
+
+## Notes
+
+Migrated from TestRail C2083925. Source section: Looker functionality > System & Integration Testing > RBAC.

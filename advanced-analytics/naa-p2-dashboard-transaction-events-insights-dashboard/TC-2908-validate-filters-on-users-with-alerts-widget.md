@@ -1,0 +1,54 @@
+---
+schema_version: 1
+id: TC-2908
+title: 'Validate Filters on # Users with Alerts  widget'
+product: Advanced Analytics
+feature: NAA P2 Dashboard Transaction Events Insights Dashboard
+component: unassigned
+owner: '@ns-qlo'
+priority: P1
+category:
+- functional
+test_layer: e2e
+automation_status: manual-backlog
+automation:
+  test_refs: []
+traceability:
+  covers:
+  - C2463957
+  jira: []
+---
+
+## Objective
+
+Validate Filters on # Users with Alerts  widget
+
+## Preconditions
+
+- Data should be populated in the widgets
+
+## Test Data
+
+```json
+{}
+```
+
+## Steps
+
+| # | Action | Expected |
+|---|---|---|
+| 1 | Go to Explorer | Widget data should show : |
+| 2 | Update the values on the filter: | Measures - Transaction Events #Users |
+| 3 | Transaction Events Event Date | — |
+| 4 | Transaction Events Alert Name | — |
+| 5 | Transaction Events Application | — |
+| 6 | Transaction Events User | — |
+
+## Expected Results
+
+- Widget data should show :
+- Measures - Transaction Events #Users
+
+## Notes
+
+Migrated from TestRail C2463957. Source section: Looker functionality > Dashboard (Netskope Lib) > NAA P2 Dashboard > Transaction Events Insights Dashboard.

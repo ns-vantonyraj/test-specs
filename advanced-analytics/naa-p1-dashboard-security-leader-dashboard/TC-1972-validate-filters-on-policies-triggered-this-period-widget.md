@@ -1,0 +1,52 @@
+---
+schema_version: 1
+id: TC-1972
+title: "Validate Filters on Policies Triggered this period\r\nwidget"
+product: Advanced Analytics
+feature: NAA P1 Dashboard Security Leader-Dashboard
+component: unassigned
+owner: '@ns-qlo'
+priority: P1
+category:
+- functional
+test_layer: e2e
+automation_status: manual-backlog
+automation:
+  test_refs: []
+traceability:
+  covers:
+  - C2462232
+  jira: []
+---
+
+## Objective
+
+Validate Filters on Policies Triggered this period
+widget
+
+## Preconditions
+
+- Data should be populated in the widgets
+
+## Test Data
+
+```json
+{}
+```
+
+## Steps
+
+| # | Action | Expected |
+|---|---|---|
+| 1 | Go to Explorer | Widget data should show : |
+| 2 | Update the values on the filter: | Measures - Policies |
+| 3 | Alerts Event Date | — |
+
+## Expected Results
+
+- Widget data should show :
+- Measures - Policies
+
+## Notes
+
+Migrated from TestRail C2462232. Source section: Looker functionality > Dashboard (Netskope Lib) > NAA P1 Dashboard > Security Leader-Dashboard.

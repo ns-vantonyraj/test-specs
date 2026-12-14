@@ -1,0 +1,61 @@
+---
+schema_version: 1
+id: TC-1020
+title: Alerts - Dimensions under Destination Section
+product: Advanced Analytics
+feature: The Major Data Collections Alerts
+component: unassigned
+owner: '@ns-qlo'
+priority: P3
+category:
+- functional
+test_layer: e2e
+automation_status: automated
+automation:
+  test_refs: []
+traceability:
+  covers:
+  - C1502488
+  jira: []
+---
+
+## Objective
+
+Alerts - Dimensions under Destination Section
+
+## Preconditions
+
+- Ingest the event via the data-qe repo
+
+## Test Data
+
+```json
+{}
+```
+
+## Steps
+
+| # | Action | Expected |
+|---|---|---|
+| 1 | Navigate to the Looker | Make sure the each of the dimension has the data and no query error |
+| 2 | Open the Explorer | — |
+| 3 | Go to Alert Event | — |
+| 4 | Check the Destination related dimensions | — |
+| 5 | a. Destination City | — |
+| 6 | b. Destination Country | — |
+| 7 | c. Destination Country Code | — |
+| 8 | d. Destination Host | — |
+| 9 | e. Destination IP | — |
+| 10 | f. Destination Location | — |
+| 11 | g. Destination Port | — |
+| 12 | h. Destination Region/State | — |
+| 13 | i. Destination Zipcode | — |
+| 14 | j. Event Destination Location | — |
+
+## Expected Results
+
+- Make sure the each of the dimension has the data and no query error
+
+## Notes
+
+Migrated from TestRail C1502488. Source section: Looker functionality > Events > Data Collections > The Major Data Collections > Alerts.

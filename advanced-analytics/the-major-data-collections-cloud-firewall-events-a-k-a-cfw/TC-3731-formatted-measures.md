@@ -1,0 +1,46 @@
+---
+schema_version: 1
+id: TC-3731
+title: Formatted measures
+product: Advanced Analytics
+feature: The Major Data Collections Cloud Firewall events a.k.a CFW events
+component: unassigned
+owner: '@ns-qlo'
+priority: P1
+category:
+- functional
+test_layer: api
+automation_status: automated
+automation:
+  test_refs: []
+traceability:
+  covers:
+  - C51318755
+  jira: []
+---
+
+## Objective
+
+Formatted measures
+
+## Preconditions
+
+_None recorded in TestRail._
+
+## Test Data
+
+```json
+{}
+```
+
+## Steps
+
+_No steps recorded in TestRail._
+
+## Expected Results
+
+_Derived from the steps above._
+
+## Notes
+
+Migrated from TestRail C51318755. Source section: Looker functionality > Events > Data Collections > The Major Data Collections > Cloud Firewall events a.k.a CFW events.

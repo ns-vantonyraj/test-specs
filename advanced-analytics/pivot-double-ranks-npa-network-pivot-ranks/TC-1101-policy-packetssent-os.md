@@ -1,0 +1,53 @@
+---
+schema_version: 1
+id: TC-1101
+title: policy-packetssent-os
+product: Advanced Analytics
+feature: Pivot / Double Ranks NPA (Network) Pivot ranks
+component: unassigned
+owner: '@ns-qlo'
+priority: P2
+category:
+- functional
+test_layer: api
+automation_status: automated
+automation:
+  test_refs: []
+traceability:
+  covers:
+  - C1502574
+  jira: []
+---
+
+## Objective
+
+policy-packetssent-os
+
+## Preconditions
+
+- For GCP (651) : https://lookerhavip.qa.local/looks/651
+- folder: https://lookerhavip.qa.local/folders/379
+- For AWS (218) : https://naa-looker.dev.us-east-1.npe.aws.netskope.io:9999/looks/218
+- folder: https://naa-looker.dev.us-east-1.npe.aws.netskope.io:9999/folders/39
+
+## Test Data
+
+```json
+{}
+```
+
+## Steps
+
+| # | Action | Expected |
+|---|---|---|
+| 1 | Navigate to the Looker | Make sure the each of the dimension has the data and no query error |
+| 2 | Open | — |
+| 3 | https://naa-looker.dev.us-east-1.npe.aws.netskope.io:9999/looks/218 | — |
+
+## Expected Results
+
+- Make sure the each of the dimension has the data and no query error
+
+## Notes
+
+Migrated from TestRail C1502574. Source section: Looker functionality > Events > Looker Features > Pivot / Double Ranks > NPA (Network) Pivot ranks.

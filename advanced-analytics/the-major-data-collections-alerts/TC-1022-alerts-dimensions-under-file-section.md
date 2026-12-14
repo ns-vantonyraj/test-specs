@@ -1,0 +1,76 @@
+---
+schema_version: 1
+id: TC-1022
+title: Alerts - Dimensions under File Section
+product: Advanced Analytics
+feature: The Major Data Collections Alerts
+component: unassigned
+owner: '@ns-qlo'
+priority: P3
+category:
+- functional
+test_layer: e2e
+automation_status: automated
+automation:
+  test_refs: []
+traceability:
+  covers:
+  - C1502490
+  jira: []
+---
+
+## Objective
+
+Alerts - Dimensions under File Section
+
+## Preconditions
+
+- Ingest the event via the data-qe repo
+
+## Test Data
+
+```json
+{}
+```
+
+## Steps
+
+| # | Action | Expected |
+|---|---|---|
+| 1 | Navigate to the Looker | Make sure the each of the dimension has the data and no query error |
+| 2 | Open the Explorer | — |
+| 3 | Go to Alert Event | — |
+| 4 | Check the File related dimensions | — |
+| 5 | a. Encryption Status | — |
+| 6 | b. Exposure | — |
+| 7 | c. External Collaborator Count | — |
+| 8 | d. File Language | — |
+| 9 | e. File Password Protected (Yes/No) | — |
+| 10 | f. File Path | — |
+| 11 | g. File Size | — |
+| 12 | h. File Type | — |
+| 13 | i. Internal Collaborator Count | — |
+| 14 | j. MD5 | — |
+| 15 | k. MIME Type | — |
+| 16 | l. Original File Path | — |
+| 17 | m. Owner | — |
+| 18 | n. Previous Sensitivity Label ID | — |
+| 19 | o. Previous Sensitivity Label Instance | — |
+| 20 | p. Previous Sensitivity Label Name | — |
+| 21 | q. Previous Sensitivity Label Vendor | — |
+| 22 | r. Sensitivity Label ID | — |
+| 23 | s. Sensitivity Label Instance | — |
+| 24 | t. Sensitivity Label Name | — |
+| 25 | u. Sensitivity Label Vendor | — |
+| 26 | v. Shared Domains | — |
+| 27 | w. Shared With | — |
+| 28 | x. Total Collaborator Count | — |
+| 29 | y. True File Type | — |
+
+## Expected Results
+
+- Make sure the each of the dimension has the data and no query error
+
+## Notes
+
+Migrated from TestRail C1502490. Source section: Looker functionality > Events > Data Collections > The Major Data Collections > Alerts.

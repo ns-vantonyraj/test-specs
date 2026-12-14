@@ -1,0 +1,57 @@
+---
+schema_version: 1
+id: TC-2964
+title: Validate Filters on the explorer of Pass Rate  Widget
+product: Advanced Analytics
+feature: NAA P2 Dashboard SaaS Security Posture Management - Compliance Dashboard
+component: unassigned
+owner: '@ns-qlo'
+priority: P1
+category:
+- functional
+test_layer: e2e
+automation_status: manual-backlog
+automation:
+  test_refs: []
+traceability:
+  covers:
+  - C2464013
+  jira: []
+---
+
+## Objective
+
+Validate Filters on the explorer of Pass Rate  Widget
+
+## Preconditions
+
+- Data should be populated in the widgets
+
+## Test Data
+
+```json
+{}
+```
+
+## Steps
+
+| # | Action | Expected |
+|---|---|---|
+| 1 | Go to Explorer | Widget data should show : |
+| 2 | Update the values on the filter: | Measures -  Count of Total Findings, Passed Findings, Pass Rate |
+| 3 | SSPM Evaluation Results Compliance Standard | — |
+| 4 | SSPM Evaluation Results Application Name | — |
+| 5 | SSPM Evaluation Results Instance Name | — |
+| 6 | SSPM Evaluation Results Resource Name | — |
+| 7 | SSPM Evaluation Results Rule Severity | — |
+| 8 | SSPM Evaluation Results Evaluation Status | — |
+| 9 | SSPM Evaluation Results Policy | — |
+
+## Expected Results
+
+- Widget data should show :
+- Measures -  Count of Total Findings, Passed Findings, Pass Rate
+
+## Notes
+
+Migrated from TestRail C2464013. Source section: Looker functionality > Dashboard (Netskope Lib) > NAA P2 Dashboard > SaaS Security Posture Management - Compliance Dashboard.

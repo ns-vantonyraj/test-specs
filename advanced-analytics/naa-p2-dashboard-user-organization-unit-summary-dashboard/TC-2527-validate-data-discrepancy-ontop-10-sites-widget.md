@@ -1,0 +1,53 @@
+---
+schema_version: 1
+id: TC-2527
+title: Validate Data Discrepancy onTop 10 Sites widget
+product: Advanced Analytics
+feature: NAA P2 Dashboard User/Organization Unit Summary dashboard
+component: unassigned
+owner: '@ns-qlo'
+priority: P2
+category:
+- functional
+test_layer: e2e
+automation_status: manual-backlog
+automation:
+  test_refs: []
+traceability:
+  covers:
+  - C2463576
+  jira: []
+---
+
+## Objective
+
+Validate Data Discrepancy onTop 10 Sites widget
+
+## Preconditions
+
+- Data should be populated in the widgets
+
+## Test Data
+
+```json
+{}
+```
+
+## Steps
+
+| # | Action | Expected |
+|---|---|---|
+| 1 | Verify the visual data on the widget | Widget data should show : |
+| 2 | On the widget click the hamburger button | Dimensions - Page Events Site |
+| 3 | Click on Explore Data from here option | Measures - Page Events Sum - Total Bytes |
+| 4 | Validate data | — |
+
+## Expected Results
+
+- Widget data should show :
+- Dimensions - Page Events Site
+- Measures - Page Events Sum - Total Bytes
+
+## Notes
+
+Migrated from TestRail C2463576. Source section: Looker functionality > Dashboard (Netskope Lib) > NAA P2 Dashboard > User/Organization Unit Summary dashboard.

@@ -1,0 +1,48 @@
+---
+schema_version: 1
+id: TC-2442
+title: Validate Scehdule Delivery functionality
+product: Advanced Analytics
+feature: NAA P1 Dashboard Insider Threat Dashboard
+component: unassigned
+owner: '@ns-qlo'
+priority: P1
+category:
+- functional
+test_layer: api
+automation_status: manual-backlog
+automation:
+  test_refs: []
+traceability:
+  covers:
+  - C2462868
+  jira: []
+---
+
+## Objective
+
+Validate Scehdule Delivery functionality
+
+## Preconditions
+
+- 1. Data should be populated in the widgets
+
+## Test Data
+
+```json
+{}
+```
+
+## Steps
+
+| # | Action | Expected |
+|---|---|---|
+| 1 | Álerts Event Date Required | — |
+
+## Expected Results
+
+_Derived from the steps above._
+
+## Notes
+
+Migrated from TestRail C2462868. Source section: Looker functionality > Dashboard (Netskope Lib) > NAA P1 Dashboard > Insider Threat Dashboard.

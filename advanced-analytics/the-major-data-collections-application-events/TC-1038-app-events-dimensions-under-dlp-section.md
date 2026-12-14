@@ -1,0 +1,63 @@
+---
+schema_version: 1
+id: TC-1038
+title: App Events - Dimensions under DLP Section
+product: Advanced Analytics
+feature: The Major Data Collections Application Events
+component: unassigned
+owner: '@ns-qlo'
+priority: P3
+category:
+- functional
+test_layer: e2e
+automation_status: automated
+automation:
+  test_refs: []
+traceability:
+  covers:
+  - C1502509
+  jira: []
+---
+
+## Objective
+
+App Events - Dimensions under DLP Section
+
+## Preconditions
+
+- Ingest the event via the data-qe repo
+
+## Test Data
+
+```json
+{}
+```
+
+## Steps
+
+| # | Action | Expected |
+|---|---|---|
+| 1 | Navigate to the Looker | Make sure the each of the dimension has the data and no query error |
+| 2 | Open the Explorer | — |
+| 3 | Go to Application Event | — |
+| 4 | Check the DLP related dimensions | — |
+| 5 | a. DLP Failed (Yes/No) | — |
+| 6 | b. DLP Failed Reason | — |
+| 7 | c. DLP File Name | — |
+| 8 | d. DLP Incident ID | — |
+| 9 | e. DLP Is Unique Count (Yes/No) | — |
+| 10 | f. DLP Parent Incident ID | — |
+| 11 | g. DLP Profile | — |
+| 12 | h. DLP Rule | — |
+| 13 | i. DLP Rule Count | — |
+| 14 | j. DLP Rule Score | — |
+| 15 | k. DLP Rule Severity | — |
+| 16 | l. DLP Rule Unique Count | — |
+
+## Expected Results
+
+- Make sure the each of the dimension has the data and no query error
+
+## Notes
+
+Migrated from TestRail C1502509. Source section: Looker functionality > Events > Data Collections > The Major Data Collections > Application Events.

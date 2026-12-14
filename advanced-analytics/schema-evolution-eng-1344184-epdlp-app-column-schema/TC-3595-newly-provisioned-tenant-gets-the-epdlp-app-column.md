@@ -1,0 +1,48 @@
+---
+schema_version: 1
+id: TC-3595
+title: Newly provisioned tenant gets the epdlp 'app' column
+product: Advanced Analytics
+feature: Schema Evolution ENG-1344184 epdlp 'app' column (schema evolution)
+component: unassigned
+owner: '@ns-qlo'
+priority: P1
+category:
+- functional
+test_layer: api
+automation_status: automated
+automation:
+  test_refs: []
+traceability:
+  covers:
+  - C50955394
+  jira: []
+---
+
+## Objective
+
+Newly provisioned tenant gets the epdlp 'app' column
+
+## Preconditions
+
+_None recorded in TestRail._
+
+## Test Data
+
+```json
+{}
+```
+
+## Steps
+
+| # | Action | Expected |
+|---|---|---|
+| 1 | Ingest event with the scenario's ingest_overrides. | TC-SCH-02 (provisioner path, in raven_test_naa_provisioner.py): a freshly provisioned scratch tenant's epdlp table carries the `app` column (varchar) from creation — the provisioner's S3 schema path got the schemaVersion 5 sync. Deploy-detected skip on the CLI tenant's epdlp table until PR #1530's rollout lands. |
+
+## Expected Results
+
+- TC-SCH-02 (provisioner path, in raven_test_naa_provisioner.py): a freshly provisioned scratch tenant's epdlp table carries the `app` column (varchar) from creation — the provisioner's S3 schema path got the schemaVersion 5 sync. Deploy-detected skip on the CLI tenant's epdlp table until PR #1530's rollout lands.
+
+## Notes
+
+Migrated from TestRail C50955394. Source section: Schema Evolution > ENG-1344184 epdlp 'app' column (schema evolution).

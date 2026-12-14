@@ -1,0 +1,66 @@
+---
+schema_version: 1
+id: TC-1305
+title: Device - Tests for attributes which are "Current"
+product: Advanced Analytics
+feature: The Major Data Collections Device Events a.k.a Client Status Events
+component: unassigned
+owner: '@ns-qlo'
+priority: P3
+category:
+- functional
+test_layer: e2e
+automation_status: automated
+automation:
+  test_refs: []
+traceability:
+  covers:
+  - C2061260
+  jira: []
+---
+
+## Objective
+
+Device - Tests for attributes which are "Current"
+
+## Preconditions
+
+- Ingest the event via the data-qe repo
+
+## Test Data
+
+```json
+{}
+```
+
+## Steps
+
+| # | Action | Expected |
+|---|---|---|
+| 1 | 1.Navigate to the Looker | Make sure each of the dimensions has data and not query error |
+| 2 | 2.Open the Explorer | — |
+| 3 | 3.Go to Device/Client Status Event | — |
+| 4 | 4.Check the current related dimensions | — |
+| 5 | a. current_user | — |
+| 6 | b. current_client_version | — |
+| 7 | c. current_client_version_major_release | — |
+| 8 | d. current_device_classification_status | — |
+| 9 | e. current_device_make | — |
+| 10 | f. current_device_management_id | — |
+| 11 | g. current_device_model | — |
+| 12 | h. current_hostname | — |
+| 13 | i. current_os | — |
+| 14 | j. current_client_status | — |
+| 15 | k. current_client_status_update_reason | — |
+| 16 | l. current_internet_security_status | — |
+| 17 | m. current_private_access_status | — |
+| 18 | n. current_service_name | — |
+| 19 | Click Run | — |
+
+## Expected Results
+
+- Make sure each of the dimensions has data and not query error
+
+## Notes
+
+Migrated from TestRail C2061260. Source section: Looker functionality > Events > Data Collections > The Major Data Collections > Device Events a.k.a Client Status Events.

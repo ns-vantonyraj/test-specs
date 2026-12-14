@@ -1,0 +1,50 @@
+---
+schema_version: 1
+id: TC-1750
+title: As a user, I should see the user group match to the user name on Network Events
+product: Advanced Analytics
+feature: System & Integration Testing User Groups
+component: unassigned
+owner: '@ns-qlo'
+priority: P2
+category:
+- functional
+test_layer: api
+automation_status: manual-backlog
+automation:
+  test_refs: []
+traceability:
+  covers:
+  - C2459658
+  jira: []
+---
+
+## Objective
+
+As a user, I should see the user group match to the user name on Network Events
+
+## Preconditions
+
+- 1. Execute the following CURL command to generate User Group Data.
+- 2. Ensure the user in the payload matches the user_id in the "ns_dev_tenant_1016"."usergroups" table
+- 3. Run the Airflow job
+
+## Test Data
+
+```json
+{}
+```
+
+## Steps
+
+| # | Action | Expected |
+|---|---|---|
+| 1 | Ingest payload for Network event and ensure that the user in the payload matches the user_id in the "ns_dev_tenant_1016"."usergroups" table | usergroup should be populated from the usergroups table |
+
+## Expected Results
+
+- usergroup should be populated from the usergroups table
+
+## Notes
+
+Migrated from TestRail C2459658. Source section: Looker functionality > System & Integration Testing > User Groups.

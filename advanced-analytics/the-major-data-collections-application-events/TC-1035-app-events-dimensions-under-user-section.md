@@ -1,0 +1,74 @@
+---
+schema_version: 1
+id: TC-1035
+title: App Events  - Dimensions under User Section
+product: Advanced Analytics
+feature: The Major Data Collections Application Events
+component: unassigned
+owner: '@ns-qlo'
+priority: P3
+category:
+- functional
+test_layer: e2e
+automation_status: automated
+automation:
+  test_refs: []
+traceability:
+  covers:
+  - C1502504
+  jira: []
+---
+
+## Objective
+
+App Events  - Dimensions under User Section
+
+## Preconditions
+
+- Ingest the event via the data-qe repo
+
+## Test Data
+
+```json
+{}
+```
+
+## Steps
+
+| # | Action | Expected |
+|---|---|---|
+| 1 | Navigate to the Looker | Make sure the each of the dimension has the data and no query error |
+| 2 | Open the Explorer | — |
+| 3 | Go to App Event | — |
+| 4 | Check the User related dimensions | — |
+| 5 | a. Acting User | — |
+| 6 | b. Browser | — |
+| 7 | c. Browser version | — |
+| 8 | d. Device Classification | — |
+| 9 | e. Device Management ID | — |
+| 10 | f. Device Type | — |
+| 11 | g. From User | — |
+| 12 | f. From User Category | — |
+| 13 | h. Hostname | — |
+| 14 | i. Organization Unit | — |
+| 15 | j.  Organization Unit Level1 | — |
+| 16 | k. Organization Unit Level2 | — |
+| 17 | l. Organization Unit Level3 | — |
+| 18 | m. Organization Unit Level4 | — |
+| 19 | n. OS | — |
+| 20 | o. OS Version | — |
+| 21 | p. Shared Credential User | — |
+| 22 | q. To User | — |
+| 23 | r. To User Category | — |
+| 24 | s. User Agent | — |
+| 25 | t. User Category | — |
+| 26 | u. User Group | — |
+| 27 | v. User IP | — |
+
+## Expected Results
+
+- Make sure the each of the dimension has the data and no query error
+
+## Notes
+
+Migrated from TestRail C1502504. Source section: Looker functionality > Events > Data Collections > The Major Data Collections > Application Events.

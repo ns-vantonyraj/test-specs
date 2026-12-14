@@ -1,0 +1,46 @@
+---
+schema_version: 1
+id: TC-3745
+title: domain-app-policy
+product: Advanced Analytics
+feature: Pivot / Double Ranks CFW Pivot Ranks
+component: unassigned
+owner: '@ns-qlo'
+priority: P1
+category:
+- functional
+test_layer: api
+automation_status: automated
+automation:
+  test_refs: []
+traceability:
+  covers:
+  - C51318769
+  jira: []
+---
+
+## Objective
+
+domain-app-policy
+
+## Preconditions
+
+_None recorded in TestRail._
+
+## Test Data
+
+```json
+{}
+```
+
+## Steps
+
+_No steps recorded in TestRail._
+
+## Expected Results
+
+_Derived from the steps above._
+
+## Notes
+
+Migrated from TestRail C51318769. Source section: Looker functionality > Events > Looker Features > Pivot / Double Ranks > CFW Pivot Ranks.

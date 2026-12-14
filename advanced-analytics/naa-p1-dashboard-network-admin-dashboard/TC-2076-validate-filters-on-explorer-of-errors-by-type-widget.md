@@ -1,0 +1,57 @@
+---
+schema_version: 1
+id: TC-2076
+title: 'Validate Filters on explorer of Errors by Type
+
+  widget'
+product: Advanced Analytics
+feature: NAA P1 Dashboard Network Admin-Dashboard
+component: unassigned
+owner: '@ns-qlo'
+priority: P1
+category:
+- functional
+test_layer: e2e
+automation_status: manual-backlog
+automation:
+  test_refs: []
+traceability:
+  covers:
+  - C2462383
+  jira: []
+---
+
+## Objective
+
+Validate Filters on explorer of Errors by Type
+widget
+
+## Preconditions
+
+- Data should be populated in the widgets
+
+## Test Data
+
+```json
+{}
+```
+
+## Steps
+
+| # | Action | Expected |
+|---|---|---|
+| 1 | Go to Explorer | Widget data should show : |
+| 2 | Update the values on the filter: | Dimensions - Error Type |
+| 3 | Transaction Events Event Date | Measures - Events |
+| 4 | Transaction Events Application | — |
+| 5 | Transaction Events Category | — |
+
+## Expected Results
+
+- Widget data should show :
+- Dimensions - Error Type
+- Measures - Events
+
+## Notes
+
+Migrated from TestRail C2462383. Source section: Looker functionality > Dashboard (Netskope Lib) > NAA P1 Dashboard > Network Admin-Dashboard.
