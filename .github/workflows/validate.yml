@@ -18,11 +18,12 @@ jobs:
         with:
           python-version: "3.12"
 
-      # rail2git holds all the logic; this repo holds none. The token is only
-      # needed while rail2git is private.
+      # rail2git holds all the logic; this repo holds none. It is private, so
+      # the checkout needs a token that can read it: a fine-grained PAT with
+      # read access to ns-vantonyraj/rail2git, stored as RAIL2GIT_TOKEN.
       - uses: actions/checkout@v4
         with:
-          repository: netskope-qe/rail2git
+          repository: ns-vantonyraj/rail2git
           path: .rail2git
           token: ${{ secrets.RAIL2GIT_TOKEN }}
 
