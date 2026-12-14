@@ -18,14 +18,12 @@ jobs:
         with:
           python-version: "3.12"
 
-      # rail2git holds all the logic; this repo holds none. It is private, so
-      # the checkout needs a token that can read it: a fine-grained PAT with
-      # read access to ns-vantonyraj/rail2git, stored as RAIL2GIT_TOKEN.
+      # rail2git holds all the logic; this repo holds none. It is public, so the
+      # checkout needs no token — which means no credential to rotate either.
       - uses: actions/checkout@v4
         with:
           repository: ns-vantonyraj/rail2git
           path: .rail2git
-          token: ${{ secrets.RAIL2GIT_TOKEN }}
 
       - run: pip install -e .rail2git
       - run: rail2git validate .
