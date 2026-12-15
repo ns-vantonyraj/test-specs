@@ -9,6 +9,8 @@ owner: '@ns-mhirwani'
 priority: P0
 category:
 - functional
+tags:
+- needs-steps
 test_layer: api
 automation_status: not-automatable
 not_automatable_reason: TestRail marks this case not automatable (custom_automatable=0); the original
