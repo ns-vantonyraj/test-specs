@@ -24,11 +24,13 @@ jobs:
         with:
           python-version: "3.12"
 
-      # rail2git holds all the logic; this repo holds none. It is public, so the
-      # checkout needs no token — which means no credential to rotate either.
+      # rail2git holds all the logic; this repo holds none. Pinned to a tag so a
+      # change on rail2git's main cannot silently change what validates this
+      # store — bump this line deliberately, and the diff says so.
       - uses: actions/checkout@v4
         with:
           repository: ns-vantonyraj/rail2git
+          ref: v0.1.0
           path: .rail2git
 
       - run: pip install -e .rail2git
