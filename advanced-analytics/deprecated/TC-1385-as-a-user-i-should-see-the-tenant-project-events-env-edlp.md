@@ -10,7 +10,10 @@ priority: P1
 category:
 - functional
 test_layer: api
-automation_status: manual-backlog
+automation_status: deprecated
+deprecated:
+  reason: 'TestRail Deprecated section'
+  since: '2026-11-25'
 automation:
   test_refs: []
 traceability:

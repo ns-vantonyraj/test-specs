@@ -1,0 +1,34 @@
+# What to do with cases that have no test behind them.
+#
+# `rail2git reconcile` reports a coverage_gap: the case claims to be automatable
+# and nothing in the code binds it. That is a fact. Deciding what it means is a
+# judgement, made once here and applied by `rail2git triage`.
+#
+# Rules are ordered and the first match wins, so a specific rule must sit above
+# the broad one it refines.
+#
+# Actions:
+#   deprecate  automation_status: deprecated + a deprecated: block. The spec
+#              stays in the store as a record and leaves the backlog.
+#   tag        add a tag, change nothing else. For cases that belong in the
+#              backlog but cannot be acted on yet.
+#
+# Confirmed 2026-12-14 for suite 929: 54 deprecated-section cases, 239 with no
+# steps recorded. The remaining 1,871 have steps and stay manual-backlog.
+
+rules:
+  # TestRail keeps retired cases in a section literally named "Deprecated".
+  # Trust it: the alternative is re-litigating 54 retirements by hand.
+  - name: testrail-deprecated-section
+    when:
+      section_prefix: ["Deprecated"]
+    action: deprecate
+    reason: "TestRail Deprecated section"
+
+  # No steps recorded. Neither automatable nor reviewable until someone writes
+  # them down, so they stay in the backlog with the gap made visible.
+  - name: steps-not-recorded
+    when:
+      steps: none
+    action: tag
+    tag: needs-steps

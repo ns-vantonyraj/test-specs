@@ -9,6 +9,8 @@ owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional
+tags:
+- needs-steps
 test_layer: e2e
 automation_status: manual-backlog
 automation:

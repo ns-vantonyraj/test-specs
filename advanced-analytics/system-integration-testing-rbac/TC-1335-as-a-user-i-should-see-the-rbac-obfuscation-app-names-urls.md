@@ -10,6 +10,8 @@ owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional
+tags:
+- needs-steps
 test_layer: api
 automation_status: manual-backlog
 automation:

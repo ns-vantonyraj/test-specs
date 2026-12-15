@@ -10,7 +10,10 @@ priority: P2
 category:
 - functional
 test_layer: e2e
-automation_status: manual-backlog
+automation_status: deprecated
+deprecated:
+  reason: 'TestRail Deprecated section'
+  since: '2026-11-26'
 automation:
   test_refs: []
 traceability:
