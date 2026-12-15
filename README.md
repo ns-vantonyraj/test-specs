@@ -52,11 +52,14 @@ against the code index, 668 automation claims are backed by a bound test, 2,164
 cases are automatable with nothing binding them, and 14 claims have no test
 behind them at all.
 
-Two things are deliberately unfinished: every spec still carries the
-placeholder `owner: '@ns-qlo'` and `component: unassigned`, and
-`_meta/products.yaml` is marked PROVISIONAL until the owning teams confirm the
-suite-to-product mapping. Until then, no one is accountable for a specific
-spec.
+Ownership is assigned: `_meta/owners.yaml` groups the 158 feature folders into
+12 families and `rail2git ownership` applied it, so every spec names a real
+owner. `_meta/products.yaml` assigns all 21 suites of project 17.
+
+Two things remain open. `component:` still reads `unassigned` on every spec —
+the family component names in `owners.yaml` are proposals, not confirmed
+service names. And the three products that have not been imported yet still
+carry a placeholder owner, so the first person to import one has to claim it.
 
 `examples/example-spec.md` is documentation and is deliberately outside the
 `TC-*.md` glob, so it is not validated by CI.

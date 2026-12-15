@@ -1,13 +1,17 @@
 # Product -> spec folder, owner, TC id range, and the TestRail suites it owns.
 #
-# PROVISIONAL. The suite mapping below is inferred from the 2026-12-01 coverage
-# report (project 17 "Data"). Suite -> product is the human worksheet from the
-# plan (section 10.4): confirm each line with the owning team before the M1
-# import of suite 929.
+# Suite -> product was reviewed against the 2026-12-01 coverage report and
+# confirmed on 2026-12-14. All 21 suites of project 17 are assigned, including
+# the deprecated Log Streaming suite (73472), which imports into its own
+# family rather than being dropped.
 #
 # id_range is per product and must not overlap across products. Ranges are wide
-# on purpose — exhausting one is a design smell, not a capacity problem.
-# Suite 73472 "Log Streaming (DEPRECATED)" is deliberately absent.
+# on purpose — exhausting one is a design smell, not a capacity problem. The
+# largest product needs 2,900 ids against a 9,000-wide block.
+#
+# owner is the default for specs newly imported into that product. Only
+# advanced-analytics has a per-family breakdown (see owners.yaml); the others
+# keep @ns-qlo until their teams claim them.
 
 products:
   advanced-analytics:
@@ -32,7 +36,7 @@ products:
     id_range: [20000, 29999]
     testrail:
       project: 17
-      suites: [821, 828, 884, 91094]
+      suites: [821, 828, 884, 91094, 73472]
 
   data-platform:
     display_name: "Data Platform"
