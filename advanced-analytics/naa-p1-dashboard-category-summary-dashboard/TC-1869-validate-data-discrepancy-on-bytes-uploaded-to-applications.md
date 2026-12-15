@@ -7,7 +7,7 @@ title: 'Validate Data Discrepancy on Bytes Uploaded to Applications with Vendor 
 product: Advanced Analytics
 feature: NAA P1 Dashboard Category Summary-dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

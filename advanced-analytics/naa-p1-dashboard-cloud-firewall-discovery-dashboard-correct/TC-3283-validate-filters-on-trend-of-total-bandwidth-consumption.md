@@ -5,7 +5,7 @@ title: Validate Filters on Trend of Total Bandwidth Consumption by Traffic Direc
 product: Advanced Analytics
 feature: NAA P1 Dashboard Cloud Firewall Discovery Dashboard - correct
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

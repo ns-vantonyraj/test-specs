@@ -5,7 +5,7 @@ title: As a user I should see activity under general dimension
 product: Advanced Analytics
 feature: EPDLP Looker dimension general
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P3
 category:
 - functional

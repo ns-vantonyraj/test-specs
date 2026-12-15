@@ -6,7 +6,7 @@ title: SKU Deletion Retention - dlp_incident_new (INCIDENT, 180d) DAG deletes ba
 product: Advanced Analytics
 feature: Data Pipeline SKU Retention
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P3
 category:
 - functional

@@ -7,7 +7,7 @@ title: 'Validate Filters on theTop 10 Users by #Files Transferred
 product: Advanced Analytics
 feature: NAA P1 Dashboard Endpoint Events Dashboard - correct
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

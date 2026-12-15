@@ -5,7 +5,7 @@ title: "Validate filters on the explorer of Instance Detail\r\nwidget"
 product: Advanced Analytics
 feature: NAA P1 Dashboard AI Usage dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

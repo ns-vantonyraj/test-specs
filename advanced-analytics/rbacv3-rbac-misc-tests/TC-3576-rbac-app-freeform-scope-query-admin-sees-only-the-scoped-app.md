@@ -5,7 +5,7 @@ title: RBAC - APP freeform scope-query admin sees only the scoped app
 product: Advanced Analytics
 feature: RBACv3 RBAC misc tests
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

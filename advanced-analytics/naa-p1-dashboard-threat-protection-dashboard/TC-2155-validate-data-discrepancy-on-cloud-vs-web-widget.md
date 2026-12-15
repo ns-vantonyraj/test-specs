@@ -7,7 +7,7 @@ title: 'Validate Data Discrepancy on Cloud vs. Web
 product: Advanced Analytics
 feature: NAA P1 Dashboard Threat Protection -Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

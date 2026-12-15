@@ -5,7 +5,7 @@ title: Threat Names returns the seeded alert_name values in relative order
 product: Advanced Analytics
 feature: NAA P1 Dashboard Threat Insights Map
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

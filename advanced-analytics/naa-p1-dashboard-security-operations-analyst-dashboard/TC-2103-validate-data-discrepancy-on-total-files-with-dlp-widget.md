@@ -5,7 +5,7 @@ title: "Validate Data Discrepancy on Total Files with DLP\r\nwidget"
 product: Advanced Analytics
 feature: NAA P1 Dashboard Security Operations Analyst_Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

@@ -5,7 +5,7 @@ title: 'Validate Filters on Destination Countries / Applications by # Files (Top
 product: Advanced Analytics
 feature: NAA P2 Dashboard Data Governance & Privacy Dashboard Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

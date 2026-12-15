@@ -5,7 +5,7 @@ title: As a user, I should see the Rbac Role setting works on the BQ and looker
 product: Advanced Analytics
 feature: System & Integration Testing RBAC
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

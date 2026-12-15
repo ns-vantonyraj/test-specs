@@ -5,7 +5,7 @@ title: Validate Data Discrepancy Top Application Activities widget
 product: Advanced Analytics
 feature: NAA P1 Dashboard Application Activity Summary_Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

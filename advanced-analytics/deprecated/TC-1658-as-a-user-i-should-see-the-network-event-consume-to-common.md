@@ -5,7 +5,7 @@ title: As a user, I should see the network event consume to common / tenant proj
 product: Advanced Analytics
 feature: Deprecated
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P3
 category:
 - functional

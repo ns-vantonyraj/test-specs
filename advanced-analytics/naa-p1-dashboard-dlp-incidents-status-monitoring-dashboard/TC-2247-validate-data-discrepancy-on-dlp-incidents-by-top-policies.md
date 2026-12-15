@@ -7,7 +7,7 @@ title: 'Validate Data Discrepancy on DLP Incidents by Top Policies With Violatio
 product: Advanced Analytics
 feature: NAA P1 Dashboard DLP Incidents Status Monitoring  Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

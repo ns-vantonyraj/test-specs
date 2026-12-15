@@ -5,7 +5,7 @@ title: Validate Data Discrepancy on User Country to Application to Destination C
 product: Advanced Analytics
 feature: NAA P2 Dashboard New Visualizations Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

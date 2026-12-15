@@ -7,7 +7,7 @@ title: 'Validate Data Discrepancy on Sanctioned Apps (Yes/No)
 product: Advanced Analytics
 feature: NAA P1 Dashboard Security Architect Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

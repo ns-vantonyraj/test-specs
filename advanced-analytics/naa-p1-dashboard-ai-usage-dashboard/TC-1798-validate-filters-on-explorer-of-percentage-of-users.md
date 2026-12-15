@@ -5,7 +5,7 @@ title: "Validate Filters on explorer of Percentage of Users Querying AI Apps\n w
 product: Advanced Analytics
 feature: NAA P1 Dashboard AI Usage dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

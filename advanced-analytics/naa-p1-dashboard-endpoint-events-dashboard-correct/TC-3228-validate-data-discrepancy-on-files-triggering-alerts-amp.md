@@ -7,7 +7,7 @@ title: 'Validate Data Discrepancy on Files Triggering Alerts &amp; Action Taken
 product: Advanced Analytics
 feature: NAA P1 Dashboard Endpoint Events Dashboard - correct
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

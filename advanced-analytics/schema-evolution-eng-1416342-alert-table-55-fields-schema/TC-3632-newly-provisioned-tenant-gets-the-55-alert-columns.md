@@ -5,7 +5,7 @@ title: Newly provisioned tenant gets the 55 alert columns
 product: Advanced Analytics
 feature: Schema Evolution ENG-1416342 alert table 55 fields (schema evolution)
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

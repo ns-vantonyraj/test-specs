@@ -5,7 +5,7 @@ title: Turn Down HA Proxy
 product: Advanced Analytics
 feature: Negative Testing Resilience Testing
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

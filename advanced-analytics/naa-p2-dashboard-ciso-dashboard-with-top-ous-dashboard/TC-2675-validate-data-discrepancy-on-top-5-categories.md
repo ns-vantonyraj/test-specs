@@ -5,7 +5,7 @@ title: 'Validate Data Discrepancy on Top 5 Categories by # of Malicious Site Ale
 product: Advanced Analytics
 feature: NAA P2 Dashboard CISO Dashboard with Top OUs Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

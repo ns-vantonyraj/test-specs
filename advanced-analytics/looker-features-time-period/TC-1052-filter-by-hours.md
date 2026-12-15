@@ -5,7 +5,7 @@ title: Filter by hours
 product: Advanced Analytics
 feature: Looker Features Time Period
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

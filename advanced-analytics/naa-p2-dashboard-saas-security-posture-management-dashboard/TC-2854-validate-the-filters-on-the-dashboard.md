@@ -5,7 +5,7 @@ title: Validate the filters on the dashboard
 product: Advanced Analytics
 feature: NAA P2 Dashboard SaaS Security Posture Management Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

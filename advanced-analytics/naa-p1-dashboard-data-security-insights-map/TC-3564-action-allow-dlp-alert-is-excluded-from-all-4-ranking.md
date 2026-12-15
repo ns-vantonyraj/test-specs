@@ -5,7 +5,7 @@ title: action='allow' DLP alert is excluded from all 4 ranking widgets
 product: Advanced Analytics
 feature: NAA P1 Dashboard Data Security Insights Map
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

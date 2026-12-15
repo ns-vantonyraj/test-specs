@@ -5,7 +5,7 @@ title: As a user, I should see the Skope IT Device Bluetooth data display same a
 product: Advanced Analytics
 feature: EPDLP Events MISC
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P3
 category:
 - functional

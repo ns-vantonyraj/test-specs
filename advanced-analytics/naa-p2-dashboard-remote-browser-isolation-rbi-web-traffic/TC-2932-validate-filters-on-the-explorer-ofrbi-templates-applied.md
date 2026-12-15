@@ -5,7 +5,7 @@ title: "Validate Filters on the explorer ofRBI Templates Applied\r\n widget"
 product: Advanced Analytics
 feature: NAA P2 Dashboard Remote Browser Isolation (RBI) Web Traffic Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

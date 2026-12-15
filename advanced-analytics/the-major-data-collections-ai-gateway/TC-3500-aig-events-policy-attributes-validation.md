@@ -5,7 +5,7 @@ title: AIG Events - Policy Attributes Validation
 product: Advanced Analytics
 feature: The Major Data Collections AI Gateway
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

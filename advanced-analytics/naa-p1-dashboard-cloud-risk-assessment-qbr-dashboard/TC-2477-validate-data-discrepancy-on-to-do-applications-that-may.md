@@ -5,7 +5,7 @@ title: 'Validate Data Discrepancy on To-Do: Applications that may need to be man
 product: Advanced Analytics
 feature: NAA P1 Dashboard Cloud Risk Assessment QBR-dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

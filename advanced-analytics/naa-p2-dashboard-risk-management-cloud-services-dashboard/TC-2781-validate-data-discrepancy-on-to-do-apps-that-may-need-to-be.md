@@ -5,7 +5,7 @@ title: 'Validate Data Discrepancy on TO DO: Apps that may need to be managed wid
 product: Advanced Analytics
 feature: 'NAA P2 Dashboard Risk Management: Cloud Services Dashboard'
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

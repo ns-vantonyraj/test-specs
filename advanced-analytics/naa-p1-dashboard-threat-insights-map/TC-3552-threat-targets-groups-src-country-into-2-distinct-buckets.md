@@ -5,7 +5,7 @@ title: Threat Targets groups src_country into >=2 distinct buckets in descending
 product: Advanced Analytics
 feature: NAA P1 Dashboard Threat Insights Map
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

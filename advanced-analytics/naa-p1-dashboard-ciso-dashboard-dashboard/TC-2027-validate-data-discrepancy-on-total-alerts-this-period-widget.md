@@ -5,7 +5,7 @@ title: "Validate Data Discrepancy on Total Alerts this period\r\nwidget"
 product: Advanced Analytics
 feature: NAA P1 Dashboard CISO Dashboard_Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

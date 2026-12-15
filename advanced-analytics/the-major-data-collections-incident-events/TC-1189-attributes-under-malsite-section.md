@@ -5,7 +5,7 @@ title: Attributes under Malsite Section
 product: Advanced Analytics
 feature: The Major Data Collections Incident Events
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

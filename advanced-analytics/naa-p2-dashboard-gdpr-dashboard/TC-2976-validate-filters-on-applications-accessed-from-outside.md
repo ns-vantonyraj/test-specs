@@ -5,7 +5,7 @@ title: Validate Filters on Applications accessed from outside of EU widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard GDPR Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

@@ -5,7 +5,7 @@ title: Alerts - the dst_geo_location should not return null
 product: Advanced Analytics
 feature: The Major Data Collections Alerts
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

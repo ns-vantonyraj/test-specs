@@ -5,7 +5,7 @@ title: Scope - test with SCIM user
 product: Advanced Analytics
 feature: RBACv3 RBAC Scope
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

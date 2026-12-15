@@ -5,7 +5,7 @@ title: Validate Data Discrepancy on Top Private Apps by Total Bytes widget
 product: Advanced Analytics
 feature: NAA P1 Dashboard Private Application Overview-dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

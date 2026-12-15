@@ -5,7 +5,7 @@ title: "Validate Data Discrepancy on Allowed Data Movement Details\r\nwidget"
 product: Advanced Analytics
 feature: NAA P2 Dashboard Application Category Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

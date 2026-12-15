@@ -7,7 +7,7 @@ title: 'Validate Data Discrepancy on # Errors Daily Count
 product: Advanced Analytics
 feature: NAA P1 Dashboard Network Admin-Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

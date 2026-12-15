@@ -5,7 +5,7 @@ title: Validate Data Discrepancy on UBA Alerts by Application/App Instance widge
 product: Advanced Analytics
 feature: NAA P1 Dashboard Cloud Risk Assessment QBR-dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

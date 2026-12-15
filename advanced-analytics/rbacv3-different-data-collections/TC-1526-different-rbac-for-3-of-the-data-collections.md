@@ -5,7 +5,7 @@ title: Different RBAC for 3 of the data collections
 product: Advanced Analytics
 feature: RBACv3 Different Data collections
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

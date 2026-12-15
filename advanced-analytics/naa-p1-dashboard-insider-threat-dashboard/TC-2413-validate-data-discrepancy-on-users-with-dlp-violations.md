@@ -5,7 +5,7 @@ title: Validate Data Discrepancy on Users with DLP Violations Widget
 product: Advanced Analytics
 feature: NAA P1 Dashboard Insider Threat Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

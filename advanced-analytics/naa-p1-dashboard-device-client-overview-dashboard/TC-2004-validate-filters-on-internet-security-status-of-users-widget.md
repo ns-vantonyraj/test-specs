@@ -5,7 +5,7 @@ title: Validate Filters on Internet Security Status of Users Widget
 product: Advanced Analytics
 feature: NAA P1 Dashboard Device Client Overview-Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

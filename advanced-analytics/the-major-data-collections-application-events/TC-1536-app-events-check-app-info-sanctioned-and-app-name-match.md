@@ -5,7 +5,7 @@ title: App Events - Check app info sanctioned and app name match to the app info
 product: Advanced Analytics
 feature: The Major Data Collections Application Events
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P3
 category:
 - functional

@@ -5,7 +5,7 @@ title: Validate Data Discrepancy on Disabled Accounts in Use (Past 7 days) widge
 product: Advanced Analytics
 feature: NAA P2 Dashboard Data Governance & Privacy Dashboard Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

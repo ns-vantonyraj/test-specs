@@ -5,7 +5,7 @@ title: Page events - the sum_total_bytes should not return limited count
 product: Advanced Analytics
 feature: The Major Data Collections Page Events
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

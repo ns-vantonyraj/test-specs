@@ -5,7 +5,7 @@ title: Previous Sensitivity Label Instance
 product: Advanced Analytics
 feature: Deprecated
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

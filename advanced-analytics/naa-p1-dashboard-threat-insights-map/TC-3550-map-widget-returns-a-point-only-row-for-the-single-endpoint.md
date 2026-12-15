@@ -5,7 +5,7 @@ title: Map widget returns a point-only row for the single-endpoint IPS case (src
 product: Advanced Analytics
 feature: NAA P1 Dashboard Threat Insights Map
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

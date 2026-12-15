@@ -6,7 +6,7 @@ title: As a user, I should see Top Categories of Blocked Malicious Site - 7 Day 
 product: Advanced Analytics
 feature: Industry Benchmarks Threat Activities
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

@@ -7,7 +7,7 @@ title: 'Validate Filters on the explorer of Top 20 User Groups with High AI Usag
 product: Advanced Analytics
 feature: NAA P1 Dashboard AI Usage dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

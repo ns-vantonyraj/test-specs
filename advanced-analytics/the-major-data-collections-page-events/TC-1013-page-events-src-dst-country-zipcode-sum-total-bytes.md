@@ -5,7 +5,7 @@ title: Page events - Src/Dst Country, zipcode, sum_total_bytes
 product: Advanced Analytics
 feature: The Major Data Collections Page Events
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P3
 category:
 - functional

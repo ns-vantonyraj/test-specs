@@ -5,7 +5,7 @@ title: Validate filters on the explorer of Top 10 Isolated Sites by Total Bytes 
 product: Advanced Analytics
 feature: NAA P2 Dashboard Remote Browser Isolation (RBI) Web Traffic Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

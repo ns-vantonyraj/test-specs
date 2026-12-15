@@ -5,7 +5,7 @@ title: 'Section 3: Verify "Advanced Analytics Top Dashboards" Link Functionality
 product: Advanced Analytics
 feature: NAA P2 Dashboard Advanced Analytics Training Resources
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

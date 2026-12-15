@@ -5,7 +5,7 @@ title: RBAC - PAGE user-scoped admin sees the mixed-case UPN user in the role's 
 product: Advanced Analytics
 feature: RBACv3 RBAC misc tests
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

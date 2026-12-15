@@ -7,7 +7,7 @@ title: 'Validate Filters Data Discrepancy on the explorer of Alerts by Location
 product: Advanced Analytics
 feature: NAA P1 Dashboard Cloud Risk Assessment-Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

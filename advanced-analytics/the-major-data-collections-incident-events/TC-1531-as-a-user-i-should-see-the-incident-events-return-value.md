@@ -5,7 +5,7 @@ title: As a user, I should see the incident events return value for shared_crede
 product: Advanced Analytics
 feature: The Major Data Collections Incident Events
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

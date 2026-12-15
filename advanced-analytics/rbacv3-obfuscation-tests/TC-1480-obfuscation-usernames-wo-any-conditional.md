@@ -5,7 +5,7 @@ title: Obfuscation - Usernames (wo any conditional)
 product: Advanced Analytics
 feature: RBACv3 Obfuscation Tests
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

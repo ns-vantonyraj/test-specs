@@ -5,7 +5,7 @@ title: 'Device - Measures #Devices'
 product: Advanced Analytics
 feature: The Major Data Collections Device Events a.k.a Client Status Events
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

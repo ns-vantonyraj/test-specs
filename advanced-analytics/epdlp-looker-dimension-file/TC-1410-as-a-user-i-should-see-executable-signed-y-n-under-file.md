@@ -5,7 +5,7 @@ title: As a user I should see Executable Signed (Y/N) under file dimension
 product: Advanced Analytics
 feature: EPDLP Looker dimension file
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P3
 category:
 - functional

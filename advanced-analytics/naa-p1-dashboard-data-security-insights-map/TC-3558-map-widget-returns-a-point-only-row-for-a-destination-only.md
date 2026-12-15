@@ -5,7 +5,7 @@ title: Map widget returns a point-only row for a destination-only DLP alert (src
 product: Advanced Analytics
 feature: NAA P1 Dashboard Data Security Insights Map
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

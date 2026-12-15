@@ -7,7 +7,7 @@ title: 'Validate Data Discrepancy on Users querying AI Apps
 product: Advanced Analytics
 feature: NAA P1 Dashboard AI Usage dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

@@ -5,7 +5,7 @@ title: test_mcp_app_all_dimensions
 product: Advanced Analytics
 feature: Application Events MCP Events
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

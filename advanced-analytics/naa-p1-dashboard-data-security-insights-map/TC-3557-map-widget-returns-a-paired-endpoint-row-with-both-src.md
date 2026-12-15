@@ -5,7 +5,7 @@ title: Map widget returns a paired-endpoint row with both src and dst geo popula
 product: Advanced Analytics
 feature: NAA P1 Dashboard Data Security Insights Map
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

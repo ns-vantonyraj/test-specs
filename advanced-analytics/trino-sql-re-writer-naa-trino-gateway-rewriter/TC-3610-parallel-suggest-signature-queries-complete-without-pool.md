@@ -5,7 +5,7 @@ title: Parallel suggest-signature queries complete without pool saturation
 product: Advanced Analytics
 feature: Trino SQL Re-Writer NAA Trino Gateway Rewriter
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

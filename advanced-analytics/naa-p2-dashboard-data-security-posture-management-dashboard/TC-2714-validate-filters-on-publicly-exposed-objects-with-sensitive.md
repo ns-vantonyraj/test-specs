@@ -5,7 +5,7 @@ title: Validate Filters on Publicly exposed objects with sensitive data (DLP vio
 product: Advanced Analytics
 feature: NAA P2 Dashboard Data Security Posture Management Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

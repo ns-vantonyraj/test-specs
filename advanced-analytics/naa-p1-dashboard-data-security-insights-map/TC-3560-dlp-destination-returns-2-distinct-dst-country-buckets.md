@@ -5,7 +5,7 @@ title: DLP Destination returns >=2 distinct dst_country buckets in descending co
 product: Advanced Analytics
 feature: NAA P1 Dashboard Data Security Insights Map
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

@@ -5,7 +5,7 @@ title: As a user, I should see the liquid_fill_guage graphs shows on the Looker 
 product: Advanced Analytics
 feature: Events Visualization Plugin
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

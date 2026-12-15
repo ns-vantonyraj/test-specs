@@ -5,7 +5,7 @@ title: app-alerts-user
 product: Advanced Analytics
 feature: Pivot / Double Ranks Alert - Double Ranks
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

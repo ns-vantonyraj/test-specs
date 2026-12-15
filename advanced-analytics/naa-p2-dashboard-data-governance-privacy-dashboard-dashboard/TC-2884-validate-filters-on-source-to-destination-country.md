@@ -5,7 +5,7 @@ title: Validate Filters on Source to Destination Country by Application and Poli
 product: Advanced Analytics
 feature: NAA P2 Dashboard Data Governance & Privacy Dashboard Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

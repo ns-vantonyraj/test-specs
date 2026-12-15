@@ -5,7 +5,7 @@ title: As a user, I should see the page event consume to common / tenant project
 product: Advanced Analytics
 feature: Deprecated
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P3
 category:
 - functional

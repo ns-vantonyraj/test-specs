@@ -5,7 +5,7 @@ title: As a user I should see EPDLP SKU updated properly
 product: Advanced Analytics
 feature: EPDLP Events EPDLP SKU
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

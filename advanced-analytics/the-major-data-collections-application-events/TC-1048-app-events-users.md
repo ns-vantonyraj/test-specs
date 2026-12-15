@@ -5,7 +5,7 @@ title: 'App Events - #Users'
 product: Advanced Analytics
 feature: The Major Data Collections Application Events
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P3
 category:
 - functional

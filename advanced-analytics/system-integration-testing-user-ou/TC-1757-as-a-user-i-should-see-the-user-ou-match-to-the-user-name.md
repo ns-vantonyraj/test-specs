@@ -5,7 +5,7 @@ title: As a user, I should see the User OU match to the user name on Network Eve
 product: Advanced Analytics
 feature: System & Integration Testing User OU
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

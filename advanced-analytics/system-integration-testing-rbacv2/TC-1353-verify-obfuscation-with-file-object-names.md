@@ -5,7 +5,7 @@ title: Verify Obfuscation with File/Object names
 product: Advanced Analytics
 feature: System & Integration Testing RBACv2
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

@@ -5,7 +5,7 @@ title: As a user, I should see the event type INCIDENT return size bytes and row
 product: Advanced Analytics
 feature: Data Pipeline Space Util Report
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

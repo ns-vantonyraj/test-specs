@@ -5,7 +5,7 @@ title: Validate Filters on Applications with Policies Triggered this period widg
 product: Advanced Analytics
 feature: NAA P2 Dashboard CISO Dashboard - No Period Comparison dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

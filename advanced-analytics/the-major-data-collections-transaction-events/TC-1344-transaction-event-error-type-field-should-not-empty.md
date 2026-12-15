@@ -5,7 +5,7 @@ title: Transaction event ''Error Type' field should not empty
 product: Advanced Analytics
 feature: The Major Data Collections Transaction events
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

@@ -5,7 +5,7 @@ title: Validate Filters on Sensitive Data Movement to Unmanaged Applications wid
 product: Advanced Analytics
 feature: NAA P2 Dashboard Application Category Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

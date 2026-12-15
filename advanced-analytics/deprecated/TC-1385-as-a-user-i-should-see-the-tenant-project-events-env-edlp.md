@@ -5,7 +5,7 @@ title: As a user I should see the {tenant-project}.events_{env}.edlp_v3 create t
 product: Advanced Analytics
 feature: Deprecated
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

@@ -5,7 +5,7 @@ title: Validate Data Discrepancy on Users Encountering Server SSL Errorss widget
 product: Advanced Analytics
 feature: NAA P1 Dashboard Web Transaction SSL Errors - correct
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

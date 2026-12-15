@@ -5,7 +5,7 @@ title: Page events - Application CCI related Dimensions
 product: Advanced Analytics
 feature: The Major Data Collections Page Events
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

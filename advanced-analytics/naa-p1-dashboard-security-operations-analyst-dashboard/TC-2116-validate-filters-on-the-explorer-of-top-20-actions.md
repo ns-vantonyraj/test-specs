@@ -7,7 +7,7 @@ title: 'Validate Filters on the explorer of Top 20 Actions by # Alerts
 product: Advanced Analytics
 feature: NAA P1 Dashboard Security Operations Analyst_Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

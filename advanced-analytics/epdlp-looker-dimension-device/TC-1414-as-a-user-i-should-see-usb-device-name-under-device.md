@@ -5,7 +5,7 @@ title: As a user I should see USB Device Name  under device dimension
 product: Advanced Analytics
 feature: EPDLP Looker dimension device
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P3
 category:
 - functional

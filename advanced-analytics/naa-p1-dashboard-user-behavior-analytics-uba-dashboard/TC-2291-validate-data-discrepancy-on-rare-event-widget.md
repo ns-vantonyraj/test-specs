@@ -5,7 +5,7 @@ title: "Validate Data Discrepancy on Rare Event\r\nwidget"
 product: Advanced Analytics
 feature: NAA P1 Dashboard User Behavior Analytics (UBA) Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

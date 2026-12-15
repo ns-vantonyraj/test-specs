@@ -7,7 +7,7 @@ title: 'Validate Data Discrepancy on Top Policies With Open Incidents
 product: Advanced Analytics
 feature: NAA P1 Dashboard DLP Incidents Status Monitoring  Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

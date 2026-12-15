@@ -5,7 +5,7 @@ title: Latency of ETL jobs for RBAC
 product: Advanced Analytics
 feature: RBACv3 Performance Tests
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

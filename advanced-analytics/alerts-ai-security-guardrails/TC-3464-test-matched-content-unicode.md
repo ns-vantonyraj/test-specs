@@ -5,7 +5,7 @@ title: Test matched_content_unicode
 product: Advanced Analytics
 feature: Alerts AI Security Guardrails
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

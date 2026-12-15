@@ -5,7 +5,7 @@ title: Validate Filters on Trend of Alerts for Top 5 Organization Units (past 90
 product: Advanced Analytics
 feature: NAA P2 Dashboard CISO Dashboard with Top OUs Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

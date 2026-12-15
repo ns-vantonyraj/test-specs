@@ -5,7 +5,7 @@ title: Validate Filters on AI Usage in Total Bytes by CCL widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard Ai Risk Assessment dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

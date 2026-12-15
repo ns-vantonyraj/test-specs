@@ -5,7 +5,7 @@ title: As a user, I should see the dashboard download properly
 product: Advanced Analytics
 feature: Download the dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

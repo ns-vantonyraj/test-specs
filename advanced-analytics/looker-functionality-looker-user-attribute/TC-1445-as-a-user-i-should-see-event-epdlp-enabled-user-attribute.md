@@ -5,7 +5,7 @@ title: As a user I should see event_epdlp_enabled user Attribute
 product: Advanced Analytics
 feature: Looker functionality Looker User Attribute
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

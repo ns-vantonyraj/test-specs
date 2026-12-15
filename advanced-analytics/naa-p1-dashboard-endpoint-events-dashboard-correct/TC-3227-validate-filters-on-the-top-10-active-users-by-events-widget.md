@@ -7,7 +7,7 @@ title: 'Validate Filters on the Top 10 Active Users by #Events
 product: Advanced Analytics
 feature: NAA P1 Dashboard Endpoint Events Dashboard - correct
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

@@ -1,12 +1,20 @@
-# Default owners. Placeholder until each product team claims its folder —
-# replace per-folder entries below before the M1 import lands.
-*  @ns-qlo @ns-ntayal
+# Ownership for the spec store.
+#
+# Per-spec accountability lives in _meta/owners.yaml, which maps families of
+# TestRail sections to an owner and a component. `rail2git ownership` applies
+# it to every spec; this file is the review-enforcement mirror of it. Change
+# owners.yaml first, then update the line below to match.
+#
+# Default: everything not claimed below.
+*  @ns-mhirwani @ns-ntayal
 
-/advanced-analytics/  @ns-qlo
-/data-dem/            @ns-qlo
-/skopeit/             @ns-qlo
-/data-platform/       @ns-qlo
+# Advanced Analytics — all 12 ownership families, 2,900 specs.
+/advanced-analytics/  @ns-mhirwani
+
+# Products not yet imported. Keep their placeholders until their first import.
+/data-dem/       @ns-qlo
+/skopeit/        @ns-qlo
+/data-platform/  @ns-qlo
 
 # Writes to these are bot-authored and reviewed by a human.
-/_meta/       @ns-qlo @ns-ntayal
-/_migration/  @ns-qlo @ns-ntayal
+/_meta/  @ns-mhirwani @ns-ntayal

@@ -5,7 +5,7 @@ title: Map widget returns paired-endpoint rows for every alert_type in the Map f
 product: Advanced Analytics
 feature: NAA P1 Dashboard Threat Insights Map
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

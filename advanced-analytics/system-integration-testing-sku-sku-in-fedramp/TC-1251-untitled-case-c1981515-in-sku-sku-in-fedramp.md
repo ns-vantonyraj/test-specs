@@ -5,7 +5,7 @@ title: Untitled case C1981515 in SKU + SKU in Fedramp
 product: Advanced Analytics
 feature: System & Integration Testing SKU + SKU in Fedramp
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

@@ -6,7 +6,7 @@ title: 'Validate Filters on the explorer of IaaS DLP by DLP Profiles, Applicatio
 product: Advanced Analytics
 feature: NAA P2 Dashboard IaaS Storage Scan Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

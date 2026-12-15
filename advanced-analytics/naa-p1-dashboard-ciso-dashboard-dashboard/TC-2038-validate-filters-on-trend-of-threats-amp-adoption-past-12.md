@@ -7,7 +7,7 @@ title: 'Validate Filters on Trend of Threats &amp; Adoption (past 12 weeks)
 product: Advanced Analytics
 feature: NAA P1 Dashboard CISO Dashboard_Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

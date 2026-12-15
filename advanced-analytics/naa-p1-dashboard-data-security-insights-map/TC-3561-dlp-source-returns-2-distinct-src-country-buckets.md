@@ -5,7 +5,7 @@ title: DLP Source returns >=2 distinct src_country buckets in descending count o
 product: Advanced Analytics
 feature: NAA P1 Dashboard Data Security Insights Map
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

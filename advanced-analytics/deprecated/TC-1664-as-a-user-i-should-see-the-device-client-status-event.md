@@ -5,7 +5,7 @@ title: As a user, I should see the device (client status) event consume to commo
 product: Advanced Analytics
 feature: Deprecated
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P3
 category:
 - functional

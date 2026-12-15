@@ -5,7 +5,7 @@ title: CFW - Non-CFW event types unaffected after CLOUD-FIREWALL fix in space_ut
 product: Advanced Analytics
 feature: Data Pipeline Space Util Report
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

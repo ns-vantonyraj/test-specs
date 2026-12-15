@@ -6,7 +6,7 @@ title: Validate Data Discrepancy onTop 10 Risky Applications & Traffic (Applicat
 product: Advanced Analytics
 feature: NAA P2 Dashboard Application Category Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

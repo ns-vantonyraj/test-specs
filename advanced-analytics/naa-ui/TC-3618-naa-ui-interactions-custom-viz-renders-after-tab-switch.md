@@ -5,7 +5,7 @@ title: NAA UI interactions — custom viz renders after tab switch
 product: Advanced Analytics
 feature: NAA UI
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

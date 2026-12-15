@@ -5,7 +5,7 @@ title: Validate filters on Trend of Shared Credentials Alerts widget
 product: Advanced Analytics
 feature: NAA P1 Dashboard Insider Threat Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

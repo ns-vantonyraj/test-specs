@@ -7,7 +7,7 @@ title: 'Validate Filters on Top 5 Unsanctioned Applications
 product: Advanced Analytics
 feature: NAA P2 Dashboard CISO Dashboard - No Period Comparison dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

@@ -6,7 +6,7 @@ title: SKU Deletion Retention - client_status_staging (DEVICE, 396d) DAG deletes
 product: Advanced Analytics
 feature: Data Pipeline SKU Retention
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P3
 category:
 - functional

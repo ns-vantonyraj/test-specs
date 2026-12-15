@@ -5,7 +5,7 @@ title: Repeat the above tests with Page data collection
 product: Advanced Analytics
 feature: RBACv3 Different Data collections
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P3
 category:
 - functional

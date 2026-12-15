@@ -5,7 +5,7 @@ title: Test aisec_event count
 product: Advanced Analytics
 feature: Alerts AI Security Guardrails
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

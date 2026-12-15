@@ -5,7 +5,7 @@ title: Test aisec_alert_type_not_dlp
 product: Advanced Analytics
 feature: Alerts AI Security Guardrails
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

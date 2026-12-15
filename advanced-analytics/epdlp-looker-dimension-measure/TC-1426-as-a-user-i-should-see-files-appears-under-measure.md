@@ -5,7 +5,7 @@ title: 'As a user I should see #Files appears under measure'
 product: Advanced Analytics
 feature: EPDLP Looker dimension Measure
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

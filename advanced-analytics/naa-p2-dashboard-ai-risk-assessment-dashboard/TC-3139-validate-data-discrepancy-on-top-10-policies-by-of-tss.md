@@ -5,7 +5,7 @@ title: 'Validate Data Discrepancy on Top 10 Policies by # of TSS Alerts widget'
 product: Advanced Analytics
 feature: NAA P2 Dashboard Ai Risk Assessment dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

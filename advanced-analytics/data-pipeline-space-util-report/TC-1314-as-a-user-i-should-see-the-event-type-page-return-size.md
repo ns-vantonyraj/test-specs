@@ -5,7 +5,7 @@ title: As a user, I should see the event type PAGE return size bytes and row cou
 product: Advanced Analytics
 feature: Data Pipeline Space Util Report
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

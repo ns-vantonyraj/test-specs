@@ -5,7 +5,7 @@ title: As a user, I should see every widget works properly on New Visualisation 
 product: Advanced Analytics
 feature: Dashboard (Netskope Lib) Major Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

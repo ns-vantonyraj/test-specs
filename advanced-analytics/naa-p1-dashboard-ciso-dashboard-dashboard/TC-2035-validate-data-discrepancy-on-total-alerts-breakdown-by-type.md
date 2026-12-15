@@ -7,7 +7,7 @@ title: 'Validate Data Discrepancy on Total Alerts Breakdown by Type (past 30 day
 product: Advanced Analytics
 feature: NAA P1 Dashboard CISO Dashboard_Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

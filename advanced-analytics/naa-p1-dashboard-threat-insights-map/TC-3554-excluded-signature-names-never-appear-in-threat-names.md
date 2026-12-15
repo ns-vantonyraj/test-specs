@@ -6,7 +6,7 @@ title: Excluded signature names never appear in Threat Names and malsite alert a
 product: Advanced Analytics
 feature: NAA P1 Dashboard Threat Insights Map
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

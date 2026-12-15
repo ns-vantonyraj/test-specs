@@ -5,7 +5,7 @@ title: As a existing customer, I should see the feature flag table's feature fla
 product: Advanced Analytics
 feature: NAA Tenant Provisioner Existing Customer Purchase NAA again
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

@@ -7,7 +7,7 @@ title: 'Validate Data Discrepancy onQuery error
 product: Advanced Analytics
 feature: NAA P1 Dashboard SaaS Visibility Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

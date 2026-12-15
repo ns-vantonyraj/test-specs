@@ -5,7 +5,7 @@ title: Filter on Destination IP CIDR Range with invalid IP Filters for all Major
 product: Advanced Analytics
 feature: Looker Features IP Range Filter
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

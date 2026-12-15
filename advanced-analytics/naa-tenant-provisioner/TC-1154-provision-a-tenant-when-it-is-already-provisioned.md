@@ -5,7 +5,7 @@ title: Provision a tenant when it is already provisioned
 product: Advanced Analytics
 feature: NAA Tenant Provisioner
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

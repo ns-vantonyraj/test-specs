@@ -5,7 +5,7 @@ title: policy-#users-accessmethod
 product: Advanced Analytics
 feature: Pivot / Double Ranks CFW Pivot Ranks
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

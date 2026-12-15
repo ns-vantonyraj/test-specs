@@ -5,7 +5,7 @@ title: As a user, I should see the alert_user_risk_aggregate ingested data from 
 product: Advanced Analytics
 feature: Industry Benchmark View and Tables Aggregation Table
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

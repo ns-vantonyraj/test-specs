@@ -5,7 +5,7 @@ title: As a user I should see File Origin  under content dimension
 product: Advanced Analytics
 feature: EPDLP Looker dimension content
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P3
 category:
 - functional

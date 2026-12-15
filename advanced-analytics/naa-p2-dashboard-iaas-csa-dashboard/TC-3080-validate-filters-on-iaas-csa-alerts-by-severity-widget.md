@@ -5,7 +5,7 @@ title: Validate Filters on IaaS CSA Alerts by Severity widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard IaaS CSA Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

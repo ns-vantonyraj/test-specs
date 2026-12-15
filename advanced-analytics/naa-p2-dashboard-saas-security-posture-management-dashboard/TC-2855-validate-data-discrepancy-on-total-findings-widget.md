@@ -5,7 +5,7 @@ title: 'Validate Data Discrepancy on Total #Findings widget'
 product: Advanced Analytics
 feature: NAA P2 Dashboard SaaS Security Posture Management Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

@@ -5,7 +5,7 @@ title: "Validate Data Discrepancy on Trend of # DLP Alerts (past 90 days)\n widg
 product: Advanced Analytics
 feature: NAA P2 Dashboard CISO Dashboard - No Period Comparison dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

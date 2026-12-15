@@ -5,7 +5,7 @@ title: Validate Data Discrepancy on Traffic Bypassed (#Events)  widget
 product: Advanced Analytics
 feature: 'NAA P2 Dashboard Risk Management: Cloud Services Dashboard'
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

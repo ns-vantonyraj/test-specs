@@ -5,7 +5,7 @@ title: A few runs of ETL job fails
 product: Advanced Analytics
 feature: RBACv3 Negative tests
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

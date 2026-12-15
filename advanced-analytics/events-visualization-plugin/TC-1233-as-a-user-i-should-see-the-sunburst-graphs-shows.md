@@ -5,7 +5,7 @@ title: As a user, I should see the Sunburst graphs shows on the Looker Explorer
 product: Advanced Analytics
 feature: Events Visualization Plugin
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

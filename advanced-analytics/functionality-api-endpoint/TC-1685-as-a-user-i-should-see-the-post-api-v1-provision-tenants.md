@@ -5,7 +5,7 @@ title: As a user, I should see the POST /api/v1/provision/tenants working proper
 product: Advanced Analytics
 feature: Functionality API Endpoint
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

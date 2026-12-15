@@ -5,7 +5,7 @@ title: App Events - Gateway
 product: Advanced Analytics
 feature: The Major Data Collections Application Events
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

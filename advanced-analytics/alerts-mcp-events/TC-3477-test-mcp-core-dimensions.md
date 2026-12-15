@@ -5,7 +5,7 @@ title: Test MCP Core dimensions
 product: Advanced Analytics
 feature: Alerts MCP Events
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P3
 category:
 - functional

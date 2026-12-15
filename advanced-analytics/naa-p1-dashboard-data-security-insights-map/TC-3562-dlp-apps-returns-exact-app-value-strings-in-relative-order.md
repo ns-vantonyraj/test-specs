@@ -5,7 +5,7 @@ title: DLP Apps returns exact app value strings in relative order including the 
 product: Advanced Analytics
 feature: NAA P1 Dashboard Data Security Insights Map
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

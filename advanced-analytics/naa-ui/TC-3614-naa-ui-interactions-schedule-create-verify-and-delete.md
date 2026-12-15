@@ -5,7 +5,7 @@ title: NAA UI interactions — schedule create, verify and delete lifecycle
 product: Advanced Analytics
 feature: NAA UI
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

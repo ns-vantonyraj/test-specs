@@ -5,7 +5,7 @@ title: Test aisec_multiple_alerts_single_prompt
 product: Advanced Analytics
 feature: Alerts AI Security Guardrails
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

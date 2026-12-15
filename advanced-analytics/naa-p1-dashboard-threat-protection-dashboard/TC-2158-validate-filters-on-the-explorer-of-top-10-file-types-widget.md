@@ -5,7 +5,7 @@ title: Validate Filters on the explorer of Top 10 File Types widget
 product: Advanced Analytics
 feature: NAA P1 Dashboard Threat Protection -Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

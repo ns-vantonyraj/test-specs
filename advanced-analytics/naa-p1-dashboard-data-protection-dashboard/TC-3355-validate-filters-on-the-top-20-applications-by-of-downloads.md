@@ -5,7 +5,7 @@ title: 'Validate Filters on the Top 20 Applications by # of Downloads widget'
 product: Advanced Analytics
 feature: NAA P1 Dashboard Data Protection Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

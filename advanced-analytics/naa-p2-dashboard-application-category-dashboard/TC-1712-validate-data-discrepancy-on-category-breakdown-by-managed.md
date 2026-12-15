@@ -5,7 +5,7 @@ title: Validate Data Discrepancy on Category Breakdown by Managed vs. Unmanage w
 product: Advanced Analytics
 feature: NAA P2 Dashboard Application Category Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

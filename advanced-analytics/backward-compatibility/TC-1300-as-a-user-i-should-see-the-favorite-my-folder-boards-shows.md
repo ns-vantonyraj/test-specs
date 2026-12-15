@@ -5,7 +5,7 @@ title: As a user, I should see the favorite / my folder / boards shows properly 
 product: Advanced Analytics
 feature: Backward compatibility
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

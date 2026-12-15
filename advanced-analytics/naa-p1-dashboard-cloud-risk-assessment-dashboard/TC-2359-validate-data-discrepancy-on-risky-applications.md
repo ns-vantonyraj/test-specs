@@ -5,7 +5,7 @@ title: Validate Data Discrepancy on Risky Applications with FileSharing over 10G
 product: Advanced Analytics
 feature: NAA P1 Dashboard Cloud Risk Assessment-Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

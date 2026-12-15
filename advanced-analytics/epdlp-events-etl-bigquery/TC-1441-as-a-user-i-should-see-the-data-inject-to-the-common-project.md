@@ -5,7 +5,7 @@ title: As a user I should see the data inject to the common project
 product: Advanced Analytics
 feature: EPDLP Events ETL Bigquery
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

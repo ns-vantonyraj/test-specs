@@ -22,71 +22,71 @@ families:
   - key: looker-dashboards
     section_prefix: ["Looker functionality", "Dashboard (Netskope Lib)"]
     component: looker-dashboards
-    owner: TBD
+    owner: "@ns-mhirwani"
     cases: 1767
 
   - key: looker-events
     section_prefix: ["Looker functionality", "Events"]
     component: looker-events
-    owner: TBD
+    owner: "@ns-mhirwani"
     cases: 761
 
   - key: looker-system-integration
     section_prefix: ["Looker functionality", "System & Integration Testing"]
     component: looker-integration
-    owner: TBD
+    owner: "@ns-mhirwani"
     cases: 182
 
   - key: looker-negative
     section_prefix: ["Looker functionality", "Negative Testing"]
     component: looker-negative
-    owner: TBD
+    owner: "@ns-mhirwani"
     cases: 18
 
   - key: looker-misc
     section_prefix: ["Looker functionality"]
     component: looker-misc
-    owner: TBD
+    owner: "@ns-mhirwani"
     cases: 11
 
   - key: deprecated
     section_prefix: ["Deprecated"]
     component: deprecated
-    owner: TBD
+    owner: "@ns-mhirwani"
     cases: 56
 
   - key: trino-sql-rewriter
     section_prefix: ["Trino SQL Re-Writer"]
     component: trino-sql-rewriter
-    owner: TBD
+    owner: "@ns-mhirwani"
     cases: 30
 
   - key: naa-tenant-provisioner
     section_prefix: ["NAA Tenant Provisioner"]
     component: naa-tenant-provisioner
-    owner: TBD
+    owner: "@ns-mhirwani"
     cases: 20
 
   - key: data-pipeline
     section_prefix: ["Data Pipeline"]
     component: data-pipeline
-    owner: TBD
+    owner: "@ns-mhirwani"
     cases: 19
 
   - key: schema-evolution
     section_prefix: ["Schema Evolution"]
     component: schema-evolution
-    owner: TBD
+    owner: "@ns-mhirwani"
     cases: 16
 
   - key: microsoft-information-protection
     section_prefix: ["Microsoft Information Protection"]
     component: mip-enrichment
-    owner: TBD
+    owner: "@ns-mhirwani"
     cases: 12
 
   - key: naa-ui
     section_prefix: ["NAA UI"]
     component: naa-ui
-    owner: TBD
+    owner: "@ns-mhirwani"
     cases: 8

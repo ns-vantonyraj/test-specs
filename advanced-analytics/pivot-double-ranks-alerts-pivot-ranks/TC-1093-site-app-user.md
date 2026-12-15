@@ -5,7 +5,7 @@ title: site-app-user
 product: Advanced Analytics
 feature: Pivot / Double Ranks Alerts - Pivot Ranks
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

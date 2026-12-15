@@ -5,7 +5,7 @@ title: As a user, I should see tenant_metadata view display the events
 product: Advanced Analytics
 feature: Industry Benchmark View and Tables Industry Benchmark View
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

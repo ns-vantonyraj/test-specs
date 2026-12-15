@@ -5,7 +5,7 @@ title: Simulate the empty BQ Table Field
 product: Advanced Analytics
 feature: Negative Testing Negative Functional Test
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

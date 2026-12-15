@@ -5,7 +5,7 @@ title: Incidents - array-shaped dlp_data_identifiers folds into entity_name-to-c
 product: Advanced Analytics
 feature: The Major Data Collections Incident Events
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

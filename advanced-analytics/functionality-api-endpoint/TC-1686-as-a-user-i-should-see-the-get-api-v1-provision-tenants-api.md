@@ -6,7 +6,7 @@ title: As a user, I should see the GET /api/v1/provision/tenants  /api/v1/provis
 product: Advanced Analytics
 feature: Functionality API Endpoint
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

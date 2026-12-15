@@ -5,7 +5,7 @@ title: Validate Download PDF functionality
 product: Advanced Analytics
 feature: NAA P1 Dashboard Web Transaction SSL Errors - correct
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

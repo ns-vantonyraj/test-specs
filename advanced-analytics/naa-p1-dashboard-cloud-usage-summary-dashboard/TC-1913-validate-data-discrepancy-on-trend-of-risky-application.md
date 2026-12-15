@@ -7,7 +7,7 @@ title: 'Validate Data Discrepancy on Trend of Risky Application Usage
 product: Advanced Analytics
 feature: NAA P1 Dashboard Cloud Usage Summary-Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

@@ -5,7 +5,7 @@ title: RBAC user-OU change - OU propagates to the per-tenant userou iceberg tabl
 product: Advanced Analytics
 feature: RBACv3 Usergroups
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

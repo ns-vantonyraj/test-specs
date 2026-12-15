@@ -5,7 +5,7 @@ title: Validate Filters on the explorer of Trend of Risky Cloud Applications &am
 product: Advanced Analytics
 feature: NAA P2 Dashboard User/Organization Unit Summary dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

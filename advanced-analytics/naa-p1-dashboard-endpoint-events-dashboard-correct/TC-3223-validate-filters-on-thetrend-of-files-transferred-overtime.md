@@ -7,7 +7,7 @@ title: 'Validate Filters on theTrend of Files Transferred Overtime by File Size
 product: Advanced Analytics
 feature: NAA P1 Dashboard Endpoint Events Dashboard - correct
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

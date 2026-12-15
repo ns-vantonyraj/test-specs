@@ -5,7 +5,7 @@ title: Validate Data Discrepancy on Top Non Enterprise-Ready Apps by Uploads Wid
 product: Advanced Analytics
 feature: NAA P1 Dashboard Cloud Risk Assessment QBR-dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

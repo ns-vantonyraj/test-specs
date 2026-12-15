@@ -5,7 +5,7 @@ title: Filter on User IP CIDR Range IP Filters for Network Events
 product: Advanced Analytics
 feature: Looker Features IP Range Filter
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

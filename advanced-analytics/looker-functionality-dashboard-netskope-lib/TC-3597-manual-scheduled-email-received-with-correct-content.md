@@ -5,7 +5,7 @@ title: 'Manual: scheduled email received with correct content'
 product: Advanced Analytics
 feature: Looker functionality Dashboard (Netskope Lib)
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

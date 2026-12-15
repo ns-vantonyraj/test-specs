@@ -5,7 +5,7 @@ title: "Validate Filters on explorer of IaaS Inline User Account Summary  \nwidg
 product: Advanced Analytics
 feature: NAA P2 Dashboard Unsanctioned IaaS Summary dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

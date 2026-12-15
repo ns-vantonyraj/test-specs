@@ -5,7 +5,7 @@ title: Test aisec_all_dimensions_combined
 product: Advanced Analytics
 feature: Alerts AI Security Guardrails
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

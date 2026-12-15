@@ -5,7 +5,7 @@ title: Validate Filters on Amount of Data Movement  widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard Data Security Posture Management Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

@@ -5,7 +5,7 @@ title: organization_unit startswith saves and compiles to right-anchored like
 product: Advanced Analytics
 feature: System & Integration Testing RBAC V3 Query Override
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

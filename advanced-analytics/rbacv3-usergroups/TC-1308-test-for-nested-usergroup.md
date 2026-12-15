@@ -5,7 +5,7 @@ title: Test for Nested Usergroup
 product: Advanced Analytics
 feature: RBACv3 Usergroups
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

@@ -7,7 +7,7 @@ title: 'Validate Filters on the explorer of Open DLP Incidents
 product: Advanced Analytics
 feature: NAA P1 Dashboard DLP Incidents Status Monitoring  Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

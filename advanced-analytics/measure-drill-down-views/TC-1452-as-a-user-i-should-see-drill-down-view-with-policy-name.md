@@ -6,7 +6,7 @@ title: As a user I should see drill down view with Policy Name, Enforce Policy N
 product: Advanced Analytics
 feature: Measure Drill-down Views
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

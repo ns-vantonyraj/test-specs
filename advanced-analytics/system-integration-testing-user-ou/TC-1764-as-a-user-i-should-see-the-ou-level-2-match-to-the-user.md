@@ -5,7 +5,7 @@ title: As a user, I should see the OU Level 2 match to the user name on Major Ev
 product: Advanced Analytics
 feature: System & Integration Testing User OU
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

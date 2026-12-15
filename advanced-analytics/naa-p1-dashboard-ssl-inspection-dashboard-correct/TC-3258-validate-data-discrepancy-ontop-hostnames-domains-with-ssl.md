@@ -5,7 +5,7 @@ title: Validate Data Discrepancy onTop Hostnames/Domains with SSL Inspection wid
 product: Advanced Analytics
 feature: NAA P1 Dashboard SSL Inspection Dashboard - correct
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

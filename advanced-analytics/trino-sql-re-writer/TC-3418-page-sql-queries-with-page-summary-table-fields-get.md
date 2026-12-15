@@ -5,7 +5,7 @@ title: '[Page] sql queries with page_summary table fields get rewritten.'
 product: Advanced Analytics
 feature: Trino SQL Re-Writer
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

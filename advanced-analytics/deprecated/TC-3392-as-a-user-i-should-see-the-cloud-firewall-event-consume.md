@@ -5,7 +5,7 @@ title: As a user, I should see the cloud firewall event consume to common / tena
 product: Advanced Analytics
 feature: Deprecated
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P3
 category:
 - functional

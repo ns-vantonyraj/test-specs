@@ -5,7 +5,7 @@ title: Transactions - check 'RTP Action'   dimension should match to the correct
 product: Advanced Analytics
 feature: The Major Data Collections Transaction events
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P3
 category:
 - functional

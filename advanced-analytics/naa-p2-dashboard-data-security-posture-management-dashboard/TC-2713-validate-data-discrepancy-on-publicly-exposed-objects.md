@@ -5,7 +5,7 @@ title: Validate Data Discrepancy on Publicly exposed objects with sensitive data
 product: Advanced Analytics
 feature: NAA P2 Dashboard Data Security Posture Management Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

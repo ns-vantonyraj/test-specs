@@ -5,7 +5,7 @@ title: All dashboard PDF downloads render non-empty output
 product: Advanced Analytics
 feature: Looker functionality Dashboard (Netskope Lib)
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

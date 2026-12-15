@@ -5,7 +5,7 @@ title: Validate Data Discrepancy on API Protection DLP Policies Alert Trend widg
 product: Advanced Analytics
 feature: NAA P1 Dashboard DLP Policies Dashboard - correct
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

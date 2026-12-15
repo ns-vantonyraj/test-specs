@@ -5,7 +5,7 @@ title: Validate Filters on the explorer ofPosture Findings widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard SaaS Security Posture Management - Compliance Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

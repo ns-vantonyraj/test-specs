@@ -5,7 +5,7 @@ title: Validate Filters on Trend of Bytes Downloaded by Application Score (CCL) 
 product: Advanced Analytics
 feature: NAA P2 Dashboard Data Governance & Privacy Dashboard Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

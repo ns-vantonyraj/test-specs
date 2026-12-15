@@ -7,7 +7,7 @@ title: 'Validate Filters on the explorer of Publicly Exposed Files with DLP Viol
 product: Advanced Analytics
 feature: NAA P1 Dashboard DLP Policies Dashboard - correct
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

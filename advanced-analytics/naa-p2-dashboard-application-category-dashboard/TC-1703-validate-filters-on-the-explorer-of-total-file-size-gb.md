@@ -5,7 +5,7 @@ title: Validate Filters on the explorer of Total File Size (GB) widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard Application Category Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

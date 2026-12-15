@@ -5,7 +5,7 @@ title: NAA UI interactions — Transaction Events filter operator restriction (W
 product: Advanced Analytics
 feature: NAA UI
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

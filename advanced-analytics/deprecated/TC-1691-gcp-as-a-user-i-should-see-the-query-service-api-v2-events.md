@@ -6,7 +6,7 @@ title: '[GCP] As a User, I should see the Query Service ({"/api/v2/events/token/
 product: Advanced Analytics
 feature: Deprecated
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

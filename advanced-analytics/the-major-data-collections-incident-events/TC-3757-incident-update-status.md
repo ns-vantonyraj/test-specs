@@ -5,7 +5,7 @@ title: Incident update - status
 product: Advanced Analytics
 feature: The Major Data Collections Incident Events
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

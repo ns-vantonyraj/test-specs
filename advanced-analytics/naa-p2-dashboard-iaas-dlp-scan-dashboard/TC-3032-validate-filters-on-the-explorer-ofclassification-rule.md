@@ -5,7 +5,7 @@ title: Validate Filters on the explorer ofClassification (Rule) Summary Widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard IaaS DLP Scan Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

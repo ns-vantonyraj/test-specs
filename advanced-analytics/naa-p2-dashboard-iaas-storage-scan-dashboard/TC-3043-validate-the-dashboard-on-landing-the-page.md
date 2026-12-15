@@ -5,7 +5,7 @@ title: Validate the dashboard on landing the page
 product: Advanced Analytics
 feature: NAA P2 Dashboard IaaS Storage Scan Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

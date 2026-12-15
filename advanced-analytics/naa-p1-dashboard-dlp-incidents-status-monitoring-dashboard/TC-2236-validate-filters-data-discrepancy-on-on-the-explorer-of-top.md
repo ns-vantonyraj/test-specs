@@ -7,7 +7,7 @@ title: 'Validate Filters Data Discrepancy on  on the explorer of Top Open DLP In
 product: Advanced Analytics
 feature: NAA P1 Dashboard DLP Incidents Status Monitoring  Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

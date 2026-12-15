@@ -5,7 +5,7 @@ title: Validate Filters on API Protection DLP Policies &amp; Resulting Actions w
 product: Advanced Analytics
 feature: NAA P1 Dashboard DLP Policies Dashboard - correct
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

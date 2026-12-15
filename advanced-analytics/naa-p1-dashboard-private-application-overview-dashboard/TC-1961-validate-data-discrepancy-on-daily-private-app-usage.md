@@ -5,7 +5,7 @@ title: 'Validate Data Discrepancy on Daily Private App Usage by #Users and Total
 product: Advanced Analytics
 feature: NAA P1 Dashboard Private Application Overview-dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

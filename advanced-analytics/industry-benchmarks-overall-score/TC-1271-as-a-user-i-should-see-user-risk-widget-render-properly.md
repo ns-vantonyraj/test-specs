@@ -5,7 +5,7 @@ title: As a user, I should see User Risk Widget render properly under Industry B
 product: Advanced Analytics
 feature: Industry Benchmarks Overall Score
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

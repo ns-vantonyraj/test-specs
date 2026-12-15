@@ -5,7 +5,7 @@ title: As a user, I should see custom_number_users_buckets data ingested from UR
 product: Advanced Analytics
 feature: Industry Benchmark View and Tables Industry Metadata Table
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

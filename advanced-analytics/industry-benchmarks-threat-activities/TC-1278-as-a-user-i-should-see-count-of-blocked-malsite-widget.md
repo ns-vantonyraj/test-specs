@@ -5,7 +5,7 @@ title: As a user, I should see Count of Blocked Malsite Widget render properly u
 product: Advanced Analytics
 feature: Industry Benchmarks Threat Activities
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

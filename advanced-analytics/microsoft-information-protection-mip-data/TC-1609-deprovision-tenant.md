@@ -5,7 +5,7 @@ title: Deprovision tenant
 product: Advanced Analytics
 feature: Microsoft Information Protection MIP Data
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P0
 category:
 - functional

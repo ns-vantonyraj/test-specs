@@ -5,7 +5,7 @@ title: 'Validate Data Discrepancy onDLP Alert Trending by #Objects widget'
 product: Advanced Analytics
 feature: NAA P2 Dashboard IaaS DLP Scan Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

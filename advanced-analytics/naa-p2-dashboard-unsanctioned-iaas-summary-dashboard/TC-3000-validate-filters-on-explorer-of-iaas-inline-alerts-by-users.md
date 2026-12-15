@@ -6,7 +6,7 @@ title: 'Validate Filters on explorer of IaaS Inline Alerts by Users, Application
 product: Advanced Analytics
 feature: NAA P2 Dashboard Unsanctioned IaaS Summary dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

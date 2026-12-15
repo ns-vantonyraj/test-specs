@@ -5,7 +5,7 @@ title: As a user, I should see the Skope IT Content USB data display same as loo
 product: Advanced Analytics
 feature: EPDLP Events MISC
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P3
 category:
 - functional

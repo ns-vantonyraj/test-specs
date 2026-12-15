@@ -6,7 +6,7 @@ title: As a user, I should see Users with UEBA Policy Violations Widget render p
 product: Advanced Analytics
 feature: Industry Benchmarks User Risk
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

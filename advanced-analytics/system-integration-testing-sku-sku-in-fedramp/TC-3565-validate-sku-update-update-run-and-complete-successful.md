@@ -5,7 +5,7 @@ title: Validate sku update update run and complete successful
 product: Advanced Analytics
 feature: System & Integration Testing SKU + SKU in Fedramp
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

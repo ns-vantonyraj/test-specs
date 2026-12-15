@@ -7,7 +7,7 @@ title: 'Validate Filters Data Discrepancy  on the explorer of Top 15 Categories 
 product: Advanced Analytics
 feature: NAA P1 Dashboard Security Leader-Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

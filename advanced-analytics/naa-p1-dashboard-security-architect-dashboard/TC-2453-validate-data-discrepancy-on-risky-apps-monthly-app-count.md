@@ -5,7 +5,7 @@ title: Validate Data Discrepancy on Risky Apps - Monthly App Count widget
 product: Advanced Analytics
 feature: NAA P1 Dashboard Security Architect Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

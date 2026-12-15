@@ -5,7 +5,7 @@ title: As a user, I should see Risk Score for Current Period Widget render prope
 product: Advanced Analytics
 feature: Industry Benchmarks Overall Score
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

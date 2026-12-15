@@ -5,7 +5,7 @@ title: 'Validate Filters on # Users with Bulk Download Alerts  Widget'
 product: Advanced Analytics
 feature: NAA P1 Dashboard Insider Threat Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

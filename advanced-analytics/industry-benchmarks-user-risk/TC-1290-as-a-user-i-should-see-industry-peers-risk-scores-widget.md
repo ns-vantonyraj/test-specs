@@ -5,7 +5,7 @@ title: As a user, I should see Industry Peers Risk Scores Widget render properly
 product: Advanced Analytics
 feature: Industry Benchmarks User Risk
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

@@ -5,7 +5,7 @@ title: As a user I should see the Tenant UI include the Endpoint Event under the
 product: Advanced Analytics
 feature: Events Data Collections
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

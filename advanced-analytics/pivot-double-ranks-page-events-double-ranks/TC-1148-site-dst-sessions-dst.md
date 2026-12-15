@@ -5,7 +5,7 @@ title: site-dst-sessions-dst
 product: Advanced Analytics
 feature: Pivot / Double Ranks Page events - Double ranks
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

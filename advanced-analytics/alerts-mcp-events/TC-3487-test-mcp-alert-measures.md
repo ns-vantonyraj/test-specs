@@ -5,7 +5,7 @@ title: test_mcp_alert_measures
 product: Advanced Analytics
 feature: Alerts MCP Events
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

@@ -5,7 +5,7 @@ title: Validate Filters on the explorer of Exposed Storage Bucket Subtotal Chart
 product: Advanced Analytics
 feature: NAA P2 Dashboard IaaS DLP Scan Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

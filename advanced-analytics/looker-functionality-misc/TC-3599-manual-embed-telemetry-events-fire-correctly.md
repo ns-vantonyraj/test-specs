@@ -5,7 +5,7 @@ title: 'Manual: embed telemetry events fire correctly'
 product: Advanced Analytics
 feature: Looker functionality MISC
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

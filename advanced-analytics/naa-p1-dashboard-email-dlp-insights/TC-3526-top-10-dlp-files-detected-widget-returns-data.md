@@ -5,7 +5,7 @@ title: Top 10 DLP Files Detected widget returns data
 product: Advanced Analytics
 feature: NAA P1 Dashboard Email DLP Insights
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

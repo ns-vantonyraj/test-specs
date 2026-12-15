@@ -5,7 +5,7 @@ title: Test the looker attribute to switch between new/old RBAC implementation
 product: Advanced Analytics
 feature: RBACv3 Looker related tests
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

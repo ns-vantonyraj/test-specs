@@ -7,7 +7,7 @@ title: 'Validate Data Discrepancy on Trend of Allowed/Blocked Traffic (past 90 d
 product: Advanced Analytics
 feature: NAA P1 Dashboard CISO Dashboard_Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

@@ -5,7 +5,7 @@ title: Validate Data Discrepancy on Trend of Alerts for Top 5 Organization Units
 product: Advanced Analytics
 feature: NAA P2 Dashboard CISO Dashboard with Top OUs Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

@@ -5,7 +5,7 @@ title: As a user, I should see the Kafka mirror maker display the topics
 product: Advanced Analytics
 feature: Kafka Mirror Maker
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

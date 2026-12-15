@@ -5,7 +5,7 @@ title: Incident Events - Measures - Sum - File Size
 product: Advanced Analytics
 feature: The Major Data Collections Incident Events
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

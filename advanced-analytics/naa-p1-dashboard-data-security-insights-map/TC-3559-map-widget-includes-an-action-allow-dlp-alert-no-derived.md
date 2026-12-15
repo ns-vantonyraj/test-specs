@@ -5,7 +5,7 @@ title: Map widget includes an action='allow' DLP alert (no derived_action exclus
 product: Advanced Analytics
 feature: NAA P1 Dashboard Data Security Insights Map
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

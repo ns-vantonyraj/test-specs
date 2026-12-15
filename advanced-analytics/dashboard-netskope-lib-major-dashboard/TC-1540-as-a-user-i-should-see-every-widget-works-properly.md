@@ -5,7 +5,7 @@ title: As a user, I should see every widget works properly on Network Admin with
 product: Advanced Analytics
 feature: Dashboard (Netskope Lib) Major Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

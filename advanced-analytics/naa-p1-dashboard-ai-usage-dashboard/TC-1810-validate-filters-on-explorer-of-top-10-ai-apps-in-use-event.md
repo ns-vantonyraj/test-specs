@@ -5,7 +5,7 @@ title: Validate Filters on explorer of Top 10 AI Apps in Use (Event &amp; User C
 product: Advanced Analytics
 feature: NAA P1 Dashboard AI Usage dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

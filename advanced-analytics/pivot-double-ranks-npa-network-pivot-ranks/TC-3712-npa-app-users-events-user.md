@@ -5,7 +5,7 @@ title: npa-app-users-events-user
 product: Advanced Analytics
 feature: Pivot / Double Ranks NPA (Network) Pivot ranks
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

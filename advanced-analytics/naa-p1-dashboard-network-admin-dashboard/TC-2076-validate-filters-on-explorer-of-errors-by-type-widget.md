@@ -7,7 +7,7 @@ title: 'Validate Filters on explorer of Errors by Type
 product: Advanced Analytics
 feature: NAA P1 Dashboard Network Admin-Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

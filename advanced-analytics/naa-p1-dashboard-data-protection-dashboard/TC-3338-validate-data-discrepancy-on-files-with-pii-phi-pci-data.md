@@ -7,7 +7,7 @@ title: 'Validate Data Discrepancy on Files with PII/PHI/PCI Data this period
 product: Advanced Analytics
 feature: NAA P1 Dashboard Data Protection Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

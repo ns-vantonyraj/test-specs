@@ -5,7 +5,7 @@ title: App events - Pivot Ranks
 product: Advanced Analytics
 feature: Looker Features Pivot / Double Ranks
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

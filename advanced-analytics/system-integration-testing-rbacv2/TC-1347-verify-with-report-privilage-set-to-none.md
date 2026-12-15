@@ -5,7 +5,7 @@ title: Verify with Report privilage set to None
 product: Advanced Analytics
 feature: System & Integration Testing RBACv2
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

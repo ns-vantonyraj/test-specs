@@ -5,7 +5,7 @@ title: As a user, I should see all the Widget render properly under Industry Ben
 product: Advanced Analytics
 feature: Industry Benchmarks
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

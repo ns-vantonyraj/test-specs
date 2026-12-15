@@ -5,7 +5,7 @@ title: Tenant creation should go through new event based path for provision
 product: Advanced Analytics
 feature: NAA Tenant Provisioner Event Driven Tenant Creatoin
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

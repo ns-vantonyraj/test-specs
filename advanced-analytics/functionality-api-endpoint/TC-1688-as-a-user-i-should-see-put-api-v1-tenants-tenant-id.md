@@ -5,7 +5,7 @@ title: As a user, I should see PUT /api/v1/tenants/{tenant_id}/features/{feature
 product: Advanced Analytics
 feature: Functionality API Endpoint
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

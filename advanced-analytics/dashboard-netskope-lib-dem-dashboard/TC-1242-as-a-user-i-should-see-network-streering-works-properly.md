@@ -5,7 +5,7 @@ title: As a user, I should see Network Streering works properly on the Looker ex
 product: Advanced Analytics
 feature: Dashboard (Netskope Lib) DEM Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

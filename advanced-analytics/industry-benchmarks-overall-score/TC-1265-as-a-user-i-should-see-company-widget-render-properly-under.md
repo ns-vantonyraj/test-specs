@@ -5,7 +5,7 @@ title: As a user, I should see Company Widget render properly under Industry Ben
 product: Advanced Analytics
 feature: Industry Benchmarks Overall Score
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

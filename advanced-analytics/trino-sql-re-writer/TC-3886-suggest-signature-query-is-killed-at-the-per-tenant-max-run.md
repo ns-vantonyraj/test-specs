@@ -5,7 +5,7 @@ title: Suggest-signature query is killed at the per-tenant max run time (EXPLORA
 product: Advanced Analytics
 feature: Trino SQL Re-Writer
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

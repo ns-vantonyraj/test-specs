@@ -7,7 +7,7 @@ title: 'Validate Filters on Top 10 Categories by Bytes Uploaded/Downloaded
 product: Advanced Analytics
 feature: NAA P1 Dashboard Cloud Usage Summary-Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

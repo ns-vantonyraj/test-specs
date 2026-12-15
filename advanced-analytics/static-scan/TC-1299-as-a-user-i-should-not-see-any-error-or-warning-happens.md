@@ -5,7 +5,7 @@ title: As a user, I should not see any error or warning happens when do the Look
 product: Advanced Analytics
 feature: Static Scan
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

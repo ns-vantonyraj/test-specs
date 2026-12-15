@@ -7,7 +7,7 @@ title: 'Validate Filters on Top 20 Policies &amp; Rules with DLP Violations
 product: Advanced Analytics
 feature: NAA P1 Dashboard Data Protection Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

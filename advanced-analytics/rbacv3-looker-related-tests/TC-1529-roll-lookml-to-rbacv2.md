@@ -5,7 +5,7 @@ title: Roll LookML to RBACv2
 product: Advanced Analytics
 feature: RBACv3 Looker related tests
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

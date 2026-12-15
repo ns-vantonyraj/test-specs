@@ -5,7 +5,7 @@ title: Validate Data Discrepancy on Total Size of Files Uploaded/Downloaded widg
 product: Advanced Analytics
 feature: NAA P1 Dashboard Application Activity Summary_Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

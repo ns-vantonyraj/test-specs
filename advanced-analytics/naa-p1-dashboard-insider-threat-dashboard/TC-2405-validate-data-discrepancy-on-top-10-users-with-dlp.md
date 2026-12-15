@@ -5,7 +5,7 @@ title: Validate Data Discrepancy on Top 10 Users With DLP Violations Who Chose t
 product: Advanced Analytics
 feature: NAA P1 Dashboard Insider Threat Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

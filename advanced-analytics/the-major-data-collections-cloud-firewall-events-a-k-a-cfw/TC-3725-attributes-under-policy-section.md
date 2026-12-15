@@ -5,7 +5,7 @@ title: Attributes under Policy section
 product: Advanced Analytics
 feature: The Major Data Collections Cloud Firewall events a.k.a CFW events
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

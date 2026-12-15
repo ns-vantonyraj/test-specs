@@ -5,7 +5,7 @@ title: Validate Filters on Top 20 Risky Applications with Low GDPR Level widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard GDPR Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

@@ -7,7 +7,7 @@ title: 'Validate Filters on the explorer of Allowed/Blocked Sites
 product: Advanced Analytics
 feature: NAA P1 Dashboard CISO Dashboard_Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

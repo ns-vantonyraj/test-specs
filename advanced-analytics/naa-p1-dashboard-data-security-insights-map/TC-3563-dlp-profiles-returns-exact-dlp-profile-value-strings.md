@@ -5,7 +5,7 @@ title: DLP Profiles returns exact dlp_profile value strings in relative order
 product: Advanced Analytics
 feature: NAA P1 Dashboard Data Security Insights Map
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

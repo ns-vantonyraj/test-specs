@@ -5,7 +5,7 @@ title: Validate Data Discrepancy on Applications accessed from outside of EU wid
 product: Advanced Analytics
 feature: NAA P2 Dashboard GDPR Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

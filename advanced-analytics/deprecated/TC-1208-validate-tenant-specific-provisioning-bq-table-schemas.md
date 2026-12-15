@@ -5,7 +5,7 @@ title: Validate tenant specific provisioning BQ table schemas for a newly provis
 product: Advanced Analytics
 feature: Deprecated
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

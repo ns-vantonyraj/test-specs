@@ -5,7 +5,7 @@ title: 'Validate Data Discrepancy onTrend of Top Application by # Sessions widge
 product: Advanced Analytics
 feature: NAA P2 Dashboard Application Category Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

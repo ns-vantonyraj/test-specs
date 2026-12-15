@@ -5,7 +5,7 @@ title: Validate Data Discrepancy onIaaS Critical CSA Alerts by Account (Top 10) 
 product: Advanced Analytics
 feature: NAA P2 Dashboard IaaS CSA Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

@@ -5,7 +5,7 @@ title: As a user, I should see % Change from Previous 7 Days Widget render prope
 product: Advanced Analytics
 feature: Industry Benchmarks Overall Score
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

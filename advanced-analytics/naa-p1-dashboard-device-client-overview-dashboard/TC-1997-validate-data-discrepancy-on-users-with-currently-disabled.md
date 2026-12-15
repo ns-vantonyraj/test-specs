@@ -5,7 +5,7 @@ title: Validate Data Discrepancy on Users With Currently Disabled Devices Widget
 product: Advanced Analytics
 feature: NAA P1 Dashboard Device Client Overview-Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

@@ -5,7 +5,7 @@ title: Validate Data Discrepancy on Users Triggering Alerts by OU widget
 product: Advanced Analytics
 feature: NAA P1 Dashboard DLP Policies Dashboard - correct
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

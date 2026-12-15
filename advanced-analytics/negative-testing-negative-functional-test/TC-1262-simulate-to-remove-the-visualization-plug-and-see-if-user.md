@@ -6,7 +6,7 @@ title: Simulate to remove the visualization plug and see if user is able to gene
 product: Advanced Analytics
 feature: Negative Testing Negative Functional Test
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

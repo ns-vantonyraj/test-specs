@@ -6,7 +6,7 @@ title: As a user, I should see the Tenant table status enable to 1 updated after
 product: Advanced Analytics
 feature: NAA Tenant Provisioner New Customer Onboarding (Not Enabled the NAA)
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

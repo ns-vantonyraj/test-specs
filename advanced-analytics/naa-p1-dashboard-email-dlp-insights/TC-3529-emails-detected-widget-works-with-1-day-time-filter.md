@@ -5,7 +5,7 @@ title: Emails Detected widget works with 1-day time filter
 product: Advanced Analytics
 feature: NAA P1 Dashboard Email DLP Insights
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

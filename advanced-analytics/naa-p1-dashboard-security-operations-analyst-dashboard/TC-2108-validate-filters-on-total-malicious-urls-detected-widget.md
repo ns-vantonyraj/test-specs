@@ -5,7 +5,7 @@ title: "Validate Filters on Total malicious URLs detected\r\nwidget"
 product: Advanced Analytics
 feature: NAA P1 Dashboard Security Operations Analyst_Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

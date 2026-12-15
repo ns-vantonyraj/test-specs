@@ -7,7 +7,7 @@ title: 'Validate Data Discrepancy on Public Buckets
 product: Advanced Analytics
 feature: NAA P2 Dashboard IaaS Storage Scan Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

@@ -5,7 +5,7 @@ title: Incidents - SMTP-proxy incident keeps its DLP-side fields in the Incident
 product: Advanced Analytics
 feature: The Major Data Collections Incident Events
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

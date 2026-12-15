@@ -5,7 +5,7 @@ title: nap-org-user-devices-devices
 product: Advanced Analytics
 feature: Pivot / Double Ranks NPA (Network) Double ranks
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

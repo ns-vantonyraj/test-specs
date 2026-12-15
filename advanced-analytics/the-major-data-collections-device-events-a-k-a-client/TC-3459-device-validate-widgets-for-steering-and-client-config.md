@@ -5,7 +5,7 @@ title: Device - Validate widgets for steering and client config looker dimension
 product: Advanced Analytics
 feature: The Major Data Collections Device Events a.k.a Client Status Events
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

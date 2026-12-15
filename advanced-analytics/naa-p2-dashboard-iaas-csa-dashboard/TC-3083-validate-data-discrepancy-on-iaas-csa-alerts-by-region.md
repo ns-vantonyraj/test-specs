@@ -5,7 +5,7 @@ title: Validate Data Discrepancy on IaaS CSA Alerts by Region Widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard IaaS CSA Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

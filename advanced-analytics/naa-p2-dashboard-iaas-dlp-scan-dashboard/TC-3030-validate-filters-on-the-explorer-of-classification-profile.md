@@ -5,7 +5,7 @@ title: Validate filters on the explorer of Classification (Profile) Summary widg
 product: Advanced Analytics
 feature: NAA P2 Dashboard IaaS DLP Scan Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

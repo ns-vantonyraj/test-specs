@@ -5,7 +5,7 @@ title: "Validate Data Discrepancy on Percentage of Users Querying AI Apps\r\nwid
 product: Advanced Analytics
 feature: NAA P1 Dashboard AI Usage dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

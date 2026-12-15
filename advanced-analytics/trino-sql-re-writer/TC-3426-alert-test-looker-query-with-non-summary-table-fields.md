@@ -5,7 +5,7 @@ title: '[Alert] test looker query with non summary table fields'
 product: Advanced Analytics
 feature: Trino SQL Re-Writer
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

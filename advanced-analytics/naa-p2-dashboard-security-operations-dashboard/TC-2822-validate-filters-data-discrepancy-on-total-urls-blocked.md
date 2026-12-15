@@ -5,7 +5,7 @@ title: Validate Filters Data Discrepancy  on Total URLs blocked this period widg
 product: Advanced Analytics
 feature: NAA P2 Dashboard Security Operations Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

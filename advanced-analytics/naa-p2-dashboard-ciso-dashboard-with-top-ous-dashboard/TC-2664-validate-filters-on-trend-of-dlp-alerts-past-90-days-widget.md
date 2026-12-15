@@ -5,7 +5,7 @@ title: 'Validate Filters on Trend of # DLP Alerts (past 90 days)  widget'
 product: Advanced Analytics
 feature: NAA P2 Dashboard CISO Dashboard with Top OUs Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

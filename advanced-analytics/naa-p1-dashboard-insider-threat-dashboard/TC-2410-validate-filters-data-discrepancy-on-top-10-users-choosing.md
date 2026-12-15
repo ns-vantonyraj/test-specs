@@ -5,7 +5,7 @@ title: Validate Filters Data Discrepancy on Top 10 Users Choosing to Proceed whe
 product: Advanced Analytics
 feature: NAA P1 Dashboard Insider Threat Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

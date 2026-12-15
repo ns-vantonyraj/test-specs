@@ -6,7 +6,7 @@ title: As a existing Netskope Customer, I should see the feature flag table's fe
 product: Advanced Analytics
 feature: NAA Tenant Provisioner Netskope Existing Customer First Purchase NAA
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

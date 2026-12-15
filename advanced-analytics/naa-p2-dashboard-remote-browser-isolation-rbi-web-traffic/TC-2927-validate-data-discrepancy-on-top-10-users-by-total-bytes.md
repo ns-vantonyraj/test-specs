@@ -5,7 +5,7 @@ title: Validate Data Discrepancy on Top 10 Users by Total Bytes Isolated  widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard Remote Browser Isolation (RBI) Web Traffic Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

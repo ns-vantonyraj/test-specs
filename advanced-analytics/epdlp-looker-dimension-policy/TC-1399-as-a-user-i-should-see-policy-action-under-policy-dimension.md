@@ -5,7 +5,7 @@ title: As a user I should see Policy Action under policy dimension
 product: Advanced Analytics
 feature: EPDLP Looker dimension policy
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P3
 category:
 - functional

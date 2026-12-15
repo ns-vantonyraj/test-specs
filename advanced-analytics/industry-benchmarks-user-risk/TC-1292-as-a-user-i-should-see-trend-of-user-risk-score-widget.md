@@ -5,7 +5,7 @@ title: As a user, I should see Trend of User Risk Score Widget render properly u
 product: Advanced Analytics
 feature: Industry Benchmarks User Risk
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

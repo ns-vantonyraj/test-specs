@@ -5,7 +5,7 @@ title: 'CFW Events - Measures - #Device Types'
 product: Advanced Analytics
 feature: The Major Data Collections Cloud Firewall events a.k.a CFW events
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

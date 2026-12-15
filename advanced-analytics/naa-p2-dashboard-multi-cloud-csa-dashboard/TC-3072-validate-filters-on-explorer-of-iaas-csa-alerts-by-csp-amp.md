@@ -5,7 +5,7 @@ title: Validate Filters on explorer of IaaS CSA Alerts by CSP &amp; Account ID w
 product: Advanced Analytics
 feature: NAA P2 Dashboard Multi Cloud CSA Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

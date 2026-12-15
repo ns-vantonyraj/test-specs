@@ -5,7 +5,7 @@ title: As a user, I should see the Cloud Firewall Events shows on the Looker Exp
 product: Advanced Analytics
 feature: Events Data Collections
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

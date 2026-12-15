@@ -5,7 +5,7 @@ title: Period over time frame - year
 product: Advanced Analytics
 feature: Dashboard (Netskope Lib) Period over Period
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

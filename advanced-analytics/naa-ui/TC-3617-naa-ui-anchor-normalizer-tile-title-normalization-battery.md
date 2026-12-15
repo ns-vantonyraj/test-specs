@@ -5,7 +5,7 @@ title: NAA UI anchor normalizer — tile title normalization battery
 product: Advanced Analytics
 feature: NAA UI
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

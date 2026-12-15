@@ -5,7 +5,7 @@ title: Validate Filters on Total Files with DLP detected this period widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard Security Operations Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

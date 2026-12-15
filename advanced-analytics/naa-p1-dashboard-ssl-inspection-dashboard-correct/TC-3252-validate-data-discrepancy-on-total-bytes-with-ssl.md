@@ -5,7 +5,7 @@ title: "Validate Data Discrepancy on Total Bytes with SSL inspection\n widget"
 product: Advanced Analytics
 feature: NAA P1 Dashboard SSL Inspection Dashboard - correct
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

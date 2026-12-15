@@ -5,7 +5,7 @@ title: As a user, I should see Threat Activities Widget render properly under In
 product: Advanced Analytics
 feature: Industry Benchmarks The Netskope Industry Comparison Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

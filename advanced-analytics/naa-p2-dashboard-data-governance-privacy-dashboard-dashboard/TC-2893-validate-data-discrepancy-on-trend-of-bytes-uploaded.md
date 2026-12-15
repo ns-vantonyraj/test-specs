@@ -5,7 +5,7 @@ title: Validate Data Discrepancy on Trend of Bytes Uploaded by Application Score
 product: Advanced Analytics
 feature: NAA P2 Dashboard Data Governance & Privacy Dashboard Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

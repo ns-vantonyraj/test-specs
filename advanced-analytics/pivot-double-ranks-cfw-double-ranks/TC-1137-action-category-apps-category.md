@@ -5,7 +5,7 @@ title: action-category-#apps-category
 product: Advanced Analytics
 feature: Pivot / Double Ranks CFW Double Ranks
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

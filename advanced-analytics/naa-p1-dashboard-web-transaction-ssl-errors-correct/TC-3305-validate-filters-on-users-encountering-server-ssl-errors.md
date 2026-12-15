@@ -5,7 +5,7 @@ title: Validate Filters on Users Encountering Server SSL Errors widget
 product: Advanced Analytics
 feature: NAA P1 Dashboard Web Transaction SSL Errors - correct
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

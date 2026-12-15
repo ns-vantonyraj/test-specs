@@ -5,7 +5,7 @@ title: 'Validate Filters on Inline DLP Policies Alert: Rules triggered &amp; Res
 product: Advanced Analytics
 feature: NAA P1 Dashboard DLP Policies Dashboard - correct
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

@@ -5,7 +5,7 @@ title: Naa provisioner new tenant schema columns
 product: Advanced Analytics
 feature: Schema Evolution ENG-1352861 alert&epdlp schema evolution
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

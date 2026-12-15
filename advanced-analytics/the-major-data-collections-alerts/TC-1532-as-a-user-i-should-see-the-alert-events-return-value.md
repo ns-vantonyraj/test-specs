@@ -5,7 +5,7 @@ title: As a user, I should see the alert events return value for shared_credenti
 product: Advanced Analytics
 feature: The Major Data Collections Alerts
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P3
 category:
 - functional

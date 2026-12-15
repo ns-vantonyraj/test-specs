@@ -5,7 +5,7 @@ title: As a user, i should see the custom attribute return value for the network
 product: Advanced Analytics
 feature: System & Integration Testing Custom attributes
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

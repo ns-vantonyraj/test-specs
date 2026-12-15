@@ -7,7 +7,7 @@ title: 'Validate Data Discrepancy on Publicly Exposed Files with DLP Violations
 product: Advanced Analytics
 feature: NAA P1 Dashboard DLP Policies Dashboard - correct
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

@@ -5,7 +5,7 @@ title: epdlp 'app' absent field lands NULL
 product: Advanced Analytics
 feature: Schema Evolution ENG-1344184 epdlp 'app' column (schema evolution)
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

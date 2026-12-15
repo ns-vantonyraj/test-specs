@@ -5,7 +5,7 @@ title: Widget count guard validates 22 widget tests exist
 product: Advanced Analytics
 feature: NAA P1 Dashboard Email DLP Insights
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P3
 category:
 - functional

@@ -5,7 +5,7 @@ title: RBAC - CFW group-scoped admin sees every usergroup member regardless of U
 product: Advanced Analytics
 feature: RBACv3 RBAC misc tests
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

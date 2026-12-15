@@ -5,7 +5,7 @@ title: "Validate Data Discrepancy on Top 20 User Groups with High AI Usage\r\nwi
 product: Advanced Analytics
 feature: NAA P1 Dashboard AI Usage dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

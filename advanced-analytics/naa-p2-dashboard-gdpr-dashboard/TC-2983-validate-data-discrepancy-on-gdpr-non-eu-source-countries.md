@@ -5,7 +5,7 @@ title: Validate Data Discrepancy on GDPR - Non EU Source Countries to EU Destina
 product: Advanced Analytics
 feature: NAA P2 Dashboard GDPR Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

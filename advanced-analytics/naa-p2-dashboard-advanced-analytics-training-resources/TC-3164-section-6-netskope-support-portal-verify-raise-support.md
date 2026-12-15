@@ -5,7 +5,7 @@ title: 'Section 6: Netskope Support Portal - Verify "Raise support cases here." 
 product: Advanced Analytics
 feature: NAA P2 Dashboard Advanced Analytics Training Resources
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

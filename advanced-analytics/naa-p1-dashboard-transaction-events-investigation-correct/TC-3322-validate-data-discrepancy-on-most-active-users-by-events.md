@@ -5,7 +5,7 @@ title: 'Validate Data Discrepancy on Most Active Users by #Events widget'
 product: Advanced Analytics
 feature: NAA P1 Dashboard Transaction Events Investigation - correct
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

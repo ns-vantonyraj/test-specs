@@ -5,7 +5,7 @@ title: Validate Data Discrepancy on Justification Reason Information for Blocked
 product: Advanced Analytics
 feature: NAA P2 Dashboard Coaching Policy Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

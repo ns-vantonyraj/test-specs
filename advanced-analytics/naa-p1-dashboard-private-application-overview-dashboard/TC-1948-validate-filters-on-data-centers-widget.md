@@ -5,7 +5,7 @@ title: Validate filters on Data Centers widget
 product: Advanced Analytics
 feature: NAA P1 Dashboard Private Application Overview-dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

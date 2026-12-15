@@ -5,7 +5,7 @@ title: Test with invalid values in provisioner API
 product: Advanced Analytics
 feature: Negative Testing Negative Tests
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

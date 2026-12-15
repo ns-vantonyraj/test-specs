@@ -5,7 +5,7 @@ title: Validate Filters on Justification Reason Information for Proceed users wi
 product: Advanced Analytics
 feature: NAA P2 Dashboard Coaching Policy Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

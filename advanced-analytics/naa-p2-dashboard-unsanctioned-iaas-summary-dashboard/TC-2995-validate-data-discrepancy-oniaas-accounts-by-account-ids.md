@@ -5,7 +5,7 @@ title: Validate Data Discrepancy onIaaS Accounts by Account IDs, and Users widge
 product: Advanced Analytics
 feature: NAA P2 Dashboard Unsanctioned IaaS Summary dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

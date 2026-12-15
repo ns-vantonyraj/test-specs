@@ -5,7 +5,7 @@ title: Validate Filter Data Discrepancy on Trend of Application Upload/Download 
 product: Advanced Analytics
 feature: NAA P1 Dashboard Private Application Overview-dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

@@ -5,7 +5,7 @@ title: Validate Filters onRisky Apps widget
 product: Advanced Analytics
 feature: NAA P1 Dashboard Security Architect Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

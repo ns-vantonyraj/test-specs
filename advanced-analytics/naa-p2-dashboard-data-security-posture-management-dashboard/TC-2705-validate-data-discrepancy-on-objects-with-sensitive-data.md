@@ -5,7 +5,7 @@ title: Validate Data Discrepancy on Objects with sensitive data by app and insta
 product: Advanced Analytics
 feature: NAA P2 Dashboard Data Security Posture Management Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

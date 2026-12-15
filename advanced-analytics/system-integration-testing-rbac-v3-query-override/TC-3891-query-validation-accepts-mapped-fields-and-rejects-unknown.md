@@ -5,7 +5,7 @@ title: Query validation accepts mapped fields and rejects unknown
 product: Advanced Analytics
 feature: System & Integration Testing RBAC V3 Query Override
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

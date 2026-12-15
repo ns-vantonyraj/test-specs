@@ -5,7 +5,7 @@ title: Validate filters onIaaS Critical &amp; High CSA Alerts by Rule (Top 10) w
 product: Advanced Analytics
 feature: NAA P2 Dashboard IaaS CSA Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

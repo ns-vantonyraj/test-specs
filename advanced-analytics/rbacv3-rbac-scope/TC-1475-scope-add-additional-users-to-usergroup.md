@@ -5,7 +5,7 @@ title: Scope - add additional users to usergroup
 product: Advanced Analytics
 feature: RBACv3 RBAC Scope
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

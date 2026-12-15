@@ -7,7 +7,7 @@ title: 'Validate Filters on the explorer of  Trend of Alerts
 product: Advanced Analytics
 feature: NAA P1 Dashboard Application Activity Summary_Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

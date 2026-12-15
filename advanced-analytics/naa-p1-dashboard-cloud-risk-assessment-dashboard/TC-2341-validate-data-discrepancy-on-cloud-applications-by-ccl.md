@@ -7,7 +7,7 @@ title: 'Validate Data Discrepancy on Cloud Applications by CCL
 product: Advanced Analytics
 feature: NAA P1 Dashboard Cloud Risk Assessment-Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

@@ -5,7 +5,7 @@ title: SKU Deletion Retention - aig (AIG, 30d) DAG deletes backdated row, preser
 product: Advanced Analytics
 feature: Data Pipeline SKU Retention
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P3
 category:
 - functional

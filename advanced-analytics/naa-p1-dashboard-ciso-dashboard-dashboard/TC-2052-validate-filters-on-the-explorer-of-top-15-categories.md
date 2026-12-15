@@ -7,7 +7,7 @@ title: 'Validate Filters on the explorer of Top 15 Categories by # of Malicious 
 product: Advanced Analytics
 feature: NAA P1 Dashboard CISO Dashboard_Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

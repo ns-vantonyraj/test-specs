@@ -6,7 +6,7 @@ title: Validate Filters on % of AI apps for which customer data is used for lear
 product: Advanced Analytics
 feature: NAA P2 Dashboard Ai Risk Assessment dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

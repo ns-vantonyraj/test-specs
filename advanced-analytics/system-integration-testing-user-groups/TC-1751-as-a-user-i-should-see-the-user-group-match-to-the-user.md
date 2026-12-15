@@ -5,7 +5,7 @@ title: As a user, I should see the user group match to the user name on CFW Even
 product: Advanced Analytics
 feature: System & Integration Testing User Groups
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

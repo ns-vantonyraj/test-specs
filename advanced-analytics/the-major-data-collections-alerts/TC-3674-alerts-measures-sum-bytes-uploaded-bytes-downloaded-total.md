@@ -5,7 +5,7 @@ title: Alerts - Measures Sum Bytes Uploaded/Bytes Downloaded/Total
 product: Advanced Analytics
 feature: The Major Data Collections Alerts
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

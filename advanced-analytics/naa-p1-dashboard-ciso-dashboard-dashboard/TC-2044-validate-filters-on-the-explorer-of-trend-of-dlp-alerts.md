@@ -7,7 +7,7 @@ title: 'Validate Filters on the explorer of Trend of # DLP Alerts (past 90 days)
 product: Advanced Analytics
 feature: NAA P1 Dashboard CISO Dashboard_Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

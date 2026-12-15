@@ -5,7 +5,7 @@ title: As a user, I should see daily_event_metrics_aggregate view display the ev
 product: Advanced Analytics
 feature: Industry Benchmark View and Tables Industry Benchmark View
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

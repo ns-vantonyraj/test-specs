@@ -5,7 +5,7 @@ title: As a user I should see Sum - Minimum Event Date (Optional) works under me
 product: Advanced Analytics
 feature: EPDLP Looker dimension Measure
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

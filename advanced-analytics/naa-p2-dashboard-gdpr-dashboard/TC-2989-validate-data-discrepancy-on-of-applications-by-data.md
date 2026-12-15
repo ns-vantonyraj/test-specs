@@ -5,7 +5,7 @@ title: 'Validate Data Discrepancy on # of Applications by Data Deletion Terms wi
 product: Advanced Analytics
 feature: NAA P2 Dashboard GDPR Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

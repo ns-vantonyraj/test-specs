@@ -7,7 +7,7 @@ title: 'Validate Filters Data Discrepancy on the explorer of All Traffic Inspect
 product: Advanced Analytics
 feature: NAA P1 Dashboard Security Manager-Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

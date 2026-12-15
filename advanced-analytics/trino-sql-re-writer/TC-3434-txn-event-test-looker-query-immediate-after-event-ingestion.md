@@ -5,7 +5,7 @@ title: '[txn_event] test looker query immediate after event ingestion to base ta
 product: Advanced Analytics
 feature: Trino SQL Re-Writer
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

@@ -5,7 +5,7 @@ title: "Validate Data Discrepancy on Convertor Applications with Data Owned by V
 product: Advanced Analytics
 feature: NAA P1 Dashboard Data Protection Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

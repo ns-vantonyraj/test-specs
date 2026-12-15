@@ -5,7 +5,7 @@ title: Associate Same Role for multiple tenant admins
 product: Advanced Analytics
 feature: RBACv3 RBAC Role tests
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

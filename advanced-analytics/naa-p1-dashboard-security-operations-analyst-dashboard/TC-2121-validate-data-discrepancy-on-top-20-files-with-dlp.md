@@ -7,7 +7,7 @@ title: 'Validate Data Discrepancy on Top 20 Files with DLP Violations
 product: Advanced Analytics
 feature: NAA P1 Dashboard Security Operations Analyst_Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

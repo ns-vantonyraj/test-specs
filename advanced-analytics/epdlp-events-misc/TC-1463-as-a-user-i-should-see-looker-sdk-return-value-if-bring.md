@@ -5,7 +5,7 @@ title: As a user, I should see looker SDK return value if bring unexpected field
 product: Advanced Analytics
 feature: EPDLP Events MISC
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P3
 category:
 - functional

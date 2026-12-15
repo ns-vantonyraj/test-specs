@@ -7,7 +7,7 @@ title: 'Validate Data Discrepancy on IaaS Inline User Account Summary
 product: Advanced Analytics
 feature: NAA P2 Dashboard Unsanctioned IaaS Summary dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

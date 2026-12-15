@@ -7,7 +7,7 @@ title: 'Validate Filters on explorer of Total Alerts Breakdown by Type (past 30 
 product: Advanced Analytics
 feature: NAA P1 Dashboard CISO Dashboard_Dashboard
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

@@ -5,7 +5,7 @@ title: Unconfigure a role
 product: Advanced Analytics
 feature: RBACv3 RBAC Role tests
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

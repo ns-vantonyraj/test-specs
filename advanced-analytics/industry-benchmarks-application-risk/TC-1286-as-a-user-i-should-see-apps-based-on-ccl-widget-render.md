@@ -5,7 +5,7 @@ title: 'As a user, I should see # Apps Based on CCL Widget render properly under
 product: Advanced Analytics
 feature: Industry Benchmarks Application Risk
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

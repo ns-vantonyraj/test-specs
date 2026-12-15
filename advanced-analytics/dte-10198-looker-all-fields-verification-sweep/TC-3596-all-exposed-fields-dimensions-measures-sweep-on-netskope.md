@@ -5,7 +5,7 @@ title: All exposed fields (dimensions + measures) sweep on Netskope model explor
 product: Advanced Analytics
 feature: DTE-10198 Looker all-fields verification sweep
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P2
 category:
 - functional

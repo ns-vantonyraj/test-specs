@@ -5,7 +5,7 @@ title: mp_name verbatim storage - case-variant value (DTE-10477)
 product: Advanced Analytics
 feature: NAA Tenant Provisioner
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

@@ -5,7 +5,7 @@ title: Security Manager
 product: Advanced Analytics
 feature: Dashboard (Netskope Lib) Insight
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

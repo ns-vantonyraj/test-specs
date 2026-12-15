@@ -5,7 +5,7 @@ title: As a user, I should see pivot rank feature works for each of the major da
 product: Advanced Analytics
 feature: Pivot ranks  (supported for 5 data collections)
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

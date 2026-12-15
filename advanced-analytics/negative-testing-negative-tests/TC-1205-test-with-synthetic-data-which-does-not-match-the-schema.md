@@ -5,7 +5,7 @@ title: Test with synthetic data which does not match the schema in BQ
 product: Advanced Analytics
 feature: Negative Testing Negative Tests
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional

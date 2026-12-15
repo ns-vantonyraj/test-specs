@@ -5,7 +5,7 @@ title: Attributes under General Section - 1
 product: Advanced Analytics
 feature: The Major Data Collections Network events a.k.a NPA events
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P3
 category:
 - functional

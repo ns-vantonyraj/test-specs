@@ -5,7 +5,7 @@ title: Naa provisioner new tenant aig v110 schema columns
 product: Advanced Analytics
 feature: ENG-1359072 aig schema evolution
 component: unassigned
-owner: '@ns-qlo'
+owner: '@ns-mhirwani'
 priority: P1
 category:
 - functional
