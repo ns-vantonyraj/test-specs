@@ -7,6 +7,12 @@ on:
       - "_meta/**"
   push:
     branches: [main]
+  # The validator lives in another repo. A markdown-only trigger never notices
+  # when a change to rail2git breaks parsing, so sweep on a schedule too — each
+  # run checks out rail2git@main and would fail against the current store.
+  schedule:
+    - cron: "17 3 * * 1"   # Mondays, 03:17 UTC
+  workflow_dispatch:
 
 jobs:
   validate:
