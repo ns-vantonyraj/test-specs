@@ -12,7 +12,9 @@ category:
 test_layer: api
 automation_status: automated
 automation:
-  test_refs: []
+  test_refs:
+  - path: data_qe/tests/raven_tests/raven_query_optimization.py
+    name: TestSuggestQueryOptimization::test_08_regular_filtered_explore_unaffected
 traceability:
   covers:
   - C51086857

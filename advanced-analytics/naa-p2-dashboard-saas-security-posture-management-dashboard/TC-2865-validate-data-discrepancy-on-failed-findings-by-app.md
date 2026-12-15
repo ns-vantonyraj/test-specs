@@ -39,14 +39,14 @@ Validate Data Discrepancy on Failed Findings by App and Severity widget
 |---|---|---|
 | 1 | Verify the visual data on the widget | Widget data should show : |
 | 2 | On the widget click the hamburger button | Measures - Total Findings |
-| 3 | Click on Explore Data from here option | 2.Calculations - SSPM Evaluation Results  Rule Severity , SSPM Evaluation Results Application Name |
+| 3 | Click on Explore Data from here option | Calculations - SSPM Evaluation Results  Rule Severity , SSPM Evaluation Results Application Name |
 | 4 | Validate data | — |
 
 ## Expected Results
 
 - Widget data should show :
 - Measures - Total Findings
-- 2.Calculations - SSPM Evaluation Results  Rule Severity , SSPM Evaluation Results Application Name
+- Calculations - SSPM Evaluation Results  Rule Severity , SSPM Evaluation Results Application Name
 
 ## Notes
 

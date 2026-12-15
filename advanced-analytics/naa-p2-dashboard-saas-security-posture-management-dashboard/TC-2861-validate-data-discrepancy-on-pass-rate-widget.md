@@ -39,14 +39,14 @@ Validate Data Discrepancy on Pass Rate widget
 |---|---|---|
 | 1 | Verify the visual data on the widget | Widget data should show : |
 | 2 | On the widget click the hamburger button | Measures - Count of Total Findings,Passed Findings |
-| 3 | Click on Explore Data from here option | 2.Calculations - Pass Rate |
+| 3 | Click on Explore Data from here option | Calculations - Pass Rate |
 | 4 | Validate data | — |
 
 ## Expected Results
 
 - Widget data should show :
 - Measures - Count of Total Findings,Passed Findings
-- 2.Calculations - Pass Rate
+- Calculations - Pass Rate
 
 ## Notes
 

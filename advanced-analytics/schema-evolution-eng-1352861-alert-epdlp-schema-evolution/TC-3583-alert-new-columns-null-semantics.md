@@ -12,7 +12,9 @@ category:
 test_layer: api
 automation_status: automated
 automation:
-  test_refs: []
+  test_refs:
+  - path: data_qe/tests/raven_tests/raven_tenant_schema_evolution_tests.py
+    name: TestTenantSchemaEvolution::test_alert_new_columns_null_semantics
 traceability:
   covers:
   - C50509828

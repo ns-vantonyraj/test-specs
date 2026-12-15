@@ -38,10 +38,10 @@ Transaction event ''Error Type' field should not empty
 
 | # | Action | Expected |
 |---|---|---|
-| 1 | 1.Navigate to the Looker | Transaction event ''Error Type' field should not empty |
-| 2 | 2.Open the Explorer | Make sure the each of the dimension has the data and no query error |
-| 3 | 3.Go to Transaction Events | — |
-| 4 | 4.Check the Error Type related dimensions | — |
+| 1 | Navigate to the Looker | Transaction event ''Error Type' field should not empty |
+| 2 | Open the Explorer | Make sure the each of the dimension has the data and no query error |
+| 3 | Go to Transaction Events | — |
+| 4 | Check the Error Type related dimensions | — |
 | 5 | Click Run | — |
 
 ## Expected Results

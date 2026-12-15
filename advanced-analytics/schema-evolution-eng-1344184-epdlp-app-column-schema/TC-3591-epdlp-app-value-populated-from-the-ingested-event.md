@@ -12,7 +12,9 @@ category:
 test_layer: api
 automation_status: automated
 automation:
-  test_refs: []
+  test_refs:
+  - path: data_qe/tests/raven_tests/raven_epdlp_app_column_tests.py
+    name: TestEpdlpAppColumn::test_epdlp_app_value_populated_from_ap
 traceability:
   covers:
   - C50955390

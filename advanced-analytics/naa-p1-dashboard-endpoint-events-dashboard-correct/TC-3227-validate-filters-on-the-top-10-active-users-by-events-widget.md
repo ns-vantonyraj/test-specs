@@ -41,13 +41,13 @@ widget
 | # | Action | Expected |
 |---|---|---|
 | 1 | Go to Explorer | "Widget data should show : |
-| 2 | Update the values on the filter: | 1.Dimension - EndPoints Event Username |
+| 2 | Update the values on the filter: | Dimension - EndPoints Event Username |
 | 3 | Page Events Event Date | Measures - Endpoint Events #Events" |
 
 ## Expected Results
 
 - "Widget data should show :
-- 1.Dimension - EndPoints Event Username
+- Dimension - EndPoints Event Username
 - Measures - Endpoint Events #Events"
 
 ## Notes

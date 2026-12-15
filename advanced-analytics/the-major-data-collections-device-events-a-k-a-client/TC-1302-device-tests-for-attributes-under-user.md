@@ -12,7 +12,9 @@ category:
 test_layer: e2e
 automation_status: automated
 automation:
-  test_refs: []
+  test_refs:
+  - path: data_qe/tests/raven_tests/raven_devices_tests.py
+    name: TestDevicesEndToEnd::test_devices_user
 traceability:
   covers:
   - C2061256
@@ -37,10 +39,10 @@ Device - Tests for attributes under User
 
 | # | Action | Expected |
 |---|---|---|
-| 1 | 1.Navigate to the Looker | Make sure the each of the dimension has the data and not query error |
-| 2 | 2.Open the Explorer | — |
-| 3 | 3.Go to Device/Client Status Event | — |
-| 4 | 4.Check the  user  related dimensions | — |
+| 1 | Navigate to the Looker | Make sure the each of the dimension has the data and not query error |
+| 2 | Open the Explorer | — |
+| 3 | Go to Device/Client Status Event | — |
+| 4 | Check the  user  related dimensions | — |
 | 5 | a. current_user | — |
 | 6 | b. organization_unit | — |
 | 7 | c. user | — |

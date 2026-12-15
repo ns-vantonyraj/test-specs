@@ -12,7 +12,9 @@ category:
 test_layer: api
 automation_status: automated
 automation:
-  test_refs: []
+  test_refs:
+  - path: data_qe/tests/raven_tests/raven_aisec_alerts_tests.py
+    name: TestAISecurityAlertsEndToEnd::test_matched_prompt_responses_dimensions
 traceability:
   covers:
   - C48354357

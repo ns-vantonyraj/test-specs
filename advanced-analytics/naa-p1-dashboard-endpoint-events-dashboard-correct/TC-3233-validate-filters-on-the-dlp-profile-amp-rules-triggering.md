@@ -41,7 +41,7 @@ widget
 | # | Action | Expected |
 |---|---|---|
 | 1 | Go to Explorer | Widget data should show : |
-| 2 | Update the values on the filter: | 1.Dimension - Endpoint Events DLP Profile, Endpoint Events DLP Rule, Endpoint Events DLP Incident ID |
+| 2 | Update the values on the filter: | Dimension - Endpoint Events DLP Profile, Endpoint Events DLP Rule, Endpoint Events DLP Incident ID |
 | 3 | Endpoint Events Event Date | Measures - Endpoint Events # User, Endpoint Events # Alerts, Files |
 | 4 | Endpoint Events # Alerts | — |
 | 5 | Endpoint Events DLP Incident ID | — |
@@ -52,7 +52,7 @@ widget
 ## Expected Results
 
 - Widget data should show :
-- 1.Dimension - Endpoint Events DLP Profile, Endpoint Events DLP Rule, Endpoint Events DLP Incident ID
+- Dimension - Endpoint Events DLP Profile, Endpoint Events DLP Rule, Endpoint Events DLP Incident ID
 - Measures - Endpoint Events # User, Endpoint Events # Alerts, Files
 
 ## Notes

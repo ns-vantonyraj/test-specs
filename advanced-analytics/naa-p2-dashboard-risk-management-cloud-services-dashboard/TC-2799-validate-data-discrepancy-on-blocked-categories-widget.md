@@ -39,15 +39,15 @@ Validate Data Discrepancy on Blocked Categories  widget
 |---|---|---|
 | 1 | Verify the visual data on the widget | Widget data should show : |
 | 2 | On the widget click the hamburger button | Measures - Alerts#Blocked Events |
-| 3 | Click on Explore Data from here option | 2.Dimensions - Alerts Category |
-| 4 | Validate data | 3.Calcualtions - Category ,#Blocked Events |
+| 3 | Click on Explore Data from here option | Dimensions - Alerts Category |
+| 4 | Validate data | Calcualtions - Category ,#Blocked Events |
 
 ## Expected Results
 
 - Widget data should show :
 - Measures - Alerts#Blocked Events
-- 2.Dimensions - Alerts Category
-- 3.Calcualtions - Category ,#Blocked Events
+- Dimensions - Alerts Category
+- Calcualtions - Category ,#Blocked Events
 
 ## Notes
 

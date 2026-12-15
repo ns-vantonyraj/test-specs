@@ -12,7 +12,9 @@ category:
 test_layer: e2e
 automation_status: automated
 automation:
-  test_refs: []
+  test_refs:
+  - path: data_qe/tests/raven_tests/dashboard_tests/data_security_insights_map/test_data_security_insights_map_dashboard_smoke.py
+    name: TestDataSecurityInsightsMapWidgetSmoke::test_widget_source_ranking
 traceability:
   covers:
   - C49313919
@@ -37,14 +39,14 @@ _None recorded in TestRail._
 
 | # | Action | Expected |
 |---|---|---|
-| 1 | Send 3+ DLP alerts (action<>'allow') with distinct src_country over >=3 ISO codes, holding dst_country at one constant | 1. Widget returns >=2 distinct src_country buckets ordered by count descending |
-| 2 | Run the DLP Source widget query scoped to the scenario user_prefix | 2. >=2 distinct buckets proves the widget groups src_country, not dst_country |
+| 1 | Send 3+ DLP alerts (action<>'allow') with distinct src_country over >=3 ISO codes, holding dst_country at one constant | Widget returns >=2 distinct src_country buckets ordered by count descending |
+| 2 | Run the DLP Source widget query scoped to the scenario user_prefix | >=2 distinct buckets proves the widget groups src_country, not dst_country |
 | 3 | Assert >=2 distinct buckets + descending order | — |
 
 ## Expected Results
 
-- 1. Widget returns >=2 distinct src_country buckets ordered by count descending
-- 2. >=2 distinct buckets proves the widget groups src_country, not dst_country
+- Widget returns >=2 distinct src_country buckets ordered by count descending
+- >=2 distinct buckets proves the widget groups src_country, not dst_country
 
 ## Notes
 

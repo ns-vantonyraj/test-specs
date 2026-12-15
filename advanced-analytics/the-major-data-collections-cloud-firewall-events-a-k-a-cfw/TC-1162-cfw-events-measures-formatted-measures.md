@@ -12,7 +12,9 @@ category:
 test_layer: e2e
 automation_status: automated
 automation:
-  test_refs: []
+  test_refs:
+  - path: data_qe/tests/raven_tests/raven_cfw_tests.py
+    name: TestRavenEndToEnd::test_cfw_format_measures
 traceability:
   covers:
   - C1502638
@@ -38,10 +40,10 @@ CFW Events - Measures - Formatted Measures
 
 | # | Action | Expected |
 |---|---|---|
-| 1 | 1.Navigate to the Looker | 1.There is no Looker ML Query Error |
-| 2 | 2.Open the Explorer | 2.Each of the dimension and measures should have the data. |
-| 3 | 3.Go to Cloud Firewall Event | — |
-| 4 | 4.Check the Formatted measures | — |
+| 1 | Navigate to the Looker | There is no Looker ML Query Error |
+| 2 | Open the Explorer | Each of the dimension and measures should have the data. |
+| 3 | Go to Cloud Firewall Event | — |
+| 4 | Check the Formatted measures | — |
 | 5 | a. Sum - Bytes Downloaded (GB) | — |
 | 6 | b. Sum - Bytes Downloaded (KB) | — |
 | 7 | c. Sum - Bytes Downloaded (MB) | — |
@@ -64,8 +66,8 @@ CFW Events - Measures - Formatted Measures
 
 ## Expected Results
 
-- 1.There is no Looker ML Query Error
-- 2.Each of the dimension and measures should have the data.
+- There is no Looker ML Query Error
+- Each of the dimension and measures should have the data.
 
 ## Notes
 

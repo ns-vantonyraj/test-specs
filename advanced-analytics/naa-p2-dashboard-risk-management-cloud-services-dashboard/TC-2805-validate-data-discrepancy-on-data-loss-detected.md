@@ -39,14 +39,14 @@ Validate Data Discrepancy on  Data Loss Detected to Unmanaged Apps widget
 |---|---|---|
 | 1 | Verify the visual data on the widget | Widget data should show : |
 | 2 | On the widget click the hamburger button | Measures - Alerts Sum- DLP Rule Count |
-| 3 | Click on Explore Data from here option | 2.Dimensions - Alerts DLP Rule Severity ,Alerts Action |
+| 3 | Click on Explore Data from here option | Dimensions - Alerts DLP Rule Severity ,Alerts Action |
 | 4 | Validate data | — |
 
 ## Expected Results
 
 - Widget data should show :
 - Measures - Alerts Sum- DLP Rule Count
-- 2.Dimensions - Alerts DLP Rule Severity ,Alerts Action
+- Dimensions - Alerts DLP Rule Severity ,Alerts Action
 
 ## Notes
 

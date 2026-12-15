@@ -38,14 +38,14 @@ Validate Data Discrepancy on Configured Application Instances widget
 | # | Action | Expected |
 |---|---|---|
 | 1 | Verify the visual data on the widget | Widget data should show : |
-| 2 | On the widget click the hamburger button | 1.Dimensions -  SSPM Evaluation Results Application Name , SSPM Evaluation Results Instance Name |
+| 2 | On the widget click the hamburger button | Dimensions -  SSPM Evaluation Results Application Name , SSPM Evaluation Results Instance Name |
 | 3 | Click on Explore Data from here option | — |
 | 4 | Validate data | — |
 
 ## Expected Results
 
 - Widget data should show :
-- 1.Dimensions -  SSPM Evaluation Results Application Name , SSPM Evaluation Results Instance Name
+- Dimensions -  SSPM Evaluation Results Application Name , SSPM Evaluation Results Instance Name
 
 ## Notes
 

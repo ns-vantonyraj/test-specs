@@ -39,13 +39,13 @@ Validate Filters on  Top 10 Web Categories Being Coached widget
 |---|---|---|
 | 1 | — | Widget data should show : |
 | 2 | — | Measures -  Alerts #Alerts |
-| 3 | — | 2.Dimensions -  Alerts Category |
+| 3 | — | Dimensions -  Alerts Category |
 
 ## Expected Results
 
 - Widget data should show :
 - Measures -  Alerts #Alerts
-- 2.Dimensions -  Alerts Category
+- Dimensions -  Alerts Category
 
 ## Notes
 

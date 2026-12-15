@@ -37,10 +37,10 @@ Transaction - Attributes under Real Time Policy section
 
 | # | Action | Expected |
 |---|---|---|
-| 1 | 1.Navigate to the Looker | Make sure each of the dimensions has data and not query error |
-| 2 | 2.Open the Explorer | — |
-| 3 | 3.Go to Transaction Events | — |
-| 4 | 4.Check the Real time policy related dimensions | — |
+| 1 | Navigate to the Looker | Make sure each of the dimensions has data and not query error |
+| 2 | Open the Explorer | — |
+| 3 | Go to Transaction Events | — |
+| 4 | Check the Real time policy related dimensions | — |
 | 5 | a. rtp_action | — |
 | 6 | b. rtp_name | — |
 | 7 | Click Run | — |

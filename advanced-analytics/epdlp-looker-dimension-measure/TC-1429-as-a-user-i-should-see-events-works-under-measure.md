@@ -12,7 +12,9 @@ category:
 test_layer: api
 automation_status: automated
 automation:
-  test_refs: []
+  test_refs:
+  - path: data_qe/tests/raven_tests/raven_epdlp_tests.py
+    name: TestEPDLPEndToEnd::test_epdlp_count_timestamp_measures
 traceability:
   covers:
   - C2104703
@@ -38,10 +40,10 @@ As a user I should see #Events works under measure
 
 | # | Action | Expected |
 |---|---|---|
-| 1 | 1.Navigate to the Looker | As a user I should see #Events works under measure, include Timestamp,  Device Name, User, Hostname (this is displayed as â€˜Endpointâ€™ on Skope IT) |
-| 2 | 2.Open the Explorer | Make sure the each of the dimension has the data and not query error |
-| 3 | 3.Go to Endpoint Event | — |
-| 4 | 4.Check the Events  measures | — |
+| 1 | Navigate to the Looker | As a user I should see #Events works under measure, include Timestamp,  Device Name, User, Hostname (this is displayed as â€˜Endpointâ€™ on Skope IT) |
+| 2 | Open the Explorer | Make sure the each of the dimension has the data and not query error |
+| 3 | Go to Endpoint Event | — |
+| 4 | Check the Events  measures | — |
 | 5 | a. Select Timestamp,  Device Name, User, Hostname dimension | — |
 | 6 | b. Select #Events | — |
 | 7 | Click Run | — |

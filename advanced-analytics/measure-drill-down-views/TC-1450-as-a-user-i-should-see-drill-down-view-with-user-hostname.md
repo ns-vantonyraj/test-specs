@@ -40,13 +40,13 @@ As a user I should see drill down view with User, Hostname, Device Classificatio
 
 | # | Action | Expected |
 |---|---|---|
-| 1 | 1.Navigate to the Looker | Make sure the each of the dimension has the data and not query error |
-| 2 | 2.Open the Explorer | — |
-| 3 | 3.Go to Endpoint Event | — |
-| 4 | 4.Check the device related dimensions | — |
-| 5 | 5.Select the User Measure | — |
-| 6 | 6.Click the User Measure | — |
-| 7 | 7.Check the drill down dimension for | — |
+| 1 | Navigate to the Looker | Make sure the each of the dimension has the data and not query error |
+| 2 | Open the Explorer | — |
+| 3 | Go to Endpoint Event | — |
+| 4 | Check the device related dimensions | — |
+| 5 | Select the User Measure | — |
+| 6 | Click the User Measure | — |
+| 7 | Check the drill down dimension for | — |
 | 8 | a. User | — |
 | 9 | b. Hostname | — |
 | 10 | c. Device Classification | — |

@@ -12,7 +12,9 @@ category:
 test_layer: api
 automation_status: automated
 automation:
-  test_refs: []
+  test_refs:
+  - path: data_qe/tests/raven_tests/raven_query_optimization.py
+    name: TestSuggestQueryOptimization::test_04_information_schema_metadata_query_not_rewritten
 traceability:
   covers:
   - C51086853

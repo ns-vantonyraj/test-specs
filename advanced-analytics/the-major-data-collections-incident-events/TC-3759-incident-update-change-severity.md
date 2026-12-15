@@ -12,7 +12,9 @@ category:
 test_layer: api
 automation_status: automated
 automation:
-  test_refs: []
+  test_refs:
+  - path: data_qe/tests/raven_tests/raven_incidents_update_tests.py
+    name: TestIncidentEndToEnd::test_update_severity_and_validate
 traceability:
   covers:
   - C51318864

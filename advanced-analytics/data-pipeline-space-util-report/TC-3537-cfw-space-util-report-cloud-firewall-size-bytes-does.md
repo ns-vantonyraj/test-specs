@@ -12,7 +12,9 @@ category:
 test_layer: e2e
 automation_status: automated
 automation:
-  test_refs: []
+  test_refs:
+  - path: data_qe/tests/raven_tests/raven_retention_tests.py
+    name: TestDataRetention::test_cfw_size_bytes_not_exceed_network
 traceability:
   covers:
   - C48886927

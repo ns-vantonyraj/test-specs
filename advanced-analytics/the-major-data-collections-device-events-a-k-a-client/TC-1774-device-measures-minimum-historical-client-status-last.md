@@ -38,10 +38,10 @@ Device - Measures Minimum Historical Client Status Last Update Time
 
 | # | Action | Expected |
 |---|---|---|
-| 1 | 1.Navigate to the Looker | Make sure the each of the dimension has the data and no query error |
-| 2 | 2.Open the Explorer | — |
-| 3 | 3.Go to Device/Client Status Event | — |
-| 4 | 4.Check the #Minimum Historical Client Status Last Update Time measures | — |
+| 1 | Navigate to the Looker | Make sure the each of the dimension has the data and no query error |
+| 2 | Open the Explorer | — |
+| 3 | Go to Device/Client Status Event | — |
+| 4 | Check the #Minimum Historical Client Status Last Update Time measures | — |
 | 5 | a. Select #Minimum Historical Client Status Last Update Time measures | — |
 | 6 | b. Select Client Status Last Update Time dimension | — |
 | 7 | Click on Run | — |

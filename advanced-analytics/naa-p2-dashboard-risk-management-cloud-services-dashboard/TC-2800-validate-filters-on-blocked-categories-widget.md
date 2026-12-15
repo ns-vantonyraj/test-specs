@@ -39,15 +39,15 @@ Validate Filters on  Blocked Categories widget
 |---|---|---|
 | 1 | — | Widget data should show : |
 | 2 | — | Measures - Alerts#Blocked Events |
-| 3 | — | 2.Dimensions - Alerts Category |
-| 4 | — | 3.Calcualtions - Category ,#Blocked Events |
+| 3 | — | Dimensions - Alerts Category |
+| 4 | — | Calcualtions - Category ,#Blocked Events |
 
 ## Expected Results
 
 - Widget data should show :
 - Measures - Alerts#Blocked Events
-- 2.Dimensions - Alerts Category
-- 3.Calcualtions - Category ,#Blocked Events
+- Dimensions - Alerts Category
+- Calcualtions - Category ,#Blocked Events
 
 ## Notes
 

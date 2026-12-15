@@ -37,10 +37,10 @@ Transaction - Attributes under SSL Policy section
 
 | # | Action | Expected |
 |---|---|---|
-| 1 | 1.Navigate to the Looker | Make sure each of the dimensions has data and not query error |
-| 2 | 2.Open the Explorer | — |
-| 3 | 3.Go to Transaction Events | — |
-| 4 | 4.Check the SSL Policy related dimensions | — |
+| 1 | Navigate to the Looker | Make sure each of the dimensions has data and not query error |
+| 2 | Open the Explorer | — |
+| 3 | Go to Transaction Events | — |
+| 4 | Check the SSL Policy related dimensions | — |
 | 5 | a. Bypass Reason | — |
 | 6 | b. Bypass Traffic (Yes / No) | — |
 | 7 | c. Server SSL Error | — |

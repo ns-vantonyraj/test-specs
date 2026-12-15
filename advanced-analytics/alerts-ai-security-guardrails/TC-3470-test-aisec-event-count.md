@@ -12,7 +12,9 @@ category:
 test_layer: api
 automation_status: automated
 automation:
-  test_refs: []
+  test_refs:
+  - path: data_qe/tests/raven_tests/raven_aisec_alerts_tests.py
+    name: TestAISecurityAlertsEndToEnd::test_aisec_event_count
 traceability:
   covers:
   - C48354356

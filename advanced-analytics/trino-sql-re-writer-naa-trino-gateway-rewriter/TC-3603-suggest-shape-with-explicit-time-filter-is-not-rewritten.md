@@ -12,7 +12,9 @@ category:
 test_layer: e2e
 automation_status: automated
 automation:
-  test_refs: []
+  test_refs:
+  - path: data_qe/tests/raven_tests/raven_query_optimization.py
+    name: TestSuggestQueryOptimization::test_02_suggest_shape_with_explicit_time_filter_not_rewritten
 traceability:
   covers:
   - C51086851

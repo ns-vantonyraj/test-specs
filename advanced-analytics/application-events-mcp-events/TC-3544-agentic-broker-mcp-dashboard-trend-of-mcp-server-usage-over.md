@@ -13,7 +13,9 @@ category:
 test_layer: e2e
 automation_status: automated
 automation:
-  test_refs: []
+  test_refs:
+  - path: data_qe/tests/raven_tests/raven_mcp_event_tests.py
+    name: TestMcpEventEndToEnd::test_mcp_app_trend_usage
 traceability:
   covers:
   - C49061018

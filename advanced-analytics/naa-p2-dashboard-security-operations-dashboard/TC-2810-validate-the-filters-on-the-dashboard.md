@@ -37,9 +37,9 @@ Validate the filters on the dashboard
 
 | # | Action | Expected |
 |---|---|---|
-| 1 | Validate the following filters on top of the dashboard with default values: | 1. Filter should be present with default value |
-| 2 | Time Period - is from 2025/06/01 until 2025/06/30 | 2. User should be able to change the filter |
-| 3 | Period over Period Timeframe- is Months | 3. Filter values on AWS looker should match the GCP looker |
+| 1 | Validate the following filters on top of the dashboard with default values: | Filter should be present with default value |
+| 2 | Time Period - is from 2025/06/01 until 2025/06/30 | User should be able to change the filter |
+| 3 | Period over Period Timeframe- is Months | Filter values on AWS looker should match the GCP looker |
 | 4 | Period over Period Reference Date - is on 2025/06/01 | — |
 | 5 | Organization Unit - is any value | — |
 | 6 | Apply specific filter | — |
@@ -47,9 +47,9 @@ Validate the filters on the dashboard
 
 ## Expected Results
 
-- 1. Filter should be present with default value
-- 2. User should be able to change the filter
-- 3. Filter values on AWS looker should match the GCP looker
+- Filter should be present with default value
+- User should be able to change the filter
+- Filter values on AWS looker should match the GCP looker
 
 ## Notes
 

@@ -39,7 +39,7 @@ Validate Filters on Top Users  widget
 |---|---|---|
 | 1 | Go to Explorer | Widget data should show : |
 | 2 | Update the values on the filter: | Dimensions  -  Applications Event Users |
-| 3 | Application Events Event Date | 2.Measures - Application Events #Events |
+| 3 | Application Events Event Date | Measures - Application Events #Events |
 | 4 | Application Events Activity | — |
 | 5 | Application Events Application | — |
 | 6 | Application Events Access Method | — |
@@ -48,7 +48,7 @@ Validate Filters on Top Users  widget
 
 - Widget data should show :
 - Dimensions  -  Applications Event Users
-- 2.Measures - Application Events #Events
+- Measures - Application Events #Events
 
 ## Notes
 

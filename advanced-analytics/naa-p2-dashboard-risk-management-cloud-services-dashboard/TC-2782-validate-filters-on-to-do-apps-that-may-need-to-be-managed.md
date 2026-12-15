@@ -39,13 +39,13 @@ Validate Filters on TO DO: Apps that may need to be managed widget
 |---|---|---|
 | 1 | — | Widget data should show : |
 | 2 | — | Measures -  Application Events Sum - File Size(GB) |
-| 3 | — | 2.Dimensions - Application Events Activity ,Application Events Application,Application Events Application Instance ID |
+| 3 | — | Dimensions - Application Events Activity ,Application Events Application,Application Events Application Instance ID |
 
 ## Expected Results
 
 - Widget data should show :
 - Measures -  Application Events Sum - File Size(GB)
-- 2.Dimensions - Application Events Activity ,Application Events Application,Application Events Application Instance ID
+- Dimensions - Application Events Activity ,Application Events Application,Application Events Application Instance ID
 
 ## Notes
 

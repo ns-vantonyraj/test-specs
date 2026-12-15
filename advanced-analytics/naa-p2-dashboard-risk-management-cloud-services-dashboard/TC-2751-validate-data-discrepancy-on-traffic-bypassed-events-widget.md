@@ -39,14 +39,14 @@ Validate Data Discrepancy on Traffic Bypassed (#Events)  widget
 |---|---|---|
 | 1 | Verify the visual data on the widget | Widget data should show : |
 | 2 | On the widget click the hamburger button | Measures -Page Events #Events |
-| 3 | Click on Explore Data from here option | 2.Dimensions - Page Events SSL Decrypt Policy (Yes / No) ,Page Events Bypass Traffic (Yes / No) |
+| 3 | Click on Explore Data from here option | Dimensions - Page Events SSL Decrypt Policy (Yes / No) ,Page Events Bypass Traffic (Yes / No) |
 | 4 | Validate data | — |
 
 ## Expected Results
 
 - Widget data should show :
 - Measures -Page Events #Events
-- 2.Dimensions - Page Events SSL Decrypt Policy (Yes / No) ,Page Events Bypass Traffic (Yes / No)
+- Dimensions - Page Events SSL Decrypt Policy (Yes / No) ,Page Events Bypass Traffic (Yes / No)
 
 ## Notes
 

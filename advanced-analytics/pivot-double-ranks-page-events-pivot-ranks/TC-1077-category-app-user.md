@@ -12,7 +12,9 @@ category:
 test_layer: api
 automation_status: automated
 automation:
-  test_refs: []
+  test_refs:
+  - path: data_qe/tests/raven_tests/raven_page_ranks_tests.py
+    name: TestPageRanksEndToEnd::test_page_pivot_ranks2
 traceability:
   covers:
   - C1502550

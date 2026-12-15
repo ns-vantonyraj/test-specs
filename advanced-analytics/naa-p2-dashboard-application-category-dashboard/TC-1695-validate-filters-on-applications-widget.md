@@ -38,7 +38,7 @@ Validate Filters on # Applications widget
 | # | Action | Expected |
 |---|---|---|
 | 1 | Go to Explorer | Widget data should show : |
-| 2 | Update the values on the filter: | 1.Measures -  Application Events Applications |
+| 2 | Update the values on the filter: | Measures -  Application Events Applications |
 | 3 | Event Date: Last 90 Days | — |
 | 4 | Category : Cloud Storage | — |
 | 5 | Managed Apps (Yes / No) : Yes | — |
@@ -46,7 +46,7 @@ Validate Filters on # Applications widget
 ## Expected Results
 
 - Widget data should show :
-- 1.Measures -  Application Events Applications
+- Measures -  Application Events Applications
 
 ## Notes
 

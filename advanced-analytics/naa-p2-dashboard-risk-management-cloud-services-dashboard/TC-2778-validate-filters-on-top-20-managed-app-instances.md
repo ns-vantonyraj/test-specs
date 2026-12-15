@@ -39,13 +39,13 @@ Validate Filters on Top 20 Managed App Instances with Downloads  widget
 |---|---|---|
 | 1 | — | Widget data should show : |
 | 2 | — | Measures -  Application Events Sum- File Size(GB) |
-| 3 | — | 2.Dimensions -  Managed /Unmanaged ,Application Events Application |
+| 3 | — | Dimensions -  Managed /Unmanaged ,Application Events Application |
 
 ## Expected Results
 
 - Widget data should show :
 - Measures -  Application Events Sum- File Size(GB)
-- 2.Dimensions -  Managed /Unmanaged ,Application Events Application
+- Dimensions -  Managed /Unmanaged ,Application Events Application
 
 ## Notes
 

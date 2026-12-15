@@ -12,7 +12,9 @@ category:
 test_layer: api
 automation_status: automated
 automation:
-  test_refs: []
+  test_refs:
+  - path: data_qe/tests/raven_tests/raven_query_optimization.py
+    name: TestSuggestQueryOptimization::test_07_suggest_shaped_inline_explore_latency
 traceability:
   covers:
   - C51086856

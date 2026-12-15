@@ -39,14 +39,14 @@ Validate Data Discrepancy on Trend of # Alerts  widget
 |---|---|---|
 | 1 | Verify the visual data on the widget | Widget data should show : |
 | 2 | On the widget click the hamburger button | Measures - Alerts #Alerts, #Policy Alerts ,#Malicious Sites, #Malware Alerts , #Anomaly Alerts,#DLP Alerts |
-| 3 | Click on Explore Data from here option | 2.Dimensions -  Alert Events Week |
+| 3 | Click on Explore Data from here option | Dimensions -  Alert Events Week |
 | 4 | Validate data | — |
 
 ## Expected Results
 
 - Widget data should show :
 - Measures - Alerts #Alerts, #Policy Alerts ,#Malicious Sites, #Malware Alerts , #Anomaly Alerts,#DLP Alerts
-- 2.Dimensions -  Alert Events Week
+- Dimensions -  Alert Events Week
 
 ## Notes
 

@@ -12,7 +12,9 @@ category:
 test_layer: e2e
 automation_status: automated
 automation:
-  test_refs: []
+  test_refs:
+  - path: data_qe/tests/raven_tests/raven_looker_dimension_sweep_tests.py
+    name: TestLookerDimensionSweep::test_dimension_sweep
 traceability:
   covers:
   - C1981483

@@ -39,7 +39,7 @@ Validate Filters Data Discrepancy on Pass Rate widget
 |---|---|---|
 | 1 | Go to Explorer | Widget data should show : |
 | 2 | Update the values on the filter: | Measures - Count of Total Findings,Passed Findings |
-| 3 | SSPM Evaluation Results Evaluation Status | 2.Calculations - Pass Rate |
+| 3 | SSPM Evaluation Results Evaluation Status | Calculations - Pass Rate |
 | 4 | SSPM Evaluation Results Application Name | — |
 | 5 | SSPM Evaluation Results Instance Name | — |
 | 6 | SSPM Evaluation Results Resource Name | — |
@@ -52,7 +52,7 @@ Validate Filters Data Discrepancy on Pass Rate widget
 
 - Widget data should show :
 - Measures - Count of Total Findings,Passed Findings
-- 2.Calculations - Pass Rate
+- Calculations - Pass Rate
 
 ## Notes
 

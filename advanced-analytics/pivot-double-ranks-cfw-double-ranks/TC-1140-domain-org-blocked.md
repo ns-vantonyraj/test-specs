@@ -12,7 +12,9 @@ category:
 test_layer: api
 automation_status: automated
 automation:
-  test_refs: []
+  test_refs:
+  - path: data_qe/tests/raven_tests/raven_cfw_ranks_tests.py
+    name: TestCFWRanksEndToEnd::test_cfw_ranks_domain_org_blocked
 traceability:
   covers:
   - C1502613
@@ -40,8 +42,8 @@ domain-#org-blocked
 
 | # | Action | Expected |
 |---|---|---|
-| 1 | 1.Navigate to the Looker | Make sure the each of the dimension has the data and no query error |
-| 2 | 2.Open | — |
+| 1 | Navigate to the Looker | Make sure the each of the dimension has the data and no query error |
+| 2 | Open | — |
 | 3 | https://naa-looker.dev.us-east-1.npe.aws.netskope.io:9999/looks/212 | — |
 
 ## Expected Results

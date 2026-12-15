@@ -14,7 +14,9 @@ category:
 test_layer: api
 automation_status: automated
 automation:
-  test_refs: []
+  test_refs:
+  - path: data_qe/tests/raven_tests/dashboard_tests/endpoint_events_dashboard_test.py
+    name: TestEndpointEventsDashboardWidgets::test_trend_of_endpoint_alerts_overtime_widget
 traceability:
   covers:
   - C2464440
@@ -41,14 +43,14 @@ widget
 | # | Action | Expected |
 |---|---|---|
 | 1 | Verify the visual data on the widget | Widget data should show : |
-| 2 | On the widget click the hamburger button | 1.Dimensions - Endpoint Events Event Date |
+| 2 | On the widget click the hamburger button | Dimensions - Endpoint Events Event Date |
 | 3 | Click on Explore Data from here option | Measures - Page Events #Alerts |
 | 4 | Validate data | — |
 
 ## Expected Results
 
 - Widget data should show :
-- 1.Dimensions - Endpoint Events Event Date
+- Dimensions - Endpoint Events Event Date
 - Measures - Page Events #Alerts
 
 ## Notes

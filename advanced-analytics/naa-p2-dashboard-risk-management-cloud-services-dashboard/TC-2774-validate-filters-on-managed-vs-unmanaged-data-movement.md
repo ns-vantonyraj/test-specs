@@ -39,13 +39,13 @@ Validate Filters on Managed vs. Unmanaged Data Movement (Upload/Download)  widge
 |---|---|---|
 | 1 | — | Widget data should show : |
 | 2 | — | Measures -  Application Events Sum- File Size(GB) |
-| 3 | — | 2.Dimensions - Application Event Activity,Application Events Sanctioned (Yes/No) ,Application Events Event Date |
+| 3 | — | Dimensions - Application Event Activity,Application Events Sanctioned (Yes/No) ,Application Events Event Date |
 
 ## Expected Results
 
 - Widget data should show :
 - Measures -  Application Events Sum- File Size(GB)
-- 2.Dimensions - Application Event Activity,Application Events Sanctioned (Yes/No) ,Application Events Event Date
+- Dimensions - Application Event Activity,Application Events Sanctioned (Yes/No) ,Application Events Event Date
 
 ## Notes
 

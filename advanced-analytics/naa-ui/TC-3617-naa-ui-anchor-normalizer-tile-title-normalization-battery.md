@@ -12,7 +12,9 @@ category:
 test_layer: api
 automation_status: automated
 automation:
-  test_refs: []
+  test_refs:
+  - path: data_qe/tests/raven_tests/dashboard_tests/naa_ui/test_naa_ui_anchor_normalizer.py
+    name: test_anchor_normalizer_battery
 traceability:
   covers:
   - C51096786

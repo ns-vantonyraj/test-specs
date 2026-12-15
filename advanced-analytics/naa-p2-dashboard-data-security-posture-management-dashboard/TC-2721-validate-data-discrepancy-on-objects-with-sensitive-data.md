@@ -39,14 +39,14 @@ Validate Data Discrepancy on Objects with sensitive data moving to unmanaged app
 |---|---|---|
 | 1 | Verify the visual data on the widget | Widget data should show : |
 | 2 | On the widget click the hamburger button | Measures - Alerts #Alerts |
-| 3 | Click on Explore Data from here option | 2.Dimensions - Alerts Activity , Alerts Application , Pivot Ranks Pivot Rank |
+| 3 | Click on Explore Data from here option | Dimensions - Alerts Activity , Alerts Application , Pivot Ranks Pivot Rank |
 | 4 | Validate data | — |
 
 ## Expected Results
 
 - Widget data should show :
 - Measures - Alerts #Alerts
-- 2.Dimensions - Alerts Activity , Alerts Application , Pivot Ranks Pivot Rank
+- Dimensions - Alerts Activity , Alerts Application , Pivot Ranks Pivot Rank
 
 ## Notes
 

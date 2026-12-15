@@ -13,7 +13,9 @@ category:
 test_layer: api
 automation_status: automated
 automation:
-  test_refs: []
+  test_refs:
+  - path: data_qe/tests/raven_tests/raven_rbac_usergroup_change_tests.py
+    name: TestRBACUsergroupChangePropagation::test_usergroup_change_propagates_to_tenant_table
 traceability:
   covers:
   - C50388786

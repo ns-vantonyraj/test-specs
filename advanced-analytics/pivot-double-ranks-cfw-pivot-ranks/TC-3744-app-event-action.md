@@ -12,7 +12,9 @@ category:
 test_layer: api
 automation_status: automated
 automation:
-  test_refs: []
+  test_refs:
+  - path: data_qe/tests/raven_tests/raven_cfw_ranks_tests.py
+    name: TestCFWRanksEndToEnd::test_cfw_ranks_app_event_action
 traceability:
   covers:
   - C51318768

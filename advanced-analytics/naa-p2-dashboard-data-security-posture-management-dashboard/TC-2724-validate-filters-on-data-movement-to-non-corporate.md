@@ -39,13 +39,13 @@ Validate Filters on Data Movement to Non-Corporate Instances (# of Events)  widg
 |---|---|---|
 | 1 | — | Widget data should show : |
 | 2 | — | Measures - Application Events #Events |
-| 3 | — | 2.Dimensions - Application Events Application , Application Events Application Instance ID , Application Events Activity |
+| 3 | — | Dimensions - Application Events Application , Application Events Application Instance ID , Application Events Activity |
 
 ## Expected Results
 
 - Widget data should show :
 - Measures - Application Events #Events
-- 2.Dimensions - Application Events Application , Application Events Application Instance ID , Application Events Activity
+- Dimensions - Application Events Application , Application Events Application Instance ID , Application Events Activity
 
 ## Notes
 

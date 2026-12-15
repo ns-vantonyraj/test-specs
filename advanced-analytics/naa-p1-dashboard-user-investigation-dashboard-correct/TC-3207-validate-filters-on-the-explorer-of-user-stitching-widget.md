@@ -39,7 +39,7 @@ Validate Filters on the explorer of User Stitching widget
 |---|---|---|
 | 1 | Go to Explorer | Widget data should show : |
 | 2 | Update the values on the filter: | Dimensions  - Events User, Application Events from User, Application Events Application, Application Events Application Instance ID, Application Events Activity, Application Events Action |
-| 3 | Application Events Event Date | 2.Measures -  Count of USB device ID |
+| 3 | Application Events Event Date | Measures -  Count of USB device ID |
 | 4 | Application Events Activity | — |
 | 5 | Application Events Application | — |
 | 6 | Application Events Access Method | — |
@@ -49,7 +49,7 @@ Validate Filters on the explorer of User Stitching widget
 
 - Widget data should show :
 - Dimensions  - Events User, Application Events from User, Application Events Application, Application Events Application Instance ID, Application Events Activity, Application Events Action
-- 2.Measures -  Count of USB device ID
+- Measures -  Count of USB device ID
 
 ## Notes
 

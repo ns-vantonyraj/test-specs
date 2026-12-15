@@ -39,13 +39,13 @@ Validate Filters on Top Managed Apps with Downloads to Unmanaged Devices widget
 |---|---|---|
 | 1 | — | Widget data should show : |
 | 2 | — | Measures -  Application Events #Objects |
-| 3 | — | 2.Dimensions - Application Events Application |
+| 3 | — | Dimensions - Application Events Application |
 
 ## Expected Results
 
 - Widget data should show :
 - Measures -  Application Events #Objects
-- 2.Dimensions - Application Events Application
+- Dimensions - Application Events Application
 
 ## Notes
 

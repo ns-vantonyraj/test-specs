@@ -37,10 +37,10 @@ Measures for transaction #Device Types
 
 | # | Action | Expected |
 |---|---|---|
-| 1 | 1.Navigate to the Looker | Make sure the each of the dimension has the data and no query error |
-| 2 | 2.Open the Explorer | — |
-| 3 | 3.Go to Transaction Events | — |
-| 4 | 4.Check the related Measures | — |
+| 1 | Navigate to the Looker | Make sure the each of the dimension has the data and no query error |
+| 2 | Open the Explorer | — |
+| 3 | Go to Transaction Events | — |
+| 4 | Check the related Measures | — |
 | 5 | a. Select device types Measures | — |
 | 6 | b. Select device types Dimension | — |
 | 7 | Click Run | — |

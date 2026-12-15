@@ -39,7 +39,7 @@ Validate Filters on Alerts by Action Taken widget
 |---|---|---|
 | 1 | Go to Explorer | Widget data should show : |
 | 2 | Update the values on the filter: | Measures - Transaction Events #Events |
-| 3 | Transaction Events Event Date | 2.Dimensions - Transaction Event Alert Type ,Action taken |
+| 3 | Transaction Events Event Date | Dimensions - Transaction Event Alert Type ,Action taken |
 | 4 | Transaction Events Alert Name | — |
 | 5 | Transaction Events Application | — |
 | 6 | Transaction Events User | — |
@@ -48,7 +48,7 @@ Validate Filters on Alerts by Action Taken widget
 
 - Widget data should show :
 - Measures - Transaction Events #Events
-- 2.Dimensions - Transaction Event Alert Type ,Action taken
+- Dimensions - Transaction Event Alert Type ,Action taken
 
 ## Notes
 

@@ -12,7 +12,9 @@ category:
 test_layer: e2e
 automation_status: automated
 automation:
-  test_refs: []
+  test_refs:
+  - path: data_qe/tests/raven_tests/raven_devices_tests.py
+    name: TestDevicesEndToEnd::test_devices_status
 traceability:
   covers:
   - C2061259
@@ -37,10 +39,10 @@ Device - Tests for attributes under Status
 
 | # | Action | Expected |
 |---|---|---|
-| 1 | 1.Navigate to the Looker | Make sure each of the dimensions has data and not query error |
-| 2 | 2.Open the Explorer | — |
-| 3 | 3.Go to Device/Client Status Event | — |
-| 4 | 4.Check the  related dimensions | — |
+| 1 | Navigate to the Looker | Make sure each of the dimensions has data and not query error |
+| 2 | Open the Explorer | — |
+| 3 | Go to Device/Client Status Event | — |
+| 4 | Check the  related dimensions | — |
 | 5 | a. client_status | — |
 | 6 | b. client_status_update_reason | — |
 | 7 | c. current_client_status | — |

@@ -12,7 +12,9 @@ category:
 test_layer: e2e
 automation_status: automated
 automation:
-  test_refs: []
+  test_refs:
+  - path: data_qe/tests/raven_tests/raven_cfw_tests.py
+    name: TestRavenEndToEnd::test_cfw_count
 traceability:
   covers:
   - C1502639
@@ -37,10 +39,10 @@ As a user, I should see the CFW event counts
 
 | # | Action | Expected |
 |---|---|---|
-| 1 | 1.Navigate to the Looker | 1.There is no Looker ML Query Error |
-| 2 | 2.Open the Explorer | 2.Each of the dimension and measures should have the data. |
-| 3 | 3.Go to Cloud Firewall Event | — |
-| 4 | 4.Check the Events measures | — |
+| 1 | Navigate to the Looker | There is no Looker ML Query Error |
+| 2 | Open the Explorer | Each of the dimension and measures should have the data. |
+| 3 | Go to Cloud Firewall Event | — |
+| 4 | Check the Events measures | — |
 | 5 | a. Select Application dimension | — |
 | 6 | b. Select Netskope Host POP dimension | — |
 | 7 | c. Select #Events measures | — |
@@ -48,8 +50,8 @@ As a user, I should see the CFW event counts
 
 ## Expected Results
 
-- 1.There is no Looker ML Query Error
-- 2.Each of the dimension and measures should have the data.
+- There is no Looker ML Query Error
+- Each of the dimension and measures should have the data.
 
 ## Notes
 

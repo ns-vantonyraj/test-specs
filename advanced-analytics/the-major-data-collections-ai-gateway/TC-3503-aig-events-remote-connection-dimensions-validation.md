@@ -12,7 +12,9 @@ category:
 test_layer: api
 automation_status: automated
 automation:
-  test_refs: []
+  test_refs:
+  - path: data_qe/tests/raven_tests/raven_aig_tests.py
+    name: TestAigEventsEndToEnd::test_aig_events_remote_connection_dimensions
 traceability:
   covers:
   - C48664444

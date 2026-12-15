@@ -39,13 +39,13 @@ Validate Filters on Objects with sensitive data moving to unmanaged apps  widget
 |---|---|---|
 | 1 | — | Widget data should show : |
 | 2 | — | Measures - Alerts #Alerts |
-| 3 | — | 2.Dimensions - Alerts Activity , Alerts Application , Pivot Ranks Pivot Rank |
+| 3 | — | Dimensions - Alerts Activity , Alerts Application , Pivot Ranks Pivot Rank |
 
 ## Expected Results
 
 - Widget data should show :
 - Measures - Alerts #Alerts
-- 2.Dimensions - Alerts Activity , Alerts Application , Pivot Ranks Pivot Rank
+- Dimensions - Alerts Activity , Alerts Application , Pivot Ranks Pivot Rank
 
 ## Notes
 

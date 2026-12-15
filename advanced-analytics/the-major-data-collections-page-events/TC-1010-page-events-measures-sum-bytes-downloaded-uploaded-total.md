@@ -12,7 +12,9 @@ category:
 test_layer: e2e
 automation_status: automated
 automation:
-  test_refs: []
+  test_refs:
+  - path: data_qe/tests/raven_tests/raven_page_tests.py
+    name: TestRavenEndToEnd::test_page7
 traceability:
   covers:
   - C1502476
@@ -38,8 +40,8 @@ Page Events - Measures - Sum Bytes Downloaded / Uploaded/ Total / Formatted Byte
 
 | # | Action | Expected |
 |---|---|---|
-| 1 | Navigate to the Looker | 1. There is no Looker ML Query Error |
-| 2 | Open the Explorer | 2. Each of the dimension and measures should have the data. |
+| 1 | Navigate to the Looker | There is no Looker ML Query Error |
+| 2 | Open the Explorer | Each of the dimension and measures should have the data. |
 | 3 | Go to Page Event | — |
 | 4 | Check the Formatted Bytes measures | — |
 | 5 | a. Select Sum Bytes Downloaded / Uploaded/ Total / Formatted Bytes | — |
@@ -48,8 +50,8 @@ Page Events - Measures - Sum Bytes Downloaded / Uploaded/ Total / Formatted Byte
 
 ## Expected Results
 
-- 1. There is no Looker ML Query Error
-- 2. Each of the dimension and measures should have the data.
+- There is no Looker ML Query Error
+- Each of the dimension and measures should have the data.
 
 ## Notes
 

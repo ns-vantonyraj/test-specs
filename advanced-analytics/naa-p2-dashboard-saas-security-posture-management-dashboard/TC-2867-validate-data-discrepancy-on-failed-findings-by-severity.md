@@ -39,15 +39,15 @@ Validate Data Discrepancy on Failed Findings by Severity  widget
 |---|---|---|
 | 1 | Verify the visual data on the widget | Widget data should show : |
 | 2 | On the widget click the hamburger button | Measures - Failed Findings |
-| 3 | Click on Explore Data from here option | 2.Dimensions- SSPM Evaluation Results  Rule Severity |
-| 4 | Validate data | 3.Calculations- Severity Sort |
+| 3 | Click on Explore Data from here option | Dimensions- SSPM Evaluation Results  Rule Severity |
+| 4 | Validate data | Calculations- Severity Sort |
 
 ## Expected Results
 
 - Widget data should show :
 - Measures - Failed Findings
-- 2.Dimensions- SSPM Evaluation Results  Rule Severity
-- 3.Calculations- Severity Sort
+- Dimensions- SSPM Evaluation Results  Rule Severity
+- Calculations- Severity Sort
 
 ## Notes
 

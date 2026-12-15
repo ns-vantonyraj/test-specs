@@ -39,14 +39,14 @@ Validate Data Discrepancy on Top 20 Managed App Instances with Downloads widget
 |---|---|---|
 | 1 | Verify the visual data on the widget | Widget data should show : |
 | 2 | On the widget click the hamburger button | Measures -  Application Events Sum- File Size(GB) |
-| 3 | Click on Explore Data from here option | 2.Dimensions - Possibly Managed /Unmanaged ,Application Events Application |
+| 3 | Click on Explore Data from here option | Dimensions - Possibly Managed /Unmanaged ,Application Events Application |
 | 4 | Validate data | — |
 
 ## Expected Results
 
 - Widget data should show :
 - Measures -  Application Events Sum- File Size(GB)
-- 2.Dimensions - Possibly Managed /Unmanaged ,Application Events Application
+- Dimensions - Possibly Managed /Unmanaged ,Application Events Application
 
 ## Notes
 

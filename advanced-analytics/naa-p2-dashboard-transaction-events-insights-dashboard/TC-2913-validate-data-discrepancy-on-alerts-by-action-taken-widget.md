@@ -39,14 +39,14 @@ Validate Data Discrepancy on Alerts by Action Taken widget
 |---|---|---|
 | 1 | Verify the visual data on the widget | Widget data should show : |
 | 2 | On the widget click the hamburger button | Measures - Transaction Events #Events |
-| 3 | Click on Explore Data from here option | 2.Dimensions - Transaction Event Alert Type ,Action taken |
+| 3 | Click on Explore Data from here option | Dimensions - Transaction Event Alert Type ,Action taken |
 | 4 | Validate data | — |
 
 ## Expected Results
 
 - Widget data should show :
 - Measures - Transaction Events #Events
-- 2.Dimensions - Transaction Event Alert Type ,Action taken
+- Dimensions - Transaction Event Alert Type ,Action taken
 
 ## Notes
 

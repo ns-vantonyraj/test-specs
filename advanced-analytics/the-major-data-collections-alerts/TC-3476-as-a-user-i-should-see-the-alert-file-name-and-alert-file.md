@@ -13,7 +13,9 @@ category:
 test_layer: api
 automation_status: automated
 automation:
-  test_refs: []
+  test_refs:
+  - path: data_qe/tests/raven_tests/raven_alerts_tests.py
+    name: TestRavenEndToEnd::test_content_alert_primary_field_precedence
 traceability:
   covers:
   - C48611337

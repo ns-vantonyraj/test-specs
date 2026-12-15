@@ -12,7 +12,9 @@ category:
 test_layer: api
 automation_status: automated
 automation:
-  test_refs: []
+  test_refs:
+  - path: data_qe/tests/raven_tests/raven_mcp_event_tests.py
+    name: TestMcpEventEndToEnd::test_mcp_alert_policy
 traceability:
   covers:
   - C48626152

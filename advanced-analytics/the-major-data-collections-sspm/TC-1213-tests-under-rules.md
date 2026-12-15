@@ -12,7 +12,9 @@ category:
 test_layer: api
 automation_status: automated
 automation:
-  test_refs: []
+  test_refs:
+  - path: data_qe/tests/raven_tests/raven_sspm_tests.py
+    name: TestSSPM::test_spm_rules
 traceability:
   covers:
   - C1948243

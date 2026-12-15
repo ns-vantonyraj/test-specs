@@ -12,7 +12,9 @@ category:
 test_layer: e2e
 automation_status: automated
 automation:
-  test_refs: []
+  test_refs:
+  - path: data_qe/tests/raven_tests/raven_page_tests.py
+    name: TestRavenEndToEnd::test_page4
 traceability:
   covers:
   - C1502477
@@ -38,8 +40,8 @@ Page events - Source related Dimensions
 
 | # | Action | Expected |
 |---|---|---|
-| 1 | Navigate to the Looker | 1. There is no Looker ML Query Error |
-| 2 | Open the Explorer | 2. Each of the dimension should have the data. |
+| 1 | Navigate to the Looker | There is no Looker ML Query Error |
+| 2 | Open the Explorer | Each of the dimension should have the data. |
 | 3 | Go to Page Event | — |
 | 4 | Check the Source related dimensions | — |
 | 5 | a. Source City | — |
@@ -52,8 +54,8 @@ Page events - Source related Dimensions
 
 ## Expected Results
 
-- 1. There is no Looker ML Query Error
-- 2. Each of the dimension should have the data.
+- There is no Looker ML Query Error
+- Each of the dimension should have the data.
 
 ## Notes
 

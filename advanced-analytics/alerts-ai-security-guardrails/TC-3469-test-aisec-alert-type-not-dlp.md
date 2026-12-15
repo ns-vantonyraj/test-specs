@@ -12,7 +12,9 @@ category:
 test_layer: api
 automation_status: automated
 automation:
-  test_refs: []
+  test_refs:
+  - path: data_qe/tests/raven_tests/raven_aisec_alerts_tests.py
+    name: TestAISecurityAlertsEndToEnd::test_aisec_alert_type_not_dlp
 traceability:
   covers:
   - C48354355

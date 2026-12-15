@@ -37,10 +37,10 @@ Measures for transaction #Users
 
 | # | Action | Expected |
 |---|---|---|
-| 1 | 1.Navigate to the Looker | Make sure the each of the dimension has the data and no query error |
-| 2 | 2.Open the Explorer | — |
-| 3 | 3.Go to Transaction Events | — |
-| 4 | 4.Check the related Measures | — |
+| 1 | Navigate to the Looker | Make sure the each of the dimension has the data and no query error |
+| 2 | Open the Explorer | — |
+| 3 | Go to Transaction Events | — |
+| 4 | Check the related Measures | — |
 | 5 | a. Select User Measures | — |
 | 6 | b. Select User Dimension | — |
 | 7 | Click Run | — |

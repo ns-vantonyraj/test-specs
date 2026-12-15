@@ -39,14 +39,14 @@ Validate Data Discrepancy on Top Cloud Apps in Use widget
 |---|---|---|
 | 1 | Verify the visual data on the widget | Widget data should show : |
 | 2 | On the widget click the hamburger button | Dimension - Page Events Application, Page Events Category |
-| 3 | Click on Explore Data from here option | 2.Measures - Page Events #Sessions |
+| 3 | Click on Explore Data from here option | Measures - Page Events #Sessions |
 | 4 | Validate data | — |
 
 ## Expected Results
 
 - Widget data should show :
 - Dimension - Page Events Application, Page Events Category
-- 2.Measures - Page Events #Sessions
+- Measures - Page Events #Sessions
 
 ## Notes
 

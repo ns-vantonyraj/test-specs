@@ -12,7 +12,9 @@ category:
 test_layer: api
 automation_status: automated
 automation:
-  test_refs: []
+  test_refs:
+  - path: data_qe/tests/raven_tests/raven_alerts_tests.py
+    name: TestRavenEndToEnd::test_alert_uba_policy_name
 traceability:
   covers:
   - C2594276

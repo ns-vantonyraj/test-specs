@@ -41,7 +41,7 @@ widget
 | # | Action | Expected |
 |---|---|---|
 | 1 | Go to Explorer | Widget data should show : |
-| 2 | Update the values on the filter: | 1.Dimension - Endpoint Events Event Destination File Name, Endpoint Events File Type, Endpoint Events File origin, Endpoint Events Action |
+| 2 | Update the values on the filter: | Dimension - Endpoint Events Event Destination File Name, Endpoint Events File Type, Endpoint Events File origin, Endpoint Events Action |
 | 3 | Endpoint Events Event Date | Measures - Endpoint Events #Alerts |
 | 4 | Endpoint Events Alert (Yes / No) | — |
 | 5 | Endpoint Events # Alerts | — |
@@ -52,7 +52,7 @@ widget
 ## Expected Results
 
 - Widget data should show :
-- 1.Dimension - Endpoint Events Event Destination File Name, Endpoint Events File Type, Endpoint Events File origin, Endpoint Events Action
+- Dimension - Endpoint Events Event Destination File Name, Endpoint Events File Type, Endpoint Events File origin, Endpoint Events Action
 - Measures - Endpoint Events #Alerts
 
 ## Notes

@@ -12,7 +12,9 @@ category:
 test_layer: api
 automation_status: automated
 automation:
-  test_refs: []
+  test_refs:
+  - path: data_qe/tests/raven_tests/raven_devices_tests.py
+    name: TestDevicesEndToEnd::test_devices_measures
 traceability:
   covers:
   - C48343935

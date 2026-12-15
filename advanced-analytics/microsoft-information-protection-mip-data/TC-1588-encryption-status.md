@@ -12,7 +12,9 @@ category:
 test_layer: e2e
 automation_status: automated
 automation:
-  test_refs: []
+  test_refs:
+  - path: data_qe/tests/raven_tests/raven_app_tests.py
+    name: TestRavenEndToEnd::test_app_mip
 traceability:
   covers:
   - C2397746
@@ -37,13 +39,13 @@ Encryption Status
 
 | # | Action | Expected |
 |---|---|---|
-| 1 | Check attribute value | 1. Attribute value should match the value in the event |
-| 2 | Filter the attribute | 2. No errors when filter is added |
+| 1 | Check attribute value | Attribute value should match the value in the event |
+| 2 | Filter the attribute | No errors when filter is added |
 
 ## Expected Results
 
-- 1. Attribute value should match the value in the event
-- 2. No errors when filter is added
+- Attribute value should match the value in the event
+- No errors when filter is added
 
 ## Notes
 

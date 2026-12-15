@@ -12,7 +12,25 @@ category:
 test_layer: e2e
 automation_status: automated
 automation:
-  test_refs: []
+  test_refs:
+  - path: data_qe/tests/raven_tests/raven_rbac_all_tests.py
+    name: TestRBACAll::test_app_rbac_scope_user
+  - path: data_qe/tests/raven_tests/raven_rbac_all_tests.py
+    name: TestRBACAll::test_cfw_rbac_scope_user
+  - path: data_qe/tests/raven_tests/raven_rbac_all_tests.py
+    name: TestRBACAll::test_network_rbac_scope_user
+  - path: data_qe/tests/raven_tests/raven_rbac_all_tests.py
+    name: TestRBACAll::test_devices_rbac_scope_user
+  - path: data_qe/tests/raven_tests/raven_rbac_all_tests.py
+    name: TestRBACAll::test_alert_rbac_scope_user
+  - path: data_qe/tests/raven_tests/raven_rbac_all_tests.py
+    name: TestRBACAll::test_page_rbac_scope_user
+  - path: data_qe/tests/raven_tests/raven_rbac_all_tests.py
+    name: TestRBACAll::test_incidents_rbac_scope_user
+  - path: data_qe/tests/raven_tests/raven_rbac_all_tests.py
+    name: TestRBACAll::test_epdlp_rbac_scope_user
+  - path: data_qe/tests/raven_tests/raven_rbac_all_tests.py
+    name: TestRBACAll::test_txn_rbac_scope_user
 traceability:
   covers:
   - C2197931

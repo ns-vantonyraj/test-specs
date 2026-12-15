@@ -14,7 +14,9 @@ category:
 test_layer: e2e
 automation_status: automated
 automation:
-  test_refs: []
+  test_refs:
+  - path: data_qe/tests/raven_tests/dashboard_tests/ciso_dashboard_test.py
+    name: TestCisoDashboardWidgets::test_alerts_by_location_widget
 traceability:
   covers:
   - C2462372

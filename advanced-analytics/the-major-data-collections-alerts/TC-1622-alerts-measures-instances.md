@@ -38,8 +38,8 @@ Alerts - Measures #Instances
 
 | # | Action | Expected |
 |---|---|---|
-| 1 | Navigate to the Looker | 1. There is no Looker ML Query Error |
-| 2 | Open the Explorer | 2. Each of the dimension and measures should have the data. |
+| 1 | Navigate to the Looker | There is no Looker ML Query Error |
+| 2 | Open the Explorer | Each of the dimension and measures should have the data. |
 | 3 | Go to Alert Event | — |
 | 4 | Check the Instance measures | — |
 | 5 | a. Select Application Instance ID dimension | — |
@@ -48,8 +48,8 @@ Alerts - Measures #Instances
 
 ## Expected Results
 
-- 1. There is no Looker ML Query Error
-- 2. Each of the dimension and measures should have the data.
+- There is no Looker ML Query Error
+- Each of the dimension and measures should have the data.
 
 ## Notes
 

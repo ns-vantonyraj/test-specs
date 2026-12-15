@@ -39,13 +39,13 @@ Validate Filters on  Top 20 Managed App with Downloads &amp; Data Loss  widget
 |---|---|---|
 | 1 | — | Widget data should show : |
 | 2 | — | Measures - Application Events  Sum- DLP Rule Count |
-| 3 | — | 2.Dimensions - Application Events DLP Rule Severity ,Application Events Application |
+| 3 | — | Dimensions - Application Events DLP Rule Severity ,Application Events Application |
 
 ## Expected Results
 
 - Widget data should show :
 - Measures - Application Events  Sum- DLP Rule Count
-- 2.Dimensions - Application Events DLP Rule Severity ,Application Events Application
+- Dimensions - Application Events DLP Rule Severity ,Application Events Application
 
 ## Notes
 

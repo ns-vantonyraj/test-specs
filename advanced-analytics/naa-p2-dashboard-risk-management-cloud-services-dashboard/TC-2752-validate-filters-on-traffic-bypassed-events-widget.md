@@ -39,7 +39,7 @@ Validate Filters on Traffic Bypassed (#Events)   widget
 |---|---|---|
 | 1 | Go to Explorer | Widget data should show : |
 | 2 | Update the values on the filter: | Measures -Page Events #Events |
-| 3 | Page Events Event Date | 2.Dimensions - Page Events SSL Decrypt Policy (Yes / No) ,Page Events Bypass Traffic (Yes / No) |
+| 3 | Page Events Event Date | Dimensions - Page Events SSL Decrypt Policy (Yes / No) ,Page Events Bypass Traffic (Yes / No) |
 | 4 | Page Events SSL Decrypt Policy (Yes / No) | — |
 | 5 | Page Events Bypass Traffic (Yes / No) | — |
 
@@ -47,7 +47,7 @@ Validate Filters on Traffic Bypassed (#Events)   widget
 
 - Widget data should show :
 - Measures -Page Events #Events
-- 2.Dimensions - Page Events SSL Decrypt Policy (Yes / No) ,Page Events Bypass Traffic (Yes / No)
+- Dimensions - Page Events SSL Decrypt Policy (Yes / No) ,Page Events Bypass Traffic (Yes / No)
 
 ## Notes
 

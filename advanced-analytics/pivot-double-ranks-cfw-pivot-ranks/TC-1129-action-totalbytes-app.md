@@ -12,7 +12,9 @@ category:
 test_layer: api
 automation_status: automated
 automation:
-  test_refs: []
+  test_refs:
+  - path: data_qe/tests/raven_tests/raven_cfw_ranks_tests.py
+    name: TestCFWRanksEndToEnd::test_cfw_ranks_action_totalbytes_app
 traceability:
   covers:
   - C1502602
@@ -40,8 +42,8 @@ action-totalbytes-app
 
 | # | Action | Expected |
 |---|---|---|
-| 1 | 1.Navigate to the Looker | Make sure the each of the dimension has the data and no query error |
-| 2 | 2.Open | — |
+| 1 | Navigate to the Looker | Make sure the each of the dimension has the data and no query error |
+| 2 | Open | — |
 | 3 | https://naa-looker.dev.us-east-1.npe.aws.netskope.io:9999/looks/194 | — |
 
 ## Expected Results

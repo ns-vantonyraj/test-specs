@@ -12,7 +12,9 @@ category:
 test_layer: e2e
 automation_status: automated
 automation:
-  test_refs: []
+  test_refs:
+  - path: data_qe/tests/raven_tests/dashboard_tests/threat_insights_map/test_threat_insights_map_dashboard_smoke.py
+    name: TestThreatInsightsMapWidgetSmoke::test_scenario_names_ranking
 traceability:
   covers:
   - C49313910
@@ -37,14 +39,14 @@ _None recorded in TestRail._
 
 | # | Action | Expected |
 |---|---|---|
-| 1 | Send ranking events with alert_type='Malware' (in the Names filter list) and distinct alert_name | 1. Widget returns the seeded alert_name values in the expected relative order |
-| 2 | Run the Threat Names widget query scoped to the scenario user_prefix | 2. Exact count integers are not asserted (event-loss tolerant) |
+| 1 | Send ranking events with alert_type='Malware' (in the Names filter list) and distinct alert_name | Widget returns the seeded alert_name values in the expected relative order |
+| 2 | Run the Threat Names widget query scoped to the scenario user_prefix | Exact count integers are not asserted (event-loss tolerant) |
 | 3 | Assert exact alert_name value-string presence + relative order (exact counts dropped) | — |
 
 ## Expected Results
 
-- 1. Widget returns the seeded alert_name values in the expected relative order
-- 2. Exact count integers are not asserted (event-loss tolerant)
+- Widget returns the seeded alert_name values in the expected relative order
+- Exact count integers are not asserted (event-loss tolerant)
 
 ## Notes
 

@@ -37,10 +37,10 @@ Transaction - Attributes under Policy section
 
 | # | Action | Expected |
 |---|---|---|
-| 1 | 1.Navigate to the Looker | Make sure the each of the dimension has the data and no query error |
-| 2 | 2.Open the Explorer | — |
-| 3 | 3.Go to Transaction Events | — |
-| 4 | 4.Check the Policy related dimensions | — |
+| 1 | Navigate to the Looker | Make sure the each of the dimension has the data and no query error |
+| 2 | Open the Explorer | — |
+| 3 | Go to Transaction Events | — |
+| 4 | Check the Policy related dimensions | — |
 | 5 | a. action | — |
 | 6 | b. action_taken_yes_no | — |
 | 7 | c. policy_name | — |

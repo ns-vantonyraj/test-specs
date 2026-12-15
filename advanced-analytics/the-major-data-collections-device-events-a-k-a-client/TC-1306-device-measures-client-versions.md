@@ -12,7 +12,9 @@ category:
 test_layer: e2e
 automation_status: automated
 automation:
-  test_refs: []
+  test_refs:
+  - path: data_qe/tests/raven_tests/raven_devices_tests.py
+    name: TestDevicesEndToEnd::test_devices_measures
 traceability:
   covers:
   - C2061261
@@ -37,10 +39,10 @@ Device - Measures #Client Versions
 
 | # | Action | Expected |
 |---|---|---|
-| 1 | 1.Navigate to the Looker | Make sure each of the dimensions has data and not query error |
-| 2 | 2.Open the Explorer | — |
-| 3 | 3.Go to Device/Client Status Event | — |
-| 4 | 4.Check the  related measures | — |
+| 1 | Navigate to the Looker | Make sure each of the dimensions has data and not query error |
+| 2 | Open the Explorer | — |
+| 3 | Go to Device/Client Status Event | — |
+| 4 | Check the  related measures | — |
 | 5 | a. client_versions measures | — |
 | 6 | b. Client Version dimension | — |
 | 7 | Click Run | — |

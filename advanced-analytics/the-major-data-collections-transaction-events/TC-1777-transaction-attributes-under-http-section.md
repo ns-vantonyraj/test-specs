@@ -37,10 +37,10 @@ Transaction - Attributes under HTTP section
 
 | # | Action | Expected |
 |---|---|---|
-| 1 | 1.Navigate to the Looker | Make sure each of the dimensions has data and not query error |
-| 2 | 2.Open the Explorer | — |
-| 3 | 3.Go to Transaction Events | — |
-| 4 | 4.Check the HTTP related dimensions | — |
+| 1 | Navigate to the Looker | Make sure each of the dimensions has data and not query error |
+| 2 | Open the Explorer | — |
+| 3 | Go to Transaction Events | — |
+| 4 | Check the HTTP related dimensions | — |
 | 5 | a. application_session_id | — |
 | 6 | b. domain | — |
 | 7 | c. http_method | — |

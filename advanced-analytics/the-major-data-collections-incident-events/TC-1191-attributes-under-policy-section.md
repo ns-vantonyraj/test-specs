@@ -12,7 +12,11 @@ category:
 test_layer: e2e
 automation_status: automated
 automation:
-  test_refs: []
+  test_refs:
+  - path: data_qe/tests/raven_tests/raven_incidents_tests.py
+    name: TestIncidentEndToEnd::test_incident_object_policy
+  - path: data_qe/tests/raven_tests/raven_incidents_tests.py
+    name: TestIncidentEndToEnd::test_incident_policy
 traceability:
   covers:
   - C1502675
@@ -37,10 +41,10 @@ Attributes under Policy Section
 
 | # | Action | Expected |
 |---|---|---|
-| 1 | 1.Navigate to the Looker | Make sure the each of the dimension has the data and no query error |
-| 2 | 2.Open the Explorer | — |
-| 3 | 3.Go to Incident Event | — |
-| 4 | 4.Check Policy related dimension | — |
+| 1 | Navigate to the Looker | Make sure the each of the dimension has the data and no query error |
+| 2 | Open the Explorer | — |
+| 3 | Go to Incident Event | — |
+| 4 | Check Policy related dimension | — |
 | 5 | a. Action | — |
 | 6 | b. Action Taken (Yes / No) | — |
 | 7 | c. Policy Name | — |

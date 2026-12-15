@@ -38,8 +38,8 @@ Alerts - the src_geo_location should not return null
 
 | # | Action | Expected |
 |---|---|---|
-| 1 | Navigate to the Looker | 1. There is no Looker ML Query Error |
-| 2 | Open the Explorer | 2. Each of the dimension should have the data. |
+| 1 | Navigate to the Looker | There is no Looker ML Query Error |
+| 2 | Open the Explorer | Each of the dimension should have the data. |
 | 3 | Go to Alert Event | — |
 | 4 | Check the Source measures | — |
 | 5 | a. Select src_geo_location | — |
@@ -47,8 +47,8 @@ Alerts - the src_geo_location should not return null
 
 ## Expected Results
 
-- 1. There is no Looker ML Query Error
-- 2. Each of the dimension should have the data.
+- There is no Looker ML Query Error
+- Each of the dimension should have the data.
 
 ## Notes
 

@@ -40,13 +40,13 @@ As a user I should see drill down view with Timestamp, Policy Name, Enforce Poli
 
 | # | Action | Expected |
 |---|---|---|
-| 1 | 1.Navigate to the Looker | Make sure the each of the dimension has the data and not query error |
-| 2 | 2.Open the Explorer | — |
-| 3 | 3.Go to Endpoint Event | — |
-| 4 | 4.Check the Device related dimensions | — |
-| 5 | 5.Select the Alert measure | — |
-| 6 | 6.Click the Alert measure | — |
-| 7 | 7.Check the drill down dimension for | — |
+| 1 | Navigate to the Looker | Make sure the each of the dimension has the data and not query error |
+| 2 | Open the Explorer | — |
+| 3 | Go to Endpoint Event | — |
+| 4 | Check the Device related dimensions | — |
+| 5 | Select the Alert measure | — |
+| 6 | Click the Alert measure | — |
+| 7 | Check the drill down dimension for | — |
 | 8 | a. Timestamp | — |
 | 9 | b. Policy Name | — |
 | 10 | c. Enforce Policy Name | — |

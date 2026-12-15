@@ -12,7 +12,9 @@ category:
 test_layer: e2e
 automation_status: automated
 automation:
-  test_refs: []
+  test_refs:
+  - path: data_qe/tests/raven_tests/dashboard_tests/data_security_insights_map/test_data_security_insights_map_dashboard_smoke.py
+    name: TestDataSecurityInsightsMapWidgetSmoke::test_widget_map_includes_allow_action_alert
 traceability:
   covers:
   - C49313917
@@ -37,14 +39,14 @@ _None recorded in TestRail._
 
 | # | Action | Expected |
 |---|---|---|
-| 1 | Send one DLP alert with action='allow' (allow_action_excluded scenario) | 1. The allow-action alert IS present in the Map widget (NOT excluded) |
-| 2 | Run the Map widget query scoped to the scenario user_prefix | 2. The Map widget has no derived_action self-join and no derived_action<>'allow' filter (only alert_type='DLP') |
+| 1 | Send one DLP alert with action='allow' (allow_action_excluded scenario) | The allow-action alert IS present in the Map widget (NOT excluded) |
+| 2 | Run the Map widget query scoped to the scenario user_prefix | The Map widget has no derived_action self-join and no derived_action<>'allow' filter (only alert_type='DLP') |
 | 3 | Assert the allow-action alert is present in Map results | — |
 
 ## Expected Results
 
-- 1. The allow-action alert IS present in the Map widget (NOT excluded)
-- 2. The Map widget has no derived_action self-join and no derived_action<>'allow' filter (only alert_type='DLP')
+- The allow-action alert IS present in the Map widget (NOT excluded)
+- The Map widget has no derived_action self-join and no derived_action<>'allow' filter (only alert_type='DLP')
 
 ## Notes
 

@@ -40,13 +40,13 @@ As a user I should see drill down view with Device ID, Device Name, Device Seria
 
 | # | Action | Expected |
 |---|---|---|
-| 1 | 1.Navigate to the Looker | As a user I should see drill down view with Device ID, Device Name, Device Serial Number, Hardware Device Type, Model, Manufacturer User, Hostname under device |
-| 2 | 2.Open the Explorer | Make sure the each of the dimension has the data and not query error |
-| 3 | 3.Go to Endpoint Event | — |
-| 4 | 4.Check the device related dimensions | — |
-| 5 | 5.Select the Device Measure | — |
-| 6 | 6.Click the device measure | — |
-| 7 | 7.Check the drill down dimension for | — |
+| 1 | Navigate to the Looker | As a user I should see drill down view with Device ID, Device Name, Device Serial Number, Hardware Device Type, Model, Manufacturer User, Hostname under device |
+| 2 | Open the Explorer | Make sure the each of the dimension has the data and not query error |
+| 3 | Go to Endpoint Event | — |
+| 4 | Check the device related dimensions | — |
+| 5 | Select the Device Measure | — |
+| 6 | Click the device measure | — |
+| 7 | Check the drill down dimension for | — |
 | 8 | a. Device ID | — |
 | 9 | b. Device Name | — |
 | 10 | c. Device Serial Number | — |

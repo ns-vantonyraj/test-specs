@@ -12,7 +12,9 @@ category:
 test_layer: api
 automation_status: automated
 automation:
-  test_refs: []
+  test_refs:
+  - path: data_qe/tests/raven_tests/raven_looker_epdlp_app_tests.py
+    name: TestLookerEpdlpApp::test_endpoint_event_app_dimension_query
 traceability:
   covers:
   - C50955392

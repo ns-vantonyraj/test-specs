@@ -40,14 +40,14 @@ Validate Data Discrepancy on Trend of Data Loss
 |---|---|---|
 | 1 | Verify the visual data on the widget | Widget data should show : |
 | 2 | On the widget click the hamburger button | Measures - Application Events  Sum- DLP Rule Count |
-| 3 | Click on Explore Data from here option | 2.Dimensions - Application Events DLP Rule Severity ,Application Events Event Date |
+| 3 | Click on Explore Data from here option | Dimensions - Application Events DLP Rule Severity ,Application Events Event Date |
 | 4 | Validate data | — |
 
 ## Expected Results
 
 - Widget data should show :
 - Measures - Application Events  Sum- DLP Rule Count
-- 2.Dimensions - Application Events DLP Rule Severity ,Application Events Event Date
+- Dimensions - Application Events DLP Rule Severity ,Application Events Event Date
 
 ## Notes
 

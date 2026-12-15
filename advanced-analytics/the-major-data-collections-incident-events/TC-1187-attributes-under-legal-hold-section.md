@@ -12,7 +12,9 @@ category:
 test_layer: e2e
 automation_status: automated
 automation:
-  test_refs: []
+  test_refs:
+  - path: data_qe/tests/raven_tests/raven_incidents_tests.py
+    name: TestIncidentEndToEnd::test_incident_legalhold
 traceability:
   covers:
   - C1502671
@@ -37,10 +39,10 @@ Attributes under Legal hold Section
 
 | # | Action | Expected |
 |---|---|---|
-| 1 | 1.Navigate to the Looker | Make sure the each of the dimension has the data and no query error |
-| 2 | 2.Open the Explorer | — |
-| 3 | 3.Go to Incident Event | — |
-| 4 | 4.Check Legal hold related dimension | — |
+| 1 | Navigate to the Looker | Make sure the each of the dimension has the data and no query error |
+| 2 | Open the Explorer | — |
+| 3 | Go to Incident Event | — |
+| 4 | Check Legal hold related dimension | — |
 | 5 | a. Legal Hold Custodian Email | — |
 | 6 | b. Legal Hold Custodian Name | — |
 | 7 | c. Legal Hold Destination Application | — |

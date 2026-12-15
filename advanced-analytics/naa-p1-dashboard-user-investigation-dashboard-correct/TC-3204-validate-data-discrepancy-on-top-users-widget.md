@@ -39,14 +39,14 @@ Validate Data Discrepancy on Top Users widget
 |---|---|---|
 | 1 | Verify the visual data on the widget | Widget data should show : |
 | 2 | On the widget click the hamburger button | Dimensions  -  Applications Event Users |
-| 3 | Click on Explore Data from here option | 2.Measures - Application Events #Events |
+| 3 | Click on Explore Data from here option | Measures - Application Events #Events |
 | 4 | Validate data | — |
 
 ## Expected Results
 
 - Widget data should show :
 - Dimensions  -  Applications Event Users
-- 2.Measures - Application Events #Events
+- Measures - Application Events #Events
 
 ## Notes
 

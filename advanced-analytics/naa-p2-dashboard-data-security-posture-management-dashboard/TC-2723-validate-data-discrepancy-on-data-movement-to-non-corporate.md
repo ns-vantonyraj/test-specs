@@ -39,14 +39,14 @@ Validate Data Discrepancy on Data Movement to Non-Corporate Instances (# of Even
 |---|---|---|
 | 1 | Verify the visual data on the widget | Widget data should show : |
 | 2 | On the widget click the hamburger button | Measures - Application Events #Events |
-| 3 | Click on Explore Data from here option | 2.Dimensions - Application Events Application , Application Events Application Instance ID , Application Events Activity |
+| 3 | Click on Explore Data from here option | Dimensions - Application Events Application , Application Events Application Instance ID , Application Events Activity |
 | 4 | Validate data | — |
 
 ## Expected Results
 
 - Widget data should show :
 - Measures - Application Events #Events
-- 2.Dimensions - Application Events Application , Application Events Application Instance ID , Application Events Activity
+- Dimensions - Application Events Application , Application Events Application Instance ID , Application Events Activity
 
 ## Notes
 

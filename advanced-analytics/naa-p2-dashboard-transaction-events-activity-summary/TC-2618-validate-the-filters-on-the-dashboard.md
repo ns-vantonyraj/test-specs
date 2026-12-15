@@ -37,9 +37,9 @@ Validate the filters on the dashboard
 
 | # | Action | Expected |
 |---|---|---|
-| 1 | Validate the following filters on top of the dashboard with default values: | 1. Filter should be present with default value |
-| 2 | Event Date - Today | 2. User should be able to change the filter |
-| 3 | Transaction ID - is any value | 3. Filter values on AWS looker should match the GCP looker |
+| 1 | Validate the following filters on top of the dashboard with default values: | Filter should be present with default value |
+| 2 | Event Date - Today | User should be able to change the filter |
+| 3 | Transaction ID - is any value | Filter values on AWS looker should match the GCP looker |
 | 4 | User - is any value | — |
 | 5 | URL - is any value | — |
 | 6 | Application - is any value | — |
@@ -55,9 +55,9 @@ Validate the filters on the dashboard
 
 ## Expected Results
 
-- 1. Filter should be present with default value
-- 2. User should be able to change the filter
-- 3. Filter values on AWS looker should match the GCP looker
+- Filter should be present with default value
+- User should be able to change the filter
+- Filter values on AWS looker should match the GCP looker
 
 ## Notes
 

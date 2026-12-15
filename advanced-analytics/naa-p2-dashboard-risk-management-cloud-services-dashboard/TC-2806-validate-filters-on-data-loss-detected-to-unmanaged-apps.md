@@ -39,13 +39,13 @@ Validate Filters on  Data Loss Detected to Unmanaged Apps  widget
 |---|---|---|
 | 1 | — | Widget data should show : |
 | 2 | — | Measures - Alerts Sum- DLP Rule Count |
-| 3 | — | 2.Dimensions - Alerts DLP Rule Severity ,Alerts Action |
+| 3 | — | Dimensions - Alerts DLP Rule Severity ,Alerts Action |
 
 ## Expected Results
 
 - Widget data should show :
 - Measures - Alerts Sum- DLP Rule Count
-- 2.Dimensions - Alerts DLP Rule Severity ,Alerts Action
+- Dimensions - Alerts DLP Rule Severity ,Alerts Action
 
 ## Notes
 

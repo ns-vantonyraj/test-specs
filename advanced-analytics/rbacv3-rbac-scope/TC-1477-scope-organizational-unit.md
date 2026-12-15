@@ -12,7 +12,17 @@ category:
 test_layer: api
 automation_status: automated
 automation:
-  test_refs: []
+  test_refs:
+  - path: data_qe/tests/raven_tests/raven_rbac_all_tests.py
+    name: TestRBACAll::test_cfw_rbac_scope_ou
+  - path: data_qe/tests/raven_tests/raven_rbac_all_tests.py
+    name: TestRBACAll::test_network_rbac_scope_ou
+  - path: data_qe/tests/raven_tests/raven_rbac_all_tests.py
+    name: TestRBACAll::test_alert_rbac_scope_ou
+  - path: data_qe/tests/raven_tests/raven_rbac_all_tests.py
+    name: TestRBACAll::test_page_rbac_scope_ou
+  - path: data_qe/tests/raven_tests/raven_rbac_all_tests.py
+    name: TestRBACAll::test_incidents_rbac_scope_ou
 traceability:
   covers:
   - C2197942

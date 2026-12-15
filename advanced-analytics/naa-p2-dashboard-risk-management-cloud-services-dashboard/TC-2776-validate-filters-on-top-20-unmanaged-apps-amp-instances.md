@@ -39,13 +39,13 @@ Validate Filters on Top 20 Unmanaged Apps &amp; Instances with Uploads  widget
 |---|---|---|
 | 1 | — | Widget data should show : |
 | 2 | — | Measures -  Application Events Sum- File Size(GB) |
-| 3 | — | 2.Dimensions - Possibly Managed /Unmanaged ,Application Events Application |
+| 3 | — | Dimensions - Possibly Managed /Unmanaged ,Application Events Application |
 
 ## Expected Results
 
 - Widget data should show :
 - Measures -  Application Events Sum- File Size(GB)
-- 2.Dimensions - Possibly Managed /Unmanaged ,Application Events Application
+- Dimensions - Possibly Managed /Unmanaged ,Application Events Application
 
 ## Notes
 

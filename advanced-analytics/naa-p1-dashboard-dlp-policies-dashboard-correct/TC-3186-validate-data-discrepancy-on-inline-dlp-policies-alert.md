@@ -13,7 +13,9 @@ category:
 test_layer: e2e
 automation_status: automated
 automation:
-  test_refs: []
+  test_refs:
+  - path: data_qe/tests/raven_tests/dashboard_tests/dlp_policies_dashboard_test.py
+    name: TestDlpPoliciesDashboardWidgets::test_inline_dlp_policies_alert_rules_triggered_and_resulting_action_widget
 traceability:
   covers:
   - C2464406

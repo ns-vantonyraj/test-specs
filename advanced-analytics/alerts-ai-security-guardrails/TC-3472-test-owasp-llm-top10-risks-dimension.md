@@ -12,7 +12,9 @@ category:
 test_layer: api
 automation_status: automated
 automation:
-  test_refs: []
+  test_refs:
+  - path: data_qe/tests/raven_tests/raven_aisec_alerts_tests.py
+    name: TestAISecurityAlertsEndToEnd::test_owasp_llm_top10_risks_dimension
 traceability:
   covers:
   - C48354358

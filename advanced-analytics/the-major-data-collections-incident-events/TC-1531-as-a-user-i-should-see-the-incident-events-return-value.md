@@ -12,7 +12,9 @@ category:
 test_layer: api
 automation_status: automated
 automation:
-  test_refs: []
+  test_refs:
+  - path: data_qe/tests/raven_tests/raven_incidents_tests.py
+    name: TestIncidentEndToEnd::test_shared_credential_user_incident
 traceability:
   covers:
   - C2239108

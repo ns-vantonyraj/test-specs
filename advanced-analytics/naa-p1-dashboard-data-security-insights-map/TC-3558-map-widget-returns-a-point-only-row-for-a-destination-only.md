@@ -12,7 +12,9 @@ category:
 test_layer: e2e
 automation_status: automated
 automation:
-  test_refs: []
+  test_refs:
+  - path: data_qe/tests/raven_tests/dashboard_tests/data_security_insights_map/test_data_security_insights_map_dashboard_smoke.py
+    name: TestDataSecurityInsightsMapWidgetSmoke::test_widget_map_single_endpoint
 traceability:
   covers:
   - C49313916
@@ -37,14 +39,14 @@ _None recorded in TestRail._
 
 | # | Action | Expected |
 |---|---|---|
-| 1 | Send a destination-only DLP alert with dst_geo_location present and src_geo_location EMPTY | 1. Map widget returns a row with dst_geo_location present and src_geo_location empty |
-| 2 | Run the Map widget query scoped to the scenario user_prefix | 2. A src/dst field reversal would populate src instead and fail the check |
+| 1 | Send a destination-only DLP alert with dst_geo_location present and src_geo_location EMPTY | Map widget returns a row with dst_geo_location present and src_geo_location empty |
+| 2 | Run the Map widget query scoped to the scenario user_prefix | A src/dst field reversal would populate src instead and fail the check |
 | 3 | Assert dst geo present and src geo empty (DSIM Map src/dst reversal detector) | — |
 
 ## Expected Results
 
-- 1. Map widget returns a row with dst_geo_location present and src_geo_location empty
-- 2. A src/dst field reversal would populate src instead and fail the check
+- Map widget returns a row with dst_geo_location present and src_geo_location empty
+- A src/dst field reversal would populate src instead and fail the check
 
 ## Notes
 

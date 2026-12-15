@@ -12,7 +12,9 @@ category:
 test_layer: api
 automation_status: automated
 automation:
-  test_refs: []
+  test_refs:
+  - path: data_qe/tests/raven_tests/raven_alert_schema_tests.py
+    name: TestAlertSchemaEvolution::test_alert_schema_null_semantics
 traceability:
   covers:
   - C51300125

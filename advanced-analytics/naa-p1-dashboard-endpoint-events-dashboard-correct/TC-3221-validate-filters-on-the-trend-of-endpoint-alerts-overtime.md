@@ -41,7 +41,7 @@ widget
 | # | Action | Expected |
 |---|---|---|
 | 1 | Go to Explorer | Widget data should show : |
-| 2 | Update the values on the filter: | 1.Dimensions - Endpoint Events Event Date |
+| 2 | Update the values on the filter: | Dimensions - Endpoint Events Event Date |
 | 3 | Endpoint Events Event Date | Measures - Page Events #Alerts |
 | 4 | Endpoint Events Alert (Yes / No) | — |
 | 5 | Endpoint Events Username | — |
@@ -51,7 +51,7 @@ widget
 ## Expected Results
 
 - Widget data should show :
-- 1.Dimensions - Endpoint Events Event Date
+- Dimensions - Endpoint Events Event Date
 - Measures - Page Events #Alerts
 
 ## Notes

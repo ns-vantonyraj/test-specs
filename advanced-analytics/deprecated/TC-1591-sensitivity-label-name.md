@@ -40,13 +40,13 @@ Sensitivity Label Name
 
 | # | Action | Expected |
 |---|---|---|
-| 1 | Check attribute value | 1. Attribute value should match the value in the event |
-| 2 | Filter the attribute | 2. No errors when filter is added |
+| 1 | Check attribute value | Attribute value should match the value in the event |
+| 2 | Filter the attribute | No errors when filter is added |
 
 ## Expected Results
 
-- 1. Attribute value should match the value in the event
-- 2. No errors when filter is added
+- Attribute value should match the value in the event
+- No errors when filter is added
 
 ## Notes
 

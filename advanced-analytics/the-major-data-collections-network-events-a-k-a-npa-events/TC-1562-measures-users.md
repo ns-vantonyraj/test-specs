@@ -12,7 +12,9 @@ category:
 test_layer: e2e
 automation_status: automated
 automation:
-  test_refs: []
+  test_refs:
+  - path: data_qe/tests/raven_tests/raven_npa_tests.py
+    name: TestRavenEndToEnd::test_npa8
 traceability:
   covers:
   - C2364408
@@ -38,10 +40,10 @@ Measures - #Users
 
 | # | Action | Expected |
 |---|---|---|
-| 1 | 1.Navigate to the Looker | Make sure the each of the dimension has the data and no query error |
-| 2 | 2.Open the Explorer | — |
-| 3 | 3.Go to Network Event | — |
-| 4 | 4.Check the #Users measures | — |
+| 1 | Navigate to the Looker | Make sure the each of the dimension has the data and no query error |
+| 2 | Open the Explorer | — |
+| 3 | Go to Network Event | — |
+| 4 | Check the #Users measures | — |
 | 5 | a. Select #Users | — |
 | 6 | Click on Run | — |
 

@@ -12,7 +12,9 @@ category:
 test_layer: api
 automation_status: automated
 automation:
-  test_refs: []
+  test_refs:
+  - path: data_qe/tests/raven_tests/raven_epdlp_tests.py
+    name: TestEPDLPEndToEnd::test_epdlp_count_timestamp_measures
 traceability:
   covers:
   - C2104700
@@ -38,10 +40,10 @@ As a user I should see #Files appears under measure
 
 | # | Action | Expected |
 |---|---|---|
-| 1 | 1.Navigate to the Looker | As a user I should see #Files works under measure |
-| 2 | 2.Open the Explorer | — |
-| 3 | 3.Go to Endpoint Event | — |
-| 4 | 4.Check the Files  measures | — |
+| 1 | Navigate to the Looker | As a user I should see #Files works under measure |
+| 2 | Open the Explorer | — |
+| 3 | Go to Endpoint Event | — |
+| 4 | Check the Files  measures | — |
 | 5 | a. Select  file type dimension | — |
 | 6 | b. Select #Files | — |
 | 7 | Click Run | — |

@@ -14,7 +14,9 @@ category:
 test_layer: e2e
 automation_status: automated
 automation:
-  test_refs: []
+  test_refs:
+  - path: data_qe/tests/raven_tests/dashboard_tests/endpoint_events_dashboard_test.py
+    name: TestEndpointEventsDashboardWidgets::test_dlp_profile_and_rules_triggering_alerts_widget
 traceability:
   covers:
   - C2464452
@@ -41,14 +43,14 @@ widget
 | # | Action | Expected |
 |---|---|---|
 | 1 | Verify the visual data on the widget | Widget data should show : |
-| 2 | On the widget click the hamburger button | 1.Dimension - Endpoint Events DLP Profile, Endpoint Events DLP Rule, Endpoint Events DLP Incident ID |
+| 2 | On the widget click the hamburger button | Dimension - Endpoint Events DLP Profile, Endpoint Events DLP Rule, Endpoint Events DLP Incident ID |
 | 3 | Click on Explore Data from here option | Measures - Endpoint Events # User, Endpoint Events # Alerts, Files |
 | 4 | Validate data | — |
 
 ## Expected Results
 
 - Widget data should show :
-- 1.Dimension - Endpoint Events DLP Profile, Endpoint Events DLP Rule, Endpoint Events DLP Incident ID
+- Dimension - Endpoint Events DLP Profile, Endpoint Events DLP Rule, Endpoint Events DLP Incident ID
 - Measures - Endpoint Events # User, Endpoint Events # Alerts, Files
 
 ## Notes

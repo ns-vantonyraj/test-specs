@@ -40,13 +40,13 @@ Generate App data with MIP attributes
 
 | # | Action | Expected |
 |---|---|---|
-| 1 | Post mock app data with MIP attributes | 1. No error in the ETL jobs |
-| 2 | — | 2. Data seen in BQ table |
+| 1 | Post mock app data with MIP attributes | No error in the ETL jobs |
+| 2 | — | Data seen in BQ table |
 
 ## Expected Results
 
-- 1. No error in the ETL jobs
-- 2. Data seen in BQ table
+- No error in the ETL jobs
+- Data seen in BQ table
 
 ## Notes
 

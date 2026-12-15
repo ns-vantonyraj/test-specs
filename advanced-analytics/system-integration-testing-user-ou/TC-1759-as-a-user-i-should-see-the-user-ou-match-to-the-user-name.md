@@ -39,16 +39,16 @@ As a user, I should see the User OU match to the user name on CFW Events
 
 | # | Action | Expected |
 |---|---|---|
-| 1 | Create 3 events for CFW payload with the following criteria: | 1. Data is ingested for CFW Event 1 and contains organization_unit: "Netskope/Engineering/Data/NAA". |
-| 2 | Ingest CFW Event 1 (Valid organization_unit) | 2. Despite the empty string in the payload, the organization_unit field has been enriched to organization_unit: "Netskope/Engineering/Data/NAA" (picked from the "ns_dev_tenant_1016"."userou" table for the specified user). |
-| 3 | Ingest CFW Event 2 (Empty organization_unit) | 3. Despite the missing string in the payload, the organization_unit field has been enriched to organization_unit: "Netskope/Engineering/Data/NAA" (picked from the "ns_dev_tenant_1016"."userou" table for the specified user). |
+| 1 | Create 3 events for CFW payload with the following criteria: | Data is ingested for CFW Event 1 and contains organization_unit: "Netskope/Engineering/Data/NAA". |
+| 2 | Ingest CFW Event 1 (Valid organization_unit) | Despite the empty string in the payload, the organization_unit field has been enriched to organization_unit: "Netskope/Engineering/Data/NAA" (picked from the "ns_dev_tenant_1016"."userou" table for the specified user). |
+| 3 | Ingest CFW Event 2 (Empty organization_unit) | Despite the missing string in the payload, the organization_unit field has been enriched to organization_unit: "Netskope/Engineering/Data/NAA" (picked from the "ns_dev_tenant_1016"."userou" table for the specified user). |
 | 4 | Ingest CFW Event 3 (Missing organization_unit) | — |
 
 ## Expected Results
 
-- 1. Data is ingested for CFW Event 1 and contains organization_unit: "Netskope/Engineering/Data/NAA".
-- 2. Despite the empty string in the payload, the organization_unit field has been enriched to organization_unit: "Netskope/Engineering/Data/NAA" (picked from the "ns_dev_tenant_1016"."userou" table for the specified user).
-- 3. Despite the missing string in the payload, the organization_unit field has been enriched to organization_unit: "Netskope/Engineering/Data/NAA" (picked from the "ns_dev_tenant_1016"."userou" table for the specified user).
+- Data is ingested for CFW Event 1 and contains organization_unit: "Netskope/Engineering/Data/NAA".
+- Despite the empty string in the payload, the organization_unit field has been enriched to organization_unit: "Netskope/Engineering/Data/NAA" (picked from the "ns_dev_tenant_1016"."userou" table for the specified user).
+- Despite the missing string in the payload, the organization_unit field has been enriched to organization_unit: "Netskope/Engineering/Data/NAA" (picked from the "ns_dev_tenant_1016"."userou" table for the specified user).
 
 ## Notes
 

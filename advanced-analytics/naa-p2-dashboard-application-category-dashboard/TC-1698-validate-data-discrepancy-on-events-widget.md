@@ -38,14 +38,14 @@ Validate Data Discrepancy on Events widget
 | # | Action | Expected |
 |---|---|---|
 | 1 | Verify the visual data on the widget | Widget data should show : |
-| 2 | On the widget click the hamburger button | 1.Measures -  Application Events Events |
+| 2 | On the widget click the hamburger button | Measures -  Application Events Events |
 | 3 | Click on Explore Data from here option | — |
 | 4 | Validate data | — |
 
 ## Expected Results
 
 - Widget data should show :
-- 1.Measures -  Application Events Events
+- Measures -  Application Events Events
 
 ## Notes
 

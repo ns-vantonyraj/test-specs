@@ -12,7 +12,9 @@ category:
 test_layer: api
 automation_status: automated
 automation:
-  test_refs: []
+  test_refs:
+  - path: data_qe/tests/raven_tests/raven_epdlp_tests.py
+    name: TestEPDLPEndToEnd::test_epdlp_content
 traceability:
   covers:
   - C2104696
@@ -37,10 +39,10 @@ As a user I should see File Size  under content dimension
 
 | # | Action | Expected |
 |---|---|---|
-| 1 | 1.Navigate to the Looker | As a user I should see File Size  under content dimension |
-| 2 | 2.Open the Explorer | Make sure the each of the dimension has the data and not query error |
-| 3 | 3.Go to Endpoint Event | — |
-| 4 | 4.Check the Policy related dimensions | — |
+| 1 | Navigate to the Looker | As a user I should see File Size  under content dimension |
+| 2 | Open the Explorer | Make sure the each of the dimension has the data and not query error |
+| 3 | Go to Endpoint Event | — |
+| 4 | Check the Policy related dimensions | — |
 | 5 | a. File Size | — |
 | 6 | Click Run | — |
 

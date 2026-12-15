@@ -39,7 +39,7 @@ Validate Filters on Events with Alerts by Type widget
 |---|---|---|
 | 1 | Go to Explorer | Widget data should show : |
 | 2 | Update the values on the filter: | Measures - Transaction Events #Events |
-| 3 | Transaction Events Event Date | 2.Dimensions - Transaction Event Alert Type |
+| 3 | Transaction Events Event Date | Dimensions - Transaction Event Alert Type |
 | 4 | Transaction Events Alert Name | — |
 | 5 | Transaction Events Application | — |
 | 6 | Transaction Events User | — |
@@ -48,7 +48,7 @@ Validate Filters on Events with Alerts by Type widget
 
 - Widget data should show :
 - Measures - Transaction Events #Events
-- 2.Dimensions - Transaction Event Alert Type
+- Dimensions - Transaction Event Alert Type
 
 ## Notes
 

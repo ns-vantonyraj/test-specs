@@ -12,7 +12,9 @@ category:
 test_layer: api
 automation_status: automated
 automation:
-  test_refs: []
+  test_refs:
+  - path: data_qe/tests/raven_tests/raven_alerts_ranks_tests.py
+    name: TestAlertRanksEndToEnd::test_alert_pivot_ranks8
 traceability:
   covers:
   - C51318715

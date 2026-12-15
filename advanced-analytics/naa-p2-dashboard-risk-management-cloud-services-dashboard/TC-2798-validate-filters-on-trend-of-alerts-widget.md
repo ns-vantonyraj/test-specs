@@ -39,13 +39,13 @@ Validate Filters on  Trend of # Alerts widget
 |---|---|---|
 | 1 | — | Widget data should show : |
 | 2 | — | Measures - Alerts #Alerts, #Policy Alerts ,#Malicious Sites, #Malware Alerts , #Anomaly Alerts,#DLP Alerts |
-| 3 | — | 2.Dimensions -  Alert Events Week |
+| 3 | — | Dimensions -  Alert Events Week |
 
 ## Expected Results
 
 - Widget data should show :
 - Measures - Alerts #Alerts, #Policy Alerts ,#Malicious Sites, #Malware Alerts , #Anomaly Alerts,#DLP Alerts
-- 2.Dimensions -  Alert Events Week
+- Dimensions -  Alert Events Week
 
 ## Notes
 

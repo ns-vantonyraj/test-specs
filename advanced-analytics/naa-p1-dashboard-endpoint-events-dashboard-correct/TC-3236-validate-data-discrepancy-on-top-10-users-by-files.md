@@ -14,7 +14,9 @@ category:
 test_layer: e2e
 automation_status: automated
 automation:
-  test_refs: []
+  test_refs:
+  - path: data_qe/tests/raven_tests/dashboard_tests/endpoint_events_dashboard_test.py
+    name: TestEndpointEventsDashboardWidgets::test_top_10_users_by_files_transferred_widget
 traceability:
   covers:
   - C2464456
@@ -41,14 +43,14 @@ widget
 | # | Action | Expected |
 |---|---|---|
 | 1 | Verify the visual data on the widget | Widget data should show : |
-| 2 | On the widget click the hamburger button | 1.Dimension - Endpoint Events Hardware Device Type, Endpoint Events Username |
+| 2 | On the widget click the hamburger button | Dimension - Endpoint Events Hardware Device Type, Endpoint Events Username |
 | 3 | Click on Explore Data from here option | Measures - #Files |
 | 4 | Validate data | — |
 
 ## Expected Results
 
 - Widget data should show :
-- 1.Dimension - Endpoint Events Hardware Device Type, Endpoint Events Username
+- Dimension - Endpoint Events Hardware Device Type, Endpoint Events Username
 - Measures - #Files
 
 ## Notes

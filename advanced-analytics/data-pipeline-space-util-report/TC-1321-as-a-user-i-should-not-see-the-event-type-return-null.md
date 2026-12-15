@@ -12,7 +12,9 @@ category:
 test_layer: api
 automation_status: manual-backlog
 automation:
-  test_refs: []
+  test_refs:
+  - path: data_qe/tests/raven_tests/raven_space_util_tests.py
+    name: TestSpaceUtilEndToEnd::test_space_util_size_bytes_row_count_not_eql_zero
 traceability:
   covers:
   - C2061278

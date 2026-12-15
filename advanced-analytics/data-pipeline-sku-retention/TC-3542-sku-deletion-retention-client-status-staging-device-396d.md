@@ -13,7 +13,11 @@ category:
 test_layer: api
 automation_status: automated
 automation:
-  test_refs: []
+  test_refs:
+  - path: data_qe/tests/raven_tests/raven_sku_retention_overage_check.py
+    name: TestSkuRetentionOverage::test_no_rows_past_retention_window
+  - path: data_qe/tests/raven_tests/raven_sku_deletion_retention.py
+    name: TestSkuDeletionRetentionClientStatus::test_seed_client_status_staging
 traceability:
   covers:
   - C49033459

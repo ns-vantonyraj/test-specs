@@ -14,7 +14,9 @@ category:
 test_layer: e2e
 automation_status: automated
 automation:
-  test_refs: []
+  test_refs:
+  - path: data_qe/tests/raven_tests/dashboard_tests/endpoint_events_dashboard_test.py
+    name: TestEndpointEventsDashboardWidgets::test_top_10_active_users_by_events_widget
 traceability:
   covers:
   - C2464446
@@ -41,14 +43,14 @@ widget
 | # | Action | Expected |
 |---|---|---|
 | 1 | Verify the visual data on the widget | "Widget data should show : |
-| 2 | On the widget click the hamburger button | 1.Dimension - EndPoints Event Username |
+| 2 | On the widget click the hamburger button | Dimension - EndPoints Event Username |
 | 3 | Click on Explore Data from here option | Measures - Endpoint Events #Events" |
 | 4 | Validate data | — |
 
 ## Expected Results
 
 - "Widget data should show :
-- 1.Dimension - EndPoints Event Username
+- Dimension - EndPoints Event Username
 - Measures - Endpoint Events #Events"
 
 ## Notes

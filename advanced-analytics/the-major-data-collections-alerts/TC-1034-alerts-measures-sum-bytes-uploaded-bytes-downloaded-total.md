@@ -12,7 +12,9 @@ category:
 test_layer: e2e
 automation_status: automated
 automation:
-  test_refs: []
+  test_refs:
+  - path: data_qe/tests/raven_tests/raven_alerts_tests.py
+    name: TestRavenEndToEnd::test_alert_measures
 traceability:
   covers:
   - C1502502
@@ -38,8 +40,8 @@ Alerts - Measures Sum Bytes Uploaded/Bytes Downloaded/Total
 
 | # | Action | Expected |
 |---|---|---|
-| 1 | Navigate to the Looker | 1. There is no Looker ML Query Error |
-| 2 | Open the Explorer | 2. Each of the dimension and measures should have the data. |
+| 1 | Navigate to the Looker | There is no Looker ML Query Error |
+| 2 | Open the Explorer | Each of the dimension and measures should have the data. |
 | 3 | Go to Alert Event | — |
 | 4 | Check the Application measures | — |
 | 5 | Select below dimension dimension | — |
@@ -52,8 +54,8 @@ Alerts - Measures Sum Bytes Uploaded/Bytes Downloaded/Total
 
 ## Expected Results
 
-- 1. There is no Looker ML Query Error
-- 2. Each of the dimension and measures should have the data.
+- There is no Looker ML Query Error
+- Each of the dimension and measures should have the data.
 
 ## Notes
 

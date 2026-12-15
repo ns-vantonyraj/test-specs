@@ -39,7 +39,7 @@ Validate Filters Data Discrepancy on Failed Findings by App and Severity widget
 |---|---|---|
 | 1 | Go to Explorer | Widget data should show : |
 | 2 | Update the values on the filter: | Measures - Total Findings |
-| 3 | SSPM Evaluation Results Evaluation Status | 2.Calculations - SSPM Evaluation Results  Rule Severity , SSPM Evaluation Results Application Name |
+| 3 | SSPM Evaluation Results Evaluation Status | Calculations - SSPM Evaluation Results  Rule Severity , SSPM Evaluation Results Application Name |
 | 4 | SSPM Evaluation Results Application Name | — |
 | 5 | SSPM Evaluation Results Instance Name | — |
 | 6 | SSPM Evaluation Results Resource Name | — |
@@ -52,7 +52,7 @@ Validate Filters Data Discrepancy on Failed Findings by App and Severity widget
 
 - Widget data should show :
 - Measures - Total Findings
-- 2.Calculations - SSPM Evaluation Results  Rule Severity , SSPM Evaluation Results Application Name
+- Calculations - SSPM Evaluation Results  Rule Severity , SSPM Evaluation Results Application Name
 
 ## Notes
 

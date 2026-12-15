@@ -37,11 +37,11 @@ Provision a tenant which has MIP data
 
 | # | Action | Expected |
 |---|---|---|
-| 1 | — | 1. Events should appear in historical data load |
+| 1 | — | Events should appear in historical data load |
 
 ## Expected Results
 
-- 1. Events should appear in historical data load
+- Events should appear in historical data load
 
 ## Notes
 

@@ -37,10 +37,10 @@ Validate the filters on the dashboard
 
 | # | Action | Expected |
 |---|---|---|
-| 1 | Validate the following filters on top of the dashboard with default values: | 1. Filters should be present with default values |
-| 2 | Time - is in the last 7 days | 2. User should be able to change the filters |
-| 3 | Application -is any value | 3. Invalid search on the filters should display an error message |
-| 4 | Access Method - is any value | 4. Filter values on AWS looker should match the GCP looker |
+| 1 | Validate the following filters on top of the dashboard with default values: | Filters should be present with default values |
+| 2 | Time - is in the last 7 days | User should be able to change the filters |
+| 3 | Application -is any value | Invalid search on the filters should display an error message |
+| 4 | Access Method - is any value | Filter values on AWS looker should match the GCP looker |
 | 5 | Object - is any value | — |
 | 6 | Apply specific filter | — |
 | 7 | Time - is in the last 7 days | — |
@@ -51,10 +51,10 @@ Validate the filters on the dashboard
 
 ## Expected Results
 
-- 1. Filters should be present with default values
-- 2. User should be able to change the filters
-- 3. Invalid search on the filters should display an error message
-- 4. Filter values on AWS looker should match the GCP looker
+- Filters should be present with default values
+- User should be able to change the filters
+- Invalid search on the filters should display an error message
+- Filter values on AWS looker should match the GCP looker
 
 ## Notes
 

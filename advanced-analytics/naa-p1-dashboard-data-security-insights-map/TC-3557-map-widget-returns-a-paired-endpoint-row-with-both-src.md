@@ -12,7 +12,9 @@ category:
 test_layer: api
 automation_status: automated
 automation:
-  test_refs: []
+  test_refs:
+  - path: data_qe/tests/raven_tests/dashboard_tests/data_security_insights_map/test_data_security_insights_map_dashboard_smoke.py
+    name: TestDataSecurityInsightsMapWidgetSmoke::test_widget_map_paired_endpoints
 traceability:
   covers:
   - C49313915

@@ -12,7 +12,9 @@ category:
 test_layer: api
 automation_status: automated
 automation:
-  test_refs: []
+  test_refs:
+  - path: data_qe/tests/raven_tests/raven_looker_other_category_tests.py
+    name: TestLookerOtherCategoryQuery::test_other_category_dimension_query_alert_event
 traceability:
   covers:
   - C50825454

@@ -12,7 +12,9 @@ category:
 test_layer: api
 automation_status: automated
 automation:
-  test_refs: []
+  test_refs:
+  - path: data_qe/tests/raven_tests/raven_epdlp_tests.py
+    name: TestEPDLPEndToEnd::test_epdlp_count_timestamp_measures
 traceability:
   covers:
   - C2104709
@@ -38,10 +40,10 @@ As a user I should see Sum - Minimum Event Date (Optional) works under measure
 
 | # | Action | Expected |
 |---|---|---|
-| 1 | 1.Navigate to the Looker | As a user I should see Sum - Minimum Event Date (Optional) works under measure |
-| 2 | 2.Open the Explorer | Make sure the each of the dimension has the data and not query error |
-| 3 | 3.Go to Endpoint Event | — |
-| 4 | 4.Check the Minimum Event Date measures | — |
+| 1 | Navigate to the Looker | As a user I should see Sum - Minimum Event Date (Optional) works under measure |
+| 2 | Open the Explorer | Make sure the each of the dimension has the data and not query error |
+| 3 | Go to Endpoint Event | — |
+| 4 | Check the Minimum Event Date measures | — |
 | 5 | a. Select #Minimum Event Date | — |
 | 6 | Click Run | — |
 

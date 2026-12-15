@@ -14,7 +14,9 @@ category:
 test_layer: e2e
 automation_status: automated
 automation:
-  test_refs: []
+  test_refs:
+  - path: data_qe/tests/raven_tests/dashboard_tests/dlp_incidents_status_monitoring_dashboard_test.py
+    name: TestDLPIncidentsStatusMonitoringDashboardWidgets::test_trend_of_dlp_incidents_resolution_rate_widget
 traceability:
   covers:
   - C2462676

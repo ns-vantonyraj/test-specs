@@ -12,7 +12,9 @@ category:
 test_layer: api
 automation_status: automated
 automation:
-  test_refs: []
+  test_refs:
+  - path: data_qe/tests/raven_tests/raven_epdlp_tests.py
+    name: TestEPDLPEndToEnd::test_epdlp_count_timestamp_measures
 traceability:
   covers:
   - C2104699
@@ -38,10 +40,10 @@ As a user I should see #Users works under measure
 
 | # | Action | Expected |
 |---|---|---|
-| 1 | 1.Navigate to the Looker | As a user I should see #Users works under measure, include User, Hostname, Device Classification, OS User Name |
-| 2 | 2.Open the Explorer | Make sure the each of the dimension has the data and not query error |
-| 3 | 3.Go to Endpoint Event | — |
-| 4 | 4.Check the  measures | — |
+| 1 | Navigate to the Looker | As a user I should see #Users works under measure, include User, Hostname, Device Classification, OS User Name |
+| 2 | Open the Explorer | Make sure the each of the dimension has the data and not query error |
+| 3 | Go to Endpoint Event | — |
+| 4 | Check the  measures | — |
 | 5 | a. Select User, Hostname, Device Classification, OS User Name dimension | — |
 | 6 | b. Select #Users | — |
 | 7 | Click Run | — |

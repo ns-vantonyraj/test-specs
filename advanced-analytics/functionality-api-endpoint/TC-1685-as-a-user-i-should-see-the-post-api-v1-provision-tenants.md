@@ -12,7 +12,9 @@ category:
 test_layer: api
 automation_status: automated
 automation:
-  test_refs: []
+  test_refs:
+  - path: data_qe/tests/raven_tests/raven_test_naa_provisioner.py
+    name: TestNAAProvisionerExistingTenant::test_naa_feature_flag_enable_existing_tenant
 traceability:
   covers:
   - C2456822

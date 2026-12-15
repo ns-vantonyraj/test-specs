@@ -39,7 +39,7 @@ Validate Filters on explorer of Top Cloud Apps in Use  widget
 |---|---|---|
 | 1 | Go to Explorer | Widget data should show : |
 | 2 | Update the values on the filter: | Dimension - Page Events Application, Page Events Category |
-| 3 | Page Events Event Date | 2.Measures - Page Events #Sessions |
+| 3 | Page Events Event Date | Measures - Page Events #Sessions |
 | 4 | Page Events Sanctioned (Yes / No) | — |
 | 5 | Page Events User | — |
 | 6 | Page Events Application | — |
@@ -49,7 +49,7 @@ Validate Filters on explorer of Top Cloud Apps in Use  widget
 
 - Widget data should show :
 - Dimension - Page Events Application, Page Events Category
-- 2.Measures - Page Events #Sessions
+- Measures - Page Events #Sessions
 
 ## Notes
 

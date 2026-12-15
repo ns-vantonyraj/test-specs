@@ -39,7 +39,7 @@ Attributes under Application CCI Section
 |---|---|---|
 | 1 | Navigate to the Looker | Make sure the each of the dimension has the data and no query error |
 | 2 | Open the Explorer | — |
-| 3 | 3 .Go to Network Event | — |
+| 3 | Go to Network Event | — |
 | 4 | Check the Ápplication CCI related dimensions | — |
 | 5 | a.CCI Application Category | — |
 

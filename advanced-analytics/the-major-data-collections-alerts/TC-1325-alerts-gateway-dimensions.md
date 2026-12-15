@@ -12,7 +12,11 @@ category:
 test_layer: e2e
 automation_status: automated
 automation:
-  test_refs: []
+  test_refs:
+  - path: data_qe/tests/raven_tests/raven_app_tests.py
+    name: TestRavenEndToEnd::test_app_gateway
+  - path: data_qe/tests/raven_tests/raven_alerts_tests.py
+    name: TestRavenEndToEnd::test_alert_gateway
 traceability:
   covers:
   - C2077545

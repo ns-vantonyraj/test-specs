@@ -39,14 +39,14 @@ Validate Data Discrepancy on #Failed Findings by Domain  widget
 |---|---|---|
 | 1 | Verify the visual data on the widget | Widget data should show : |
 | 2 | On the widget click the hamburger button | Measures - SSPM Evaluation Results #Failed Findings |
-| 3 | Click on Explore Data from here option | 2.Dimensions- SSPM Evaluation Results  Domain , SSPM Evaluation Results Application Name |
+| 3 | Click on Explore Data from here option | Dimensions- SSPM Evaluation Results  Domain , SSPM Evaluation Results Application Name |
 | 4 | Validate data | — |
 
 ## Expected Results
 
 - Widget data should show :
 - Measures - SSPM Evaluation Results #Failed Findings
-- 2.Dimensions- SSPM Evaluation Results  Domain , SSPM Evaluation Results Application Name
+- Dimensions- SSPM Evaluation Results  Domain , SSPM Evaluation Results Application Name
 
 ## Notes
 

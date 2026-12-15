@@ -39,7 +39,7 @@ Validate Filters Data Discrepancy on Failures by Severity Breakdown widget
 |---|---|---|
 | 1 | Go to Explorer | Widget data should show : |
 | 2 | Update the values on the filter: | Measures - Failed Findings |
-| 3 | SSPM Evaluation Results Application Name | 2.Dimensions- SSPM Evaluation Results  Rule Severity |
+| 3 | SSPM Evaluation Results Application Name | Dimensions- SSPM Evaluation Results  Rule Severity |
 | 4 | SSPM Evaluation Results Instance Name | — |
 | 5 | SSPM Evaluation Results Resource Name | — |
 | 6 | SSPM Evaluation Results Rule Severity | — |
@@ -52,7 +52,7 @@ Validate Filters Data Discrepancy on Failures by Severity Breakdown widget
 
 - Widget data should show :
 - Measures - Failed Findings
-- 2.Dimensions- SSPM Evaluation Results  Rule Severity
+- Dimensions- SSPM Evaluation Results  Rule Severity
 
 ## Notes
 

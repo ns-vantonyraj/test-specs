@@ -38,14 +38,14 @@ Validate Data Discrepancy on Posture Findings widget
 | # | Action | Expected |
 |---|---|---|
 | 1 | Verify the visual data on the widget | Widget data should show : |
-| 2 | On the widget click the hamburger button | 1.Dimensions- Count of Findings,  SSPM Evaluation Results Application Name, SSPM Evaluation Results Instance Name ,  SSPM Evaluation Results Rule Name, SSPM Evaluation Results Evaluation Status ,  SSPM Evaluation Results Rule Severity , SSPM Evaluation Results MITRE ATT&CK ,SSPM Evaluation Results Domain ,SSPM Evaluation Results Rule Description ,SSPM Evaluation Results Redemptions Steps Link , SSPM Evaluation Results Resource Name |
+| 2 | On the widget click the hamburger button | Dimensions- Count of Findings,  SSPM Evaluation Results Application Name, SSPM Evaluation Results Instance Name ,  SSPM Evaluation Results Rule Name, SSPM Evaluation Results Evaluation Status ,  SSPM Evaluation Results Rule Severity , SSPM Evaluation Results MITRE ATT&CK ,SSPM Evaluation Results Domain ,SSPM Evaluation Results Rule Description ,SSPM Evaluation Results Redemptions Steps Link , SSPM Evaluation Results Resource Name |
 | 3 | Click on Explore Data from here option | — |
 | 4 | Validate data | — |
 
 ## Expected Results
 
 - Widget data should show :
-- 1.Dimensions- Count of Findings,  SSPM Evaluation Results Application Name, SSPM Evaluation Results Instance Name ,  SSPM Evaluation Results Rule Name, SSPM Evaluation Results Evaluation Status ,  SSPM Evaluation Results Rule Severity , SSPM Evaluation Results MITRE ATT&CK ,SSPM Evaluation Results Domain ,SSPM Evaluation Results Rule Description ,SSPM Evaluation Results Redemptions Steps Link , SSPM Evaluation Results Resource Name
+- Dimensions- Count of Findings,  SSPM Evaluation Results Application Name, SSPM Evaluation Results Instance Name ,  SSPM Evaluation Results Rule Name, SSPM Evaluation Results Evaluation Status ,  SSPM Evaluation Results Rule Severity , SSPM Evaluation Results MITRE ATT&CK ,SSPM Evaluation Results Domain ,SSPM Evaluation Results Rule Description ,SSPM Evaluation Results Redemptions Steps Link , SSPM Evaluation Results Resource Name
 
 ## Notes
 

@@ -37,9 +37,9 @@ Validate the filters on the dashboard
 
 | # | Action | Expected |
 |---|---|---|
-| 1 | Validate the following filters on top of the dashboard with default values: | 1. Filter should be present with default value |
-| 2 | Time Period - is in the last 7 days | 2. User should be able to change the filter |
-| 3 | Traffic Type - is Web | 3. Filter values on AWS looker should match the GCP looker |
+| 1 | Validate the following filters on top of the dashboard with default values: | Filter should be present with default value |
+| 2 | Time Period - is in the last 7 days | User should be able to change the filter |
+| 3 | Traffic Type - is Web | Filter values on AWS looker should match the GCP looker |
 | 4 | Apply specific filter | — |
 | 5 | Time Period - is 3 months ago for 4 months | — |
 | 6 | Traffic Type - is CloudApp | — |
@@ -47,9 +47,9 @@ Validate the filters on the dashboard
 
 ## Expected Results
 
-- 1. Filter should be present with default value
-- 2. User should be able to change the filter
-- 3. Filter values on AWS looker should match the GCP looker
+- Filter should be present with default value
+- User should be able to change the filter
+- Filter values on AWS looker should match the GCP looker
 
 ## Notes
 

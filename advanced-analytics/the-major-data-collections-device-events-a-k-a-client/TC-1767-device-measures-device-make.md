@@ -12,7 +12,9 @@ category:
 test_layer: e2e
 automation_status: automated
 automation:
-  test_refs: []
+  test_refs:
+  - path: data_qe/tests/raven_tests/raven_devices_tests.py
+    name: TestDevicesEndToEnd::test_devices_measures
 traceability:
   covers:
   - C2460577
@@ -38,10 +40,10 @@ Device - Measures #Device Make
 
 | # | Action | Expected |
 |---|---|---|
-| 1 | 1.Navigate to the Looker | Make sure the each of the dimension has the data and no query error |
-| 2 | 2.Open the Explorer | — |
-| 3 | 3.Go to Device/Client Status Event | — |
-| 4 | 4.Check the # Device Make measures | — |
+| 1 | Navigate to the Looker | Make sure the each of the dimension has the data and no query error |
+| 2 | Open the Explorer | — |
+| 3 | Go to Device/Client Status Event | — |
+| 4 | Check the # Device Make measures | — |
 | 5 | a. Select # Device Make measures | — |
 | 6 | b. Select  Device Make dimension | — |
 | 7 | Click on Run | — |

@@ -12,7 +12,9 @@ category:
 test_layer: e2e
 automation_status: automated
 automation:
-  test_refs: []
+  test_refs:
+  - path: data_qe/tests/raven_tests/dashboard_tests/email_dlp_dashboard/test_email_dlp_dashboard_smoke.py
+    name: TestEmailDlpWidgetSmoke::test_widget_outgoing_email_trend
 traceability:
   covers:
   - C48861899

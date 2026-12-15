@@ -38,7 +38,7 @@ Validate Filters Data Discrepancy on Configured Application Instances widget
 | # | Action | Expected |
 |---|---|---|
 | 1 | Go to Explorer | Widget data should show : |
-| 2 | Update the values on the filter: | 1.Dimensions -  SSPM Evaluation Results Application Name , SSPM Evaluation Results Instance Name |
+| 2 | Update the values on the filter: | Dimensions -  SSPM Evaluation Results Application Name , SSPM Evaluation Results Instance Name |
 | 3 | SSPM Evaluation Results Application Name | — |
 | 4 | SSPM Evaluation Results Instance Name | — |
 | 5 | SSPM Evaluation Results Resource Name | — |
@@ -51,7 +51,7 @@ Validate Filters Data Discrepancy on Configured Application Instances widget
 ## Expected Results
 
 - Widget data should show :
-- 1.Dimensions -  SSPM Evaluation Results Application Name , SSPM Evaluation Results Instance Name
+- Dimensions -  SSPM Evaluation Results Application Name , SSPM Evaluation Results Instance Name
 
 ## Notes
 

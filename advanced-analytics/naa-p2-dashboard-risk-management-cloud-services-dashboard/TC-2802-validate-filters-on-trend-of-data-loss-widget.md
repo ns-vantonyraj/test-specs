@@ -39,13 +39,13 @@ Validate Filters on  Trend of Data Loss widget
 |---|---|---|
 | 1 | — | Widget data should show : |
 | 2 | — | Measures - Application Events  Sum- DLP Rule Count |
-| 3 | — | 2.Dimensions - Application Events DLP Rule Severity ,Application Events Event Date |
+| 3 | — | Dimensions - Application Events DLP Rule Severity ,Application Events Event Date |
 
 ## Expected Results
 
 - Widget data should show :
 - Measures - Application Events  Sum- DLP Rule Count
-- 2.Dimensions - Application Events DLP Rule Severity ,Application Events Event Date
+- Dimensions - Application Events DLP Rule Severity ,Application Events Event Date
 
 ## Notes
 

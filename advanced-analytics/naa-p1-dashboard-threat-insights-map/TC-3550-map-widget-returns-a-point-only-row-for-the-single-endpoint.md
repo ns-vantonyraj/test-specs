@@ -12,7 +12,9 @@ category:
 test_layer: api
 automation_status: automated
 automation:
-  test_refs: []
+  test_refs:
+  - path: data_qe/tests/raven_tests/dashboard_tests/threat_insights_map/test_threat_insights_map_dashboard_smoke.py
+    name: TestThreatInsightsMapWidgetSmoke::test_scenario_single_endpoint_ips_map
 traceability:
   covers:
   - C49313907
@@ -37,14 +39,14 @@ _None recorded in TestRail._
 
 | # | Action | Expected |
 |---|---|---|
-| 1 | Send one IPS-type alert with only destination geo populated and source geo null/absent (ENG-1047034 point-only IPS case) | 1. Map widget returns a row with dst geo present and src geo absent |
-| 2 | Run the Map widget query scoped to the scenario user_prefix | 2. Covers ENG-1047034's "some IPS signatures have only one endpoint and are still mapped as a point" |
+| 1 | Send one IPS-type alert with only destination geo populated and source geo null/absent (ENG-1047034 point-only IPS case) | Map widget returns a row with dst geo present and src geo absent |
+| 2 | Run the Map widget query scoped to the scenario user_prefix | Covers ENG-1047034's "some IPS signatures have only one endpoint and are still mapped as a point" |
 | 3 | Assert dst geo present and src geo absent (point-only, no laser line) | — |
 
 ## Expected Results
 
-- 1. Map widget returns a row with dst geo present and src geo absent
-- 2. Covers ENG-1047034's "some IPS signatures have only one endpoint and are still mapped as a point"
+- Map widget returns a row with dst geo present and src geo absent
+- Covers ENG-1047034's "some IPS signatures have only one endpoint and are still mapped as a point"
 
 ## Notes
 

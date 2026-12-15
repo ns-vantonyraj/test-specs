@@ -14,7 +14,9 @@ category:
 test_layer: e2e
 automation_status: automated
 automation:
-  test_refs: []
+  test_refs:
+  - path: data_qe/tests/raven_tests/dashboard_tests/endpoint_events_dashboard_test.py
+    name: TestEndpointEventsDashboardWidgets::test_files_triggering_alerts_and_action_taken_widget
 traceability:
   covers:
   - C2464448
@@ -41,14 +43,14 @@ widget
 | # | Action | Expected |
 |---|---|---|
 | 1 | Verify the visual data on the widget | Widget data should show : |
-| 2 | On the widget click the hamburger button | 1.Dimension - Endpoint Events Event Destination File Name, Endpoint Events File Type, Endpoint Events File origin, Endpoint Events Action |
+| 2 | On the widget click the hamburger button | Dimension - Endpoint Events Event Destination File Name, Endpoint Events File Type, Endpoint Events File origin, Endpoint Events Action |
 | 3 | Click on Explore Data from here option | Measures - Endpoint Events #Alerts |
 | 4 | Validate data | — |
 
 ## Expected Results
 
 - Widget data should show :
-- 1.Dimension - Endpoint Events Event Destination File Name, Endpoint Events File Type, Endpoint Events File origin, Endpoint Events Action
+- Dimension - Endpoint Events Event Destination File Name, Endpoint Events File Type, Endpoint Events File origin, Endpoint Events Action
 - Measures - Endpoint Events #Alerts
 
 ## Notes

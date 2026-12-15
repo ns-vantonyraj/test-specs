@@ -38,12 +38,12 @@ Validate Filters on Total Uploaded  widget
 | # | Action | Expected |
 |---|---|---|
 | 1 | — | Widget data should show : |
-| 2 | — | 1.Measures - Application Events Sum - File Size (GB) |
+| 2 | — | Measures - Application Events Sum - File Size (GB) |
 
 ## Expected Results
 
 - Widget data should show :
-- 1.Measures - Application Events Sum - File Size (GB)
+- Measures - Application Events Sum - File Size (GB)
 
 ## Notes
 

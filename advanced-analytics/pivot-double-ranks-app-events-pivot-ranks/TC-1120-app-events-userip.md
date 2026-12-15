@@ -12,7 +12,9 @@ category:
 test_layer: api
 automation_status: automated
 automation:
-  test_refs: []
+  test_refs:
+  - path: data_qe/tests/raven_tests/raven_app_double_ranks_tests.py
+    name: TestDoubleRanksEndToEnd::test_pivot_ranks1
 traceability:
   covers:
   - C1502593

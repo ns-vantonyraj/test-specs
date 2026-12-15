@@ -12,7 +12,9 @@ category:
 test_layer: e2e
 automation_status: automated
 automation:
-  test_refs: []
+  test_refs:
+  - path: data_qe/tests/raven_tests/raven_cfw_tests.py
+    name: TestRavenEndToEnd::test_cfw_app
 traceability:
   covers:
   - C1502651
@@ -37,10 +39,10 @@ Attributes under Application Section
 
 | # | Action | Expected |
 |---|---|---|
-| 1 | 1.Navigate to the Looker | Make sure the each of the dimension has the data and no query error |
-| 2 | 2.Open the Explorer | — |
-| 3 | 3.Go to Cloud Firewall Events | — |
-| 4 | 4.Check Application Related Dimension | — |
+| 1 | Navigate to the Looker | Make sure the each of the dimension has the data and no query error |
+| 2 | Open the Explorer | — |
+| 3 | Go to Cloud Firewall Events | — |
+| 4 | Check Application Related Dimension | — |
 | 5 | a. Application | — |
 | 6 | b. Category | — |
 | 7 | c. CCI | — |

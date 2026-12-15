@@ -12,7 +12,9 @@ category:
 test_layer: api
 automation_status: automated
 automation:
-  test_refs: []
+  test_refs:
+  - path: data_qe/tests/raven_tests/raven_test_naa_provisioner.py
+    name: TestNAAProvisionerNewTenant::test_naa_provisioner_new_tenant_alert_eng1416342_columns
 traceability:
   covers:
   - C51300127

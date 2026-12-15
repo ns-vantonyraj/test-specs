@@ -39,14 +39,14 @@ Validate Data Discrepancy on User Stitching widget
 |---|---|---|
 | 1 | Verify the visual data on the widget | Widget data should show : |
 | 2 | On the widget click the hamburger button | Dimensions  - Events User, Application Events from User, Application Events Application, Application Events Application Instance ID, Application Events Activity, Application Events Action |
-| 3 | Click on Explore Data from here option | 2.Measures -  Application Events #Events |
+| 3 | Click on Explore Data from here option | Measures -  Application Events #Events |
 | 4 | Validate data | — |
 
 ## Expected Results
 
 - Widget data should show :
 - Dimensions  - Events User, Application Events from User, Application Events Application, Application Events Application Instance ID, Application Events Activity, Application Events Action
-- 2.Measures -  Application Events #Events
+- Measures -  Application Events #Events
 
 ## Notes
 

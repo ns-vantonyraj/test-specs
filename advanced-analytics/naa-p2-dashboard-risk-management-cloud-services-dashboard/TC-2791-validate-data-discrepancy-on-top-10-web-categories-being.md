@@ -39,14 +39,14 @@ Validate Data Discrepancy on Top 10 Web Categories Being Coached  widget
 |---|---|---|
 | 1 | Verify the visual data on the widget | Widget data should show : |
 | 2 | On the widget click the hamburger button | Measures -  Alerts #Alerts |
-| 3 | Click on Explore Data from here option | 2.Dimensions -  Alerts Category |
+| 3 | Click on Explore Data from here option | Dimensions -  Alerts Category |
 | 4 | Validate data | — |
 
 ## Expected Results
 
 - Widget data should show :
 - Measures -  Alerts #Alerts
-- 2.Dimensions -  Alerts Category
+- Dimensions -  Alerts Category
 
 ## Notes
 

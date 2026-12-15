@@ -37,10 +37,10 @@ Measures for transaction #Maximum / Minimum Event Date
 
 | # | Action | Expected |
 |---|---|---|
-| 1 | 1.Navigate to the Looker | Make sure the each of the dimension has the data and no query error |
-| 2 | 2.Open the Explorer | — |
-| 3 | 3.Go to Transaction Events | — |
-| 4 | 4.Check the related Measures | — |
+| 1 | Navigate to the Looker | Make sure the each of the dimension has the data and no query error |
+| 2 | Open the Explorer | — |
+| 3 | Go to Transaction Events | — |
+| 4 | Check the related Measures | — |
 | 5 | a. Select Maximum Event Date Measures | — |
 | 6 | b. Select Minimum Event Date Measures | — |
 | 7 | c. Select User Dimension | — |

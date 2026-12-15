@@ -12,7 +12,9 @@ category:
 test_layer: e2e
 automation_status: automated
 automation:
-  test_refs: []
+  test_refs:
+  - path: data_qe/tests/raven_tests/raven_page_tests.py
+    name: TestRavenEndToEnd::test_page_destination_location_does_not_null
 traceability:
   covers:
   - C2087593
@@ -38,8 +40,8 @@ Alerts - the dst_geo_location should not return null
 
 | # | Action | Expected |
 |---|---|---|
-| 1 | Navigate to the Looker | 1. There is no Looker ML Query Error |
-| 2 | Open the Explorer | 2. Each of the dimension and measures should have the data. |
+| 1 | Navigate to the Looker | There is no Looker ML Query Error |
+| 2 | Open the Explorer | Each of the dimension and measures should have the data. |
 | 3 | Go to Alert Event | — |
 | 4 | Check the Destination measures | — |
 | 5 | a. Select Destination Location | — |
@@ -47,8 +49,8 @@ Alerts - the dst_geo_location should not return null
 
 ## Expected Results
 
-- 1. There is no Looker ML Query Error
-- 2. Each of the dimension and measures should have the data.
+- There is no Looker ML Query Error
+- Each of the dimension and measures should have the data.
 
 ## Notes
 

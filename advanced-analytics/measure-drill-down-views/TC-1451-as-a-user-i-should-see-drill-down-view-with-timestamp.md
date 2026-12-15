@@ -39,13 +39,13 @@ As a user I should see drill down view with Timestamp,  Device Name, User, Hostn
 
 | # | Action | Expected |
 |---|---|---|
-| 1 | 1.Navigate to the Looker | — |
-| 2 | 2.Open the Explorer | — |
-| 3 | 3.Go to Endpoint Event | — |
-| 4 | 4.Check the Device related dimensions | — |
-| 5 | 5.Check the Event Measure | — |
-| 6 | 6.Select the Event Measure | — |
-| 7 | 7.Check the drill down dimension for | — |
+| 1 | Navigate to the Looker | — |
+| 2 | Open the Explorer | — |
+| 3 | Go to Endpoint Event | — |
+| 4 | Check the Device related dimensions | — |
+| 5 | Check the Event Measure | — |
+| 6 | Select the Event Measure | — |
+| 7 | Check the drill down dimension for | — |
 | 8 | a. Policy Name | — |
 | 9 | b. Enforce Policy Name | — |
 | 10 | c. Policy Version | — |

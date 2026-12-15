@@ -38,10 +38,10 @@ Sum - Bytes Uploaded
 
 | # | Action | Expected |
 |---|---|---|
-| 1 | 1.Navigate to the Looker | Make sure the each of the dimension has the data and no query error |
-| 2 | 2.Open the Explorer | — |
-| 3 | 3.Go to Network Event | — |
-| 4 | 4.Check the Sum - Bytes Uploaded measures | — |
+| 1 | Navigate to the Looker | Make sure the each of the dimension has the data and no query error |
+| 2 | Open the Explorer | — |
+| 3 | Go to Network Event | — |
+| 4 | Check the Sum - Bytes Uploaded measures | — |
 | 5 | a. Select Sum - Bytes Uploaded | — |
 | 6 | Click on Run | — |
 

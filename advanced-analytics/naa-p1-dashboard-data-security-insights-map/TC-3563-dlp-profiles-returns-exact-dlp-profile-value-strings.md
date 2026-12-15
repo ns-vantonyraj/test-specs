@@ -12,7 +12,9 @@ category:
 test_layer: e2e
 automation_status: automated
 automation:
-  test_refs: []
+  test_refs:
+  - path: data_qe/tests/raven_tests/dashboard_tests/data_security_insights_map/test_data_security_insights_map_dashboard_smoke.py
+    name: TestDataSecurityInsightsMapWidgetSmoke::test_widget_profile_ranking
 traceability:
   covers:
   - C49313921
@@ -37,13 +39,13 @@ _None recorded in TestRail._
 
 | # | Action | Expected |
 |---|---|---|
-| 1 | Send DLP alerts with distinct dlp_profile values | 1. Widget returns the expected dlp_profile values in the expected relative order |
+| 1 | Send DLP alerts with distinct dlp_profile values | Widget returns the expected dlp_profile values in the expected relative order |
 | 2 | Run the DLP Profiles widget query scoped to the scenario user_prefix | — |
 | 3 | Assert exact value-string presence + relative order | — |
 
 ## Expected Results
 
-- 1. Widget returns the expected dlp_profile values in the expected relative order
+- Widget returns the expected dlp_profile values in the expected relative order
 
 ## Notes
 

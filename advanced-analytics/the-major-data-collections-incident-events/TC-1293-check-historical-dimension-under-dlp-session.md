@@ -37,10 +37,10 @@ _None recorded in TestRail._
 
 | # | Action | Expected |
 |---|---|---|
-| 1 | 1.Navigate to the Looker | No Query Error |
-| 2 | 2.Open the Explorer | — |
-| 3 | 3.Go to Incident Event | — |
-| 4 | 4.Check DLP related dimension | — |
+| 1 | Navigate to the Looker | No Query Error |
+| 2 | Open the Explorer | — |
+| 3 | Go to Incident Event | — |
+| 4 | Check DLP related dimension | — |
 | 5 | n. Historical Assignee | — |
 | 6 | o. Historical Assignee Last Update Time | — |
 | 7 | p. Historical DLP Incident Severity Status | — |

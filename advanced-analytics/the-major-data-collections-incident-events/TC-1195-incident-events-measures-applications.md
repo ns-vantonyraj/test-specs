@@ -12,7 +12,9 @@ category:
 test_layer: e2e
 automation_status: automated
 automation:
-  test_refs: []
+  test_refs:
+  - path: data_qe/tests/raven_tests/raven_incidents_tests.py
+    name: TestIncidentEndToEnd::test_incident_measures
 traceability:
   covers:
   - C1502679
@@ -38,18 +40,18 @@ Incident Events - Measures - #Applications
 
 | # | Action | Expected |
 |---|---|---|
-| 1 | 1.Navigate to the Looker | 1.There is no Looker ML Query Error |
-| 2 | 2.Open the Explorer | 2.Each of the dimension and measures should have the data. |
-| 3 | 3.Go to Incident Event | — |
-| 4 | 4.Check the Application measures | — |
+| 1 | Navigate to the Looker | There is no Looker ML Query Error |
+| 2 | Open the Explorer | Each of the dimension and measures should have the data. |
+| 3 | Go to Incident Event | — |
+| 4 | Check the Application measures | — |
 | 5 | a. Select Application dimension | — |
 | 6 | b. Select #Applications | — |
-| 7 | 5.Click  Run | — |
+| 7 | Click  Run | — |
 
 ## Expected Results
 
-- 1.There is no Looker ML Query Error
-- 2.Each of the dimension and measures should have the data.
+- There is no Looker ML Query Error
+- Each of the dimension and measures should have the data.
 
 ## Notes
 

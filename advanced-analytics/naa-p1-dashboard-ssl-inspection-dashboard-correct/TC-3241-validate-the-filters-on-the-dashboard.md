@@ -37,9 +37,9 @@ Validate the filters on the dashboard
 
 | # | Action | Expected |
 |---|---|---|
-| 1 | Validate the following filters on top of the dashboard with default values: | 1. Filter should be present with default value |
-| 2 | Event Date - is in the last 1 complete day | 2. User should be able to change the filter |
-| 3 | Hostname/Domain - is any value | 3. Filter values on AWS looker should match the GCP looker |
+| 1 | Validate the following filters on top of the dashboard with default values: | Filter should be present with default value |
+| 2 | Event Date - is in the last 1 complete day | User should be able to change the filter |
+| 3 | Hostname/Domain - is any value | Filter values on AWS looker should match the GCP looker |
 | 4 | Apply specific filter | — |
 | 5 | Event Date - is in the last 1 complete day | — |
 | 6 | Hostname/Domain - is not | — |
@@ -47,9 +47,9 @@ Validate the filters on the dashboard
 
 ## Expected Results
 
-- 1. Filter should be present with default value
-- 2. User should be able to change the filter
-- 3. Filter values on AWS looker should match the GCP looker
+- Filter should be present with default value
+- User should be able to change the filter
+- Filter values on AWS looker should match the GCP looker
 
 ## Notes
 

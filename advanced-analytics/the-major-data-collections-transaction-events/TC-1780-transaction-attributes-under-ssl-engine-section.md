@@ -37,10 +37,10 @@ Transaction - Attributes under SSL Engine section
 
 | # | Action | Expected |
 |---|---|---|
-| 1 | 1.Navigate to the Looker | Make sure each of the dimensions has data and not query error |
-| 2 | 2.Open the Explorer | — |
-| 3 | 3.Go to Transaction Events | — |
-| 4 | 4.Check the SSL Engine related dimensions | — |
+| 1 | Navigate to the Looker | Make sure each of the dimensions has data and not query error |
+| 2 | Open the Explorer | — |
+| 3 | Go to Transaction Events | — |
+| 4 | Check the SSL Engine related dimensions | — |
 | 5 | a. JA3 | — |
 | 6 | b. JA3s | — |
 | 7 | Click Run | — |

@@ -12,7 +12,9 @@ category:
 test_layer: e2e
 automation_status: automated
 automation:
-  test_refs: []
+  test_refs:
+  - path: data_qe/tests/raven_tests/raven_page_tests.py
+    name: TestRavenEndToEnd::test_page_source_location_does_not_null
 traceability:
   covers:
   - C2084739

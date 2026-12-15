@@ -41,15 +41,15 @@ As a user, I should see the incident update event consume to common / tenant pro
 
 | # | Action | Expected |
 |---|---|---|
-| 1 | 1.Navigate to Bigquery. | 1.Pipeline executed Successfully. |
-| 2 | 2.Click on Airflow job for incident update event. | 2.There is no Looker ML Query Error |
-| 3 | Run the Pipeline. | 3.Each of the dimension and measures should have the data. |
+| 1 | Navigate to Bigquery. | Pipeline executed Successfully. |
+| 2 | Click on Airflow job for incident update event. | There is no Looker ML Query Error |
+| 3 | Run the Pipeline. | Each of the dimension and measures should have the data. |
 
 ## Expected Results
 
-- 1.Pipeline executed Successfully.
-- 2.There is no Looker ML Query Error
-- 3.Each of the dimension and measures should have the data.
+- Pipeline executed Successfully.
+- There is no Looker ML Query Error
+- Each of the dimension and measures should have the data.
 
 ## Notes
 

@@ -39,14 +39,14 @@ Validate Data Discrepancy on Top Managed Apps with Downloads to Unmanaged Device
 |---|---|---|
 | 1 | Verify the visual data on the widget | Widget data should show : |
 | 2 | On the widget click the hamburger button | Measures -  Application Events #Objects |
-| 3 | Click on Explore Data from here option | 2.Dimensions - Application Events Application |
+| 3 | Click on Explore Data from here option | Dimensions - Application Events Application |
 | 4 | Validate data | — |
 
 ## Expected Results
 
 - Widget data should show :
 - Measures -  Application Events #Objects
-- 2.Dimensions - Application Events Application
+- Dimensions - Application Events Application
 
 ## Notes
 

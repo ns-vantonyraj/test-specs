@@ -37,11 +37,11 @@ Deprovision tenant
 
 | # | Action | Expected |
 |---|---|---|
-| 1 | — | 1. All the tables should be cleared |
+| 1 | — | All the tables should be cleared |
 
 ## Expected Results
 
-- 1. All the tables should be cleared
+- All the tables should be cleared
 
 ## Notes
 

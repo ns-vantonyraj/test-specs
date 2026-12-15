@@ -12,7 +12,9 @@ category:
 test_layer: api
 automation_status: automated
 automation:
-  test_refs: []
+  test_refs:
+  - path: data_qe/tests/raven_tests/raven_npa_ranks_tests.py
+    name: TestNPARanksEndToEnd::test_network_pivot_ranks3
 traceability:
   covers:
   - C1502575

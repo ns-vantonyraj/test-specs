@@ -12,7 +12,9 @@ category:
 test_layer: api
 automation_status: automated
 automation:
-  test_refs: []
+  test_refs:
+  - path: data_qe/tests/raven_tests/raven_app_tests.py
+    name: TestRavenEndToEnd::test_app_object
 traceability:
   covers:
   - C51318613

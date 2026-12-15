@@ -37,10 +37,10 @@ Measures for transaction #Sum - Bytes Download/Uploaded/FileSize/TotalBytes
 
 | # | Action | Expected |
 |---|---|---|
-| 1 | 1.Navigate to the Looker | Make sure the each of the dimension has the data and no query error |
-| 2 | 2.Open the Explorer | — |
-| 3 | 3.Go to Transaction Events | — |
-| 4 | 4.Check the related Measures | — |
+| 1 | Navigate to the Looker | Make sure the each of the dimension has the data and no query error |
+| 2 | Open the Explorer | — |
+| 3 | Go to Transaction Events | — |
+| 4 | Check the related Measures | — |
 | 5 | a. sum_bytes_downloaded | — |
 | 6 | b. sum_bytes_uploaded | — |
 | 7 | c. sum_file_size | — |

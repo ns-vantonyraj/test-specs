@@ -13,7 +13,9 @@ category:
 test_layer: api
 automation_status: automated
 automation:
-  test_refs: []
+  test_refs:
+  - path: data_qe/tests/raven_tests/raven_test_naa_provisioner.py
+    name: TestNAAProvisionerNewTenant::test_naa_provisioner_create_delete
 traceability:
   covers:
   - C2456811

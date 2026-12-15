@@ -12,7 +12,9 @@ category:
 test_layer: e2e
 automation_status: automated
 automation:
-  test_refs: []
+  test_refs:
+  - path: data_qe/tests/raven_tests/dashboard_tests/naa_ui/test_naa_ui_presence.py
+    name: test_naa_ui_dashboard_presence
 traceability:
   covers:
   - C51096780
