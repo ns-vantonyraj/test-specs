@@ -19,6 +19,16 @@ traceability:
   covers:
   - C2442037
   jira: []
+runtime:
+  last_run_at: '2026-12-15T20:06:00Z'
+  last_result: skipped
+  last_duration_sec: 0.001
+  consecutive_failures: 0
+  flakiness_score: 0.0
+  window:
+    runs: 1
+    failures: 0
+    since: '2026-12-15'
 ---
 
 ## Objective

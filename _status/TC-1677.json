@@ -1,0 +1,23 @@
+{
+  "tc": "TC-1677",
+  "runs": [
+    {
+      "at": "2026-12-15T20:06:00Z",
+      "commit": "6b104cabf857d5a7d0afc91945b21ebe9646d9e4",
+      "result": "error",
+      "duration": 40.018,
+      "test": "data_qe.tests.raven_tests.raven_test_naa_provisioner.TestNAAProvisionerNewTenant::test_naa_provisioner_create_delete",
+      "message": "failed on setup with \"Failed: Could not retrieve provisioner password from vault: Could not retrieve secret from the vault: Error received from secretsctserv: Status: StatusCode.UNAVAILABLE - Details: failed to connect to all addresses; last error: UNKNOWN: ipv4:10.136.214.25:443: Failed to connect to remote host: Timeout occurred: FD Shutdown\""
+    }
+  ],
+  "last_result": "failed",
+  "last_run_at": "2026-12-15T20:06:00Z",
+  "last_duration_sec": 40.018,
+  "consecutive_failures": 1,
+  "flakiness_score": 0.0,
+  "window": {
+    "runs": 1,
+    "failures": 1,
+    "since": "2026-12-15"
+  }
+}

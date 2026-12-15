@@ -1,0 +1,23 @@
+{
+  "tc": "TC-1462",
+  "runs": [
+    {
+      "at": "2026-12-15T20:06:00Z",
+      "commit": "6b104cabf857d5a7d0afc91945b21ebe9646d9e4",
+      "result": "skipped",
+      "duration": 0.001,
+      "test": "data_qe.tests.raven_tests.raven_incidents_tests.TestIncidentEndToEnd::test_incident_file",
+      "message": "TestIncidentEndToEnd: FED1MP gRPC `service-dlp-incident` \u2192 `incident_v3` ingestion exceeds 90 min Jenkins timeout (76+ min with 0 rows on image `-21`, vs. 25 min on RUH1). Open ENG ticket against incidents pipeline team."
+    }
+  ],
+  "last_result": "skipped",
+  "last_run_at": "2026-12-15T20:06:00Z",
+  "last_duration_sec": 0.001,
+  "consecutive_failures": 0,
+  "flakiness_score": 0.0,
+  "window": {
+    "runs": 1,
+    "failures": 0,
+    "since": "2026-12-15"
+  }
+}

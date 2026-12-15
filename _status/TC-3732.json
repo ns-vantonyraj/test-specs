@@ -1,0 +1,23 @@
+{
+  "tc": "TC-3732",
+  "runs": [
+    {
+      "at": "2026-12-15T20:06:00Z",
+      "commit": "6b104cabf857d5a7d0afc91945b21ebe9646d9e4",
+      "result": "skipped",
+      "duration": 0.001,
+      "test": "data_qe.tests.raven_tests.raven_cfw_tests.TestRavenEndToEnd::test_cfw_session_count",
+      "message": "ENG-157059 removed network_session_id from CFW events and no replacement session column ever landed: cloud_firewall_event has no usable session dimension \u2014 distinct_session_count resolves through the view's session_id to a column the CFW table does not have (Trino: \"Column 'cloud_firewall_event.app_session_id' cannot be resolved\", naa-pr-validation run 42571834854), and the fixture events carry no session id at all. Re-enable once the CFW table gains a session column."
+    }
+  ],
+  "last_result": "skipped",
+  "last_run_at": "2026-12-15T20:06:00Z",
+  "last_duration_sec": 0.001,
+  "consecutive_failures": 0,
+  "flakiness_score": 0.0,
+  "window": {
+    "runs": 1,
+    "failures": 0,
+    "since": "2026-12-15"
+  }
+}

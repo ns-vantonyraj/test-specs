@@ -1,0 +1,31 @@
+{
+  "tc": "TC-1686",
+  "runs": [
+    {
+      "at": "2026-12-15T20:06:00Z",
+      "commit": "6b104cabf857d5a7d0afc91945b21ebe9646d9e4",
+      "result": "error",
+      "duration": 60.027,
+      "test": "data_qe.tests.raven_tests.raven_test_naa_provisioner.TestNAAProvisionerNewTenant::test_naa_provisioner_feature_flag_cycle",
+      "message": "failed on setup with \"Failed: Could not retrieve provisioner password from vault: Could not retrieve secret from the vault: Error received from secretsctserv: Status: StatusCode.UNAVAILABLE - Details: failed to connect to all addresses; last error: UNKNOWN: ipv4:10.136.214.25:443: Failed to connect to remote host: Timeout occurred: FD Shutdown\""
+    },
+    {
+      "at": "2026-12-15T20:06:00Z",
+      "commit": "6b104cabf857d5a7d0afc91945b21ebe9646d9e4",
+      "result": "error",
+      "duration": 60.023,
+      "test": "data_qe.tests.raven_tests.raven_test_naa_provisioner.TestNAAProvisionerExistingTenant::test_naa_feature_flag_enable_existing_tenant",
+      "message": "failed on setup with \"Failed: Could not retrieve provisioner password from vault: Could not retrieve secret from the vault: Error received from secretsctserv: Status: StatusCode.UNAVAILABLE - Details: failed to connect to all addresses; last error: UNKNOWN: ipv4:10.136.214.25:443: Failed to connect to remote host: Timeout occurred: FD Shutdown\""
+    }
+  ],
+  "last_result": "failed",
+  "last_run_at": "2026-12-15T20:06:00Z",
+  "last_duration_sec": 60.023,
+  "consecutive_failures": 2,
+  "flakiness_score": 0.0,
+  "window": {
+    "runs": 2,
+    "failures": 2,
+    "since": "2026-12-15"
+  }
+}

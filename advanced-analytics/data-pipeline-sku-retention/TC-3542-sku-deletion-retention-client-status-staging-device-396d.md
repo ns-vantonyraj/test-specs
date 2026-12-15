@@ -24,6 +24,16 @@ traceability:
   jira:
   - id: ENG-1011290
     type: plan
+runtime:
+  last_run_at: '2026-12-15T20:06:00Z'
+  last_result: failed
+  last_duration_sec: 40.031
+  consecutive_failures: 3
+  flakiness_score: 0.0
+  window:
+    runs: 3
+    failures: 3
+    since: '2026-12-15'
 ---
 
 ## Objective
