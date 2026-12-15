@@ -1,0 +1,92 @@
+# Ownership families for advanced-analytics/.
+#
+# The suite's sections nest up to eight levels, which would make one CODEOWNERS
+# entry per feature folder (158 of them). These families group them by the part
+# of the section path that actually changes hands, so ownership is 12 decisions
+# instead of 158.
+#
+# A family claims a case when the case's section path *starts with*
+# `section_prefix`. Every spec in suite 929 is claimed by exactly one family;
+# `rail2git ownership --check` (once it exists) verifies that.
+#
+# Filling this in is what turns `owner: '@ns-qlo'` and `component: unassigned`
+# into real accountability across 2,900 specs.
+#
+#   owner      GitHub handle or team, e.g. @ns-qlo  (used in the spec and in CODEOWNERS)
+#   component  the service/module under test; written to every spec in the family
+#
+# Placeholder `owner: TBD` means "not yet assigned" — the importer will refuse
+# to write TBD into a spec.
+
+families:
+  - key: looker-dashboards
+    section_prefix: ["Looker functionality", "Dashboard (Netskope Lib)"]
+    component: looker-dashboards
+    owner: TBD
+    cases: 1767
+
+  - key: looker-events
+    section_prefix: ["Looker functionality", "Events"]
+    component: looker-events
+    owner: TBD
+    cases: 761
+
+  - key: looker-system-integration
+    section_prefix: ["Looker functionality", "System & Integration Testing"]
+    component: looker-integration
+    owner: TBD
+    cases: 182
+
+  - key: looker-negative
+    section_prefix: ["Looker functionality", "Negative Testing"]
+    component: looker-negative
+    owner: TBD
+    cases: 18
+
+  - key: looker-misc
+    section_prefix: ["Looker functionality"]
+    component: looker-misc
+    owner: TBD
+    cases: 11
+
+  - key: deprecated
+    section_prefix: ["Deprecated"]
+    component: deprecated
+    owner: TBD
+    cases: 56
+
+  - key: trino-sql-rewriter
+    section_prefix: ["Trino SQL Re-Writer"]
+    component: trino-sql-rewriter
+    owner: TBD
+    cases: 30
+
+  - key: naa-tenant-provisioner
+    section_prefix: ["NAA Tenant Provisioner"]
+    component: naa-tenant-provisioner
+    owner: TBD
+    cases: 20
+
+  - key: data-pipeline
+    section_prefix: ["Data Pipeline"]
+    component: data-pipeline
+    owner: TBD
+    cases: 19
+
+  - key: schema-evolution
+    section_prefix: ["Schema Evolution"]
+    component: schema-evolution
+    owner: TBD
+    cases: 16
+
+  - key: microsoft-information-protection
+    section_prefix: ["Microsoft Information Protection"]
+    component: mip-enrichment
+    owner: TBD
+    cases: 12
+
+  - key: naa-ui
+    section_prefix: ["NAA UI"]
+    component: naa-ui
+    owner: TBD
+    cases: 8
