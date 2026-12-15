@@ -4,7 +4,7 @@ id: TC-1954
 title: Validate Filter Data Discrepancy on Trend of Application Upload/Download widget
 product: Advanced Analytics
 feature: NAA P1 Dashboard Private Application Overview-dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

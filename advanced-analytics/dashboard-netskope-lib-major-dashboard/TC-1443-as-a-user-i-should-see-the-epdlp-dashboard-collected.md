@@ -4,7 +4,7 @@ id: TC-1443
 title: As a user I should see the EPDLP dashboard collected the widget properly with 7 days default setting
 product: Advanced Analytics
 feature: Dashboard (Netskope Lib) Major Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

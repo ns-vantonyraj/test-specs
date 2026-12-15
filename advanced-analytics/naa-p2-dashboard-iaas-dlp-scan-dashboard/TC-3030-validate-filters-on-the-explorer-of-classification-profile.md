@@ -4,7 +4,7 @@ id: TC-3030
 title: Validate filters on the explorer of Classification (Profile) Summary widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard IaaS DLP Scan Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

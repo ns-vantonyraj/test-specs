@@ -4,7 +4,7 @@ id: TC-1930
 title: Validate Filters on Private Access Publisher Usage by Bytes Widget
 product: Advanced Analytics
 feature: NAA P1 Dashboard Private Application Overview-dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

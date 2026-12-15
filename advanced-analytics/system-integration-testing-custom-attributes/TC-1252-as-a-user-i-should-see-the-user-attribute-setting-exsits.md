@@ -4,7 +4,7 @@ id: TC-1252
 title: As a user, I should see the user attribute setting exsits without any error
 product: Advanced Analytics
 feature: System & Integration Testing Custom attributes
-component: unassigned
+component: looker-integration
 owner: '@ns-mhirwani'
 priority: P2
 category:

@@ -4,7 +4,7 @@ id: TC-2890
 title: Validate Filters on Trend of DLP Alerts  widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard Data Governance & Privacy Dashboard Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

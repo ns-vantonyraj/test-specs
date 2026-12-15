@@ -4,7 +4,7 @@ id: TC-1264
 title: As a user, I should see Industry Widget render properly under Industry Benchmark
 product: Advanced Analytics
 feature: Industry Benchmarks The Netskope Industry Comparison Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

@@ -6,7 +6,7 @@ title: 'Validate filters on the explorer of Top Sites by Total Bytes
   widget'
 product: Advanced Analytics
 feature: NAA P1 Dashboard Web Usage Summary-Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

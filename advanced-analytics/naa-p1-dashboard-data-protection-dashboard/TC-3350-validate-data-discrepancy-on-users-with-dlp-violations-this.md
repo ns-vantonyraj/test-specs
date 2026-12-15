@@ -4,7 +4,7 @@ id: TC-3350
 title: "Validate Data Discrepancy on Users With DLP Violations this period \nwidget"
 product: Advanced Analytics
 feature: NAA P1 Dashboard Data Protection Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

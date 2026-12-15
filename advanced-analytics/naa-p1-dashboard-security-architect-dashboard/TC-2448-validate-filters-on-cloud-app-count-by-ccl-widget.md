@@ -4,7 +4,7 @@ id: TC-2448
 title: Validate Filters on Cloud App Count by CCL widget
 product: Advanced Analytics
 feature: NAA P1 Dashboard Security Architect Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

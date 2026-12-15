@@ -4,7 +4,7 @@ id: TC-1196
 title: Incidents Updates - Severity
 product: Advanced Analytics
 feature: The Major Data Collections Incident Events
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P3
 category:

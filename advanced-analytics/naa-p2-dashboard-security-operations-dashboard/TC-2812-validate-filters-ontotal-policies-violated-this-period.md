@@ -4,7 +4,7 @@ id: TC-2812
 title: Validate Filters onTotal Policies Violated this period widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard Security Operations Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

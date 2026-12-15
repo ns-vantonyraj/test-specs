@@ -4,7 +4,7 @@ id: TC-2499
 title: Validate Data Discrepancy on Potentially Risky Categories (Allowed) widget
 product: Advanced Analytics
 feature: NAA P1 Dashboard Cloud Risk Assessment QBR-dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

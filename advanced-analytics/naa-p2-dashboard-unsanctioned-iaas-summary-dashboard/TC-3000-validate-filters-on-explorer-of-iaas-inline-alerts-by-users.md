@@ -5,7 +5,7 @@ title: 'Validate Filters on explorer of IaaS Inline Alerts by Users, Application
   widget'
 product: Advanced Analytics
 feature: NAA P2 Dashboard Unsanctioned IaaS Summary dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

@@ -4,7 +4,7 @@ id: TC-3585
 title: Epdlp ur normalized
 product: Advanced Analytics
 feature: Schema Evolution ENG-1352861 alert&epdlp schema evolution
-component: unassigned
+component: schema-evolution
 owner: '@ns-mhirwani'
 priority: P1
 category:

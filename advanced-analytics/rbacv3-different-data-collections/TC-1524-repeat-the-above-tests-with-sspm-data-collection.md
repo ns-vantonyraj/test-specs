@@ -4,7 +4,7 @@ id: TC-1524
 title: Repeat the above tests with SSPM data collection
 product: Advanced Analytics
 feature: RBACv3 Different Data collections
-component: unassigned
+component: looker-integration
 owner: '@ns-mhirwani'
 priority: P1
 category:

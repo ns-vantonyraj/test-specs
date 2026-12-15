@@ -4,7 +4,7 @@ id: TC-1764
 title: As a user, I should see the OU Level 2 match to the user name on Major Events
 product: Advanced Analytics
 feature: System & Integration Testing User OU
-component: unassigned
+component: looker-integration
 owner: '@ns-mhirwani'
 priority: P2
 category:

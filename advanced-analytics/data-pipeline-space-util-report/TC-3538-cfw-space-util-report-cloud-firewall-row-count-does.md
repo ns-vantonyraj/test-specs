@@ -4,7 +4,7 @@ id: TC-3538
 title: CFW - space_util_report CLOUD-FIREWALL row_count does not exceed NETWORK row_count
 product: Advanced Analytics
 feature: Data Pipeline Space Util Report
-component: unassigned
+component: data-pipeline
 owner: '@ns-mhirwani'
 priority: P1
 category:

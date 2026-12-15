@@ -4,7 +4,7 @@ id: TC-3687
 title: "Alerts Double ranks - \t alr-src-site-http-src"
 product: Advanced Analytics
 feature: Pivot / Double Ranks Alert - Double Ranks
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P2
 category:

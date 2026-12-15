@@ -4,7 +4,7 @@ id: TC-2914
 title: Validate Filters on Alerts by Action Taken widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard Transaction Events Insights Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

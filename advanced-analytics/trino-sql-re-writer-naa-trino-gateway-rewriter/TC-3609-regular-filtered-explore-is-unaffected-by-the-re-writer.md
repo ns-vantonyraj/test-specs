@@ -4,7 +4,7 @@ id: TC-3609
 title: Regular filtered explore is unaffected by the re-writer
 product: Advanced Analytics
 feature: Trino SQL Re-Writer NAA Trino Gateway Rewriter
-component: unassigned
+component: trino-sql-rewriter
 owner: '@ns-mhirwani'
 priority: P1
 category:

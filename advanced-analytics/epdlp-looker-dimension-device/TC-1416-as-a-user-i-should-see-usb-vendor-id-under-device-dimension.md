@@ -4,7 +4,7 @@ id: TC-1416
 title: As a user I should see USB Vendor ID   under device dimension
 product: Advanced Analytics
 feature: EPDLP Looker dimension device
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P3
 category:

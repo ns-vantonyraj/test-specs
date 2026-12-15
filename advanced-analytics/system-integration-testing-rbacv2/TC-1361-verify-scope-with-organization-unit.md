@@ -4,7 +4,7 @@ id: TC-1361
 title: Verify scope with Organization unit
 product: Advanced Analytics
 feature: System & Integration Testing RBACv2
-component: unassigned
+component: looker-integration
 owner: '@ns-mhirwani'
 priority: P1
 category:

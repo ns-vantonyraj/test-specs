@@ -4,7 +4,7 @@ id: TC-3528
 title: Email DLP Alert Details grid returns data
 product: Advanced Analytics
 feature: NAA P1 Dashboard Email DLP Insights
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

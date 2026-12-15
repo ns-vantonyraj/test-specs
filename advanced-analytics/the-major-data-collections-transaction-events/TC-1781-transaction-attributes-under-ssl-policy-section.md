@@ -4,7 +4,7 @@ id: TC-1781
 title: Transaction - Attributes under SSL Policy section
 product: Advanced Analytics
 feature: The Major Data Collections Transaction events
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P3
 category:

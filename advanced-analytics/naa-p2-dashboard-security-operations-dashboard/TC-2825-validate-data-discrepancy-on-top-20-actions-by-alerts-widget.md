@@ -4,7 +4,7 @@ id: TC-2825
 title: 'Validate Data Discrepancy on Top 20 Actions by # Alerts widget'
 product: Advanced Analytics
 feature: NAA P2 Dashboard Security Operations Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

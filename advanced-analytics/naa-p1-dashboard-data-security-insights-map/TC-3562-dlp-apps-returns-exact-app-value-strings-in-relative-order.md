@@ -4,7 +4,7 @@ id: TC-3562
 title: DLP Apps returns exact app value strings in relative order including the leading-space value
 product: Advanced Analytics
 feature: NAA P1 Dashboard Data Security Insights Map
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

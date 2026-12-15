@@ -4,7 +4,7 @@ id: TC-3557
 title: Map widget returns a paired-endpoint row with both src and dst geo populated
 product: Advanced Analytics
 feature: NAA P1 Dashboard Data Security Insights Map
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

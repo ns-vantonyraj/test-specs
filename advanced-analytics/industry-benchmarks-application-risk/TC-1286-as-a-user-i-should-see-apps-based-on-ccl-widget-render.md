@@ -4,7 +4,7 @@ id: TC-1286
 title: 'As a user, I should see # Apps Based on CCL Widget render properly under Industry Benchmark'
 product: Advanced Analytics
 feature: Industry Benchmarks Application Risk
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

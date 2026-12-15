@@ -6,7 +6,7 @@ title: 'Validate Data Discrepancy on Trend: Users with IPS Detections
   widget'
 product: Advanced Analytics
 feature: NAA P1 Dashboard Threat Protection -Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

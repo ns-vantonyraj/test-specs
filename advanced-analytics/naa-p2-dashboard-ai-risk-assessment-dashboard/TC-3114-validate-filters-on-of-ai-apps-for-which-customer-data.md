@@ -4,7 +4,7 @@ id: TC-3114
 title: Validate Filters on % of AI apps for which customer data is used for learning purposes - Apps widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard Ai Risk Assessment dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

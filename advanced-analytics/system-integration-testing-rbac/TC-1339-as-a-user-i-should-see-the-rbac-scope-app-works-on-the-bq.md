@@ -4,7 +4,7 @@ id: TC-1339
 title: As a user, I should see the Rbac Scope App works on the BQ and looker
 product: Advanced Analytics
 feature: System & Integration Testing RBAC
-component: unassigned
+component: looker-integration
 owner: '@ns-mhirwani'
 priority: P1
 category:

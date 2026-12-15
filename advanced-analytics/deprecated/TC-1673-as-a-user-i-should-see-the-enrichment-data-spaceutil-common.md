@@ -4,7 +4,7 @@ id: TC-1673
 title: As a user, I should see the enrichment data (SpaceUtil) common project
 product: Advanced Analytics
 feature: Deprecated
-component: unassigned
+component: deprecated
 owner: '@ns-mhirwani'
 priority: P2
 category:

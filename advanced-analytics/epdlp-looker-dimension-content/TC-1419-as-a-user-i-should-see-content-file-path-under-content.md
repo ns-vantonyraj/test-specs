@@ -4,7 +4,7 @@ id: TC-1419
 title: As a user I should see Content File Path  under content dimension
 product: Advanced Analytics
 feature: EPDLP Looker dimension content
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P3
 category:

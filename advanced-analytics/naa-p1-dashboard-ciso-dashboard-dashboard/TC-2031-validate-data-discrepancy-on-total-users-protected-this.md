@@ -4,7 +4,7 @@ id: TC-2031
 title: "Validate Data Discrepancy on Total Users protected this period\r\nwidget"
 product: Advanced Analytics
 feature: NAA P1 Dashboard CISO Dashboard_Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

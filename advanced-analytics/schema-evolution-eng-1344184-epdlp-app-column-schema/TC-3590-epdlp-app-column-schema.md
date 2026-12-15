@@ -4,7 +4,7 @@ id: TC-3590
 title: epdlp 'app' column schema
 product: Advanced Analytics
 feature: Schema Evolution ENG-1344184 epdlp 'app' column (schema evolution)
-component: unassigned
+component: schema-evolution
 owner: '@ns-mhirwani'
 priority: P1
 category:

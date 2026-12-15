@@ -4,7 +4,7 @@ id: TC-3610
 title: Parallel suggest-signature queries complete without pool saturation
 product: Advanced Analytics
 feature: Trino SQL Re-Writer NAA Trino Gateway Rewriter
-component: unassigned
+component: trino-sql-rewriter
 owner: '@ns-mhirwani'
 priority: P2
 category:

@@ -4,7 +4,7 @@ id: TC-1754
 title: As a user, I should see the nest user group match to the user name works for the major events
 product: Advanced Analytics
 feature: System & Integration Testing User Groups
-component: unassigned
+component: looker-integration
 owner: '@ns-mhirwani'
 priority: P2
 category:

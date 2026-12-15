@@ -4,7 +4,7 @@ id: TC-1268
 title: As a user, I should see Average Risk Score Across Widget render properly under Industry Benchmark
 product: Advanced Analytics
 feature: Industry Benchmarks Overall Score
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

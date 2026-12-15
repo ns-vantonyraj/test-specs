@@ -4,7 +4,7 @@ id: TC-3741
 title: src-site-http-site
 product: Advanced Analytics
 feature: Pivot / Double Ranks Page events - Pivot Ranks
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P1
 category:

@@ -4,7 +4,7 @@ id: TC-2104
 title: "Validate Filters on Policies Total Files with DLP\r\nwidget"
 product: Advanced Analytics
 feature: NAA P1 Dashboard Security Operations Analyst_Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

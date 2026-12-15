@@ -4,7 +4,7 @@ id: TC-1061
 title: Page events - Double Ranks
 product: Advanced Analytics
 feature: Looker Features Pivot / Double Ranks
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P2
 category:

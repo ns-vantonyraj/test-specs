@@ -4,7 +4,7 @@ id: TC-1731
 title: 'Validate Filters on # Unmanaged Applications with Allowed Data Movement widget'
 product: Advanced Analytics
 feature: NAA P2 Dashboard Application Category Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

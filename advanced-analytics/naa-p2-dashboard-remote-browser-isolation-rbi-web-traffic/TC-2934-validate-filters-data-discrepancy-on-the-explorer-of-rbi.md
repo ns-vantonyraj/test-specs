@@ -4,7 +4,7 @@ id: TC-2934
 title: Validate Filters Data Discrepancy  on the explorer of RBI Web Traffic Details widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard Remote Browser Isolation (RBI) Web Traffic Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

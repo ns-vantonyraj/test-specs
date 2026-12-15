@@ -4,7 +4,7 @@ id: TC-3118
 title: Validate Filters on % of AI apps for which customer data is shared with the vendor - Apps  widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard Ai Risk Assessment dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

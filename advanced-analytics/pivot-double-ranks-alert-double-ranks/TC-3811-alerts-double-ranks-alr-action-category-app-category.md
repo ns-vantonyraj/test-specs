@@ -4,7 +4,7 @@ id: TC-3811
 title: Alerts Double ranks - alr-action-category-app-category
 product: Advanced Analytics
 feature: Pivot / Double Ranks Alert - Double Ranks
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P2
 category:

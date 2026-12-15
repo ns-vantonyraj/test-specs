@@ -4,7 +4,7 @@ id: TC-1226
 title: As a user, I should see the Client Status/Devices Events shows on the Looker Explorer
 product: Advanced Analytics
 feature: Events Data Collections
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P1
 category:

@@ -4,7 +4,7 @@ id: TC-3274
 title: Validate Data Discrepancy on Hosts &amp; Ports Discovered widget
 product: Advanced Analytics
 feature: NAA P1 Dashboard Cloud Firewall Discovery Dashboard - correct
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

@@ -4,7 +4,7 @@ id: TC-1366
 title: Verify with a combination of different scopes
 product: Advanced Analytics
 feature: System & Integration Testing RBACv2
-component: unassigned
+component: looker-integration
 owner: '@ns-mhirwani'
 priority: P1
 category:

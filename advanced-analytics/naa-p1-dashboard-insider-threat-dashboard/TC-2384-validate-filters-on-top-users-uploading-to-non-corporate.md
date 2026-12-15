@@ -4,7 +4,7 @@ id: TC-2384
 title: Validate Filters on Top Users Uploading to Non-Corporate Instances Widget
 product: Advanced Analytics
 feature: NAA P1 Dashboard Insider Threat Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

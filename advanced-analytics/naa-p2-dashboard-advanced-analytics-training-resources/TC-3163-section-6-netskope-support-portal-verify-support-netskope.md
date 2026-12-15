@@ -4,7 +4,7 @@ id: TC-3163
 title: 'Section 6: Netskope Support Portal - Verify "support.netskope.com" Link Functionality'
 product: Advanced Analytics
 feature: NAA P2 Dashboard Advanced Analytics Training Resources
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

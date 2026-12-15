@@ -4,7 +4,7 @@ id: TC-3545
 title: Tenant creation should go through new event based path for provision
 product: Advanced Analytics
 feature: NAA Tenant Provisioner Event Driven Tenant Creatoin
-component: unassigned
+component: naa-tenant-provisioner
 owner: '@ns-mhirwani'
 priority: P2
 category:

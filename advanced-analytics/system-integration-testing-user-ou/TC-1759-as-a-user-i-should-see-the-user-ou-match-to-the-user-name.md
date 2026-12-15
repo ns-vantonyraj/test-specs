@@ -4,7 +4,7 @@ id: TC-1759
 title: As a user, I should see the User OU match to the user name on CFW Events
 product: Advanced Analytics
 feature: System & Integration Testing User OU
-component: unassigned
+component: looker-integration
 owner: '@ns-mhirwani'
 priority: P2
 category:

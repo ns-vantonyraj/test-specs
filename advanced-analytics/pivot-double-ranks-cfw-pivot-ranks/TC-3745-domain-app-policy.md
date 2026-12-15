@@ -4,7 +4,7 @@ id: TC-3745
 title: domain-app-policy
 product: Advanced Analytics
 feature: Pivot / Double Ranks CFW Pivot Ranks
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P1
 category:

@@ -4,7 +4,7 @@ id: TC-2377
 title: Validate Data Discrepancy on Top Risky Users - All Risk Indicator Categories Widget
 product: Advanced Analytics
 feature: NAA P1 Dashboard Insider Threat Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

@@ -4,7 +4,7 @@ id: TC-1490
 title: Obfuscation user - with JQL scope
 product: Advanced Analytics
 feature: RBACv3 Conditional Obfuscation Tests
-component: unassigned
+component: looker-integration
 owner: '@ns-mhirwani'
 priority: P2
 category:

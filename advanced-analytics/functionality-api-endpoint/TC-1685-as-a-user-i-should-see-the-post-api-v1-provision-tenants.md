@@ -4,7 +4,7 @@ id: TC-1685
 title: As a user, I should see the POST /api/v1/provision/tenants working properly when create new tenant
 product: Advanced Analytics
 feature: Functionality API Endpoint
-component: unassigned
+component: naa-tenant-provisioner
 owner: '@ns-mhirwani'
 priority: P2
 category:

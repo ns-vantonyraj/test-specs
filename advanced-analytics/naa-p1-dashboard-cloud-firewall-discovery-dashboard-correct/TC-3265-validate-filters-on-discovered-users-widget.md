@@ -4,7 +4,7 @@ id: TC-3265
 title: Validate Filters on Discovered Users widget
 product: Advanced Analytics
 feature: NAA P1 Dashboard Cloud Firewall Discovery Dashboard - correct
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

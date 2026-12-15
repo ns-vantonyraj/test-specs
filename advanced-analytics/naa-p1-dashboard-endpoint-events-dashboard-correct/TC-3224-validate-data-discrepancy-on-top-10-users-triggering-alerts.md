@@ -6,7 +6,7 @@ title: 'Validate Data Discrepancy on Top 10 Users Triggering Alerts
   widget'
 product: Advanced Analytics
 feature: NAA P1 Dashboard Endpoint Events Dashboard - correct
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

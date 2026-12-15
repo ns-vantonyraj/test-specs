@@ -6,7 +6,7 @@ title: 'Validate Filters on the explorer of Top Instances Detected: App|Instance
   widget'
 product: Advanced Analytics
 feature: NAA P1 Dashboard AI Usage dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

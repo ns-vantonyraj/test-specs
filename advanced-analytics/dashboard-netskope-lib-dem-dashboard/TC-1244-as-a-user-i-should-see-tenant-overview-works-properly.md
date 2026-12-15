@@ -4,7 +4,7 @@ id: TC-1244
 title: As a user, I should see Tenant Overview works properly on the Looker explolrer
 product: Advanced Analytics
 feature: Dashboard (Netskope Lib) DEM Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

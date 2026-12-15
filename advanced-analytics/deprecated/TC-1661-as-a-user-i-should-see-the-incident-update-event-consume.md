@@ -4,7 +4,7 @@ id: TC-1661
 title: As a user, I should see the incident update event consume to common / tenant project
 product: Advanced Analytics
 feature: Deprecated
-component: unassigned
+component: deprecated
 owner: '@ns-mhirwani'
 priority: P3
 category:

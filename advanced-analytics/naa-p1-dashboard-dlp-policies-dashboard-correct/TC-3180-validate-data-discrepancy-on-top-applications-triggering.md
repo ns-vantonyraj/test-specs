@@ -4,7 +4,7 @@ id: TC-3180
 title: Validate Data Discrepancy on Top Applications Triggering DLP Alerts widget
 product: Advanced Analytics
 feature: NAA P1 Dashboard DLP Policies Dashboard - correct
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

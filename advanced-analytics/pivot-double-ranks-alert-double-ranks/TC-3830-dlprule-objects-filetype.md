@@ -4,7 +4,7 @@ id: TC-3830
 title: dlprule-objects-filetype
 product: Advanced Analytics
 feature: Pivot / Double Ranks Alert - Double Ranks
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P2
 category:

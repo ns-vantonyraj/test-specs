@@ -4,7 +4,7 @@ id: TC-2512
 title: Validate Filters on Users with UBA alerts this period Widget
 product: Advanced Analytics
 feature: NAA P1 Dashboard Cloud Risk Assessment QBR-dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

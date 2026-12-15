@@ -4,7 +4,7 @@ id: TC-1155
 title: Deprovision a tenant when it is already deprovisioned
 product: Advanced Analytics
 feature: NAA Tenant Provisioner
-component: unassigned
+component: naa-tenant-provisioner
 owner: '@ns-mhirwani'
 priority: P2
 category:

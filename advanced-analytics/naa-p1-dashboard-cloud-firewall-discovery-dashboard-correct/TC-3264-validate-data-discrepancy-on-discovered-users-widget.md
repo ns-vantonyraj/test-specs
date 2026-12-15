@@ -4,7 +4,7 @@ id: TC-3264
 title: "Validate Data Discrepancy on Discovered Users\n widget"
 product: Advanced Analytics
 feature: NAA P1 Dashboard Cloud Firewall Discovery Dashboard - correct
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

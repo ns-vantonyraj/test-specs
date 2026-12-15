@@ -4,7 +4,7 @@ id: TC-1389
 title: As a user I should see event type under general dimension
 product: Advanced Analytics
 feature: EPDLP Looker dimension general
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P3
 category:

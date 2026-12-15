@@ -4,7 +4,7 @@ id: TC-3427
 title: '[Alert] test looker query with nested query'
 product: Advanced Analytics
 feature: Trino SQL Re-Writer
-component: unassigned
+component: trino-sql-rewriter
 owner: '@ns-mhirwani'
 priority: P2
 category:

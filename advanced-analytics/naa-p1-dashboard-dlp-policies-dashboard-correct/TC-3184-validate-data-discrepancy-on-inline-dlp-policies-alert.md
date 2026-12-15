@@ -4,7 +4,7 @@ id: TC-3184
 title: Validate Data Discrepancy on Inline DLP Policies Alert Trend widget
 product: Advanced Analytics
 feature: NAA P1 Dashboard DLP Policies Dashboard - correct
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

@@ -4,7 +4,7 @@ id: TC-1649
 title: Attributes under Application CCI Section
 product: Advanced Analytics
 feature: The Major Data Collections Cloud Firewall events a.k.a CFW events
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P2
 category:

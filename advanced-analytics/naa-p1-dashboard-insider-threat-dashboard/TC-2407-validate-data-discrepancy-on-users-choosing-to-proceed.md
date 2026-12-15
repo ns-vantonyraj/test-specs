@@ -4,7 +4,7 @@ id: TC-2407
 title: Validate Data Discrepancy on Users Choosing to Proceed Widget
 product: Advanced Analytics
 feature: NAA P1 Dashboard Insider Threat Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

@@ -4,7 +4,7 @@ id: TC-1509
 title: Modify RBAC while it is associated with tenant admin
 product: Advanced Analytics
 feature: RBACv3 RBAC misc tests
-component: unassigned
+component: looker-integration
 owner: '@ns-mhirwani'
 priority: P2
 category:

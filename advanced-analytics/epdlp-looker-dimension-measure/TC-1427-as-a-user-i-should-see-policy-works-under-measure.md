@@ -4,7 +4,7 @@ id: TC-1427
 title: 'As a user I should see #Policy works under measure'
 product: Advanced Analytics
 feature: EPDLP Looker dimension Measure
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P2
 category:

@@ -4,7 +4,7 @@ id: TC-1255
 title: Turn Down HA Proxy
 product: Advanced Analytics
 feature: Negative Testing Resilience Testing
-component: unassigned
+component: looker-negative
 owner: '@ns-mhirwani'
 priority: P1
 category:

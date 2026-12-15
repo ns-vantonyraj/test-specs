@@ -4,7 +4,7 @@ id: TC-2678
 title: Validate Filters on  Policy Violations this period   widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard CISO Dashboard with Top OUs Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

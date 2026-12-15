@@ -4,7 +4,7 @@ id: TC-1501
 title: Disassoicate a role with tenant admin
 product: Advanced Analytics
 feature: RBACv3 RBAC Role tests
-component: unassigned
+component: looker-integration
 owner: '@ns-mhirwani'
 priority: P2
 category:

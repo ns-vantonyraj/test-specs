@@ -6,7 +6,7 @@ title: 'Validate Data Discrepancy on Trend of Threats &amp; Adoption (past 12 we
   widget'
 product: Advanced Analytics
 feature: NAA P1 Dashboard CISO Dashboard_Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

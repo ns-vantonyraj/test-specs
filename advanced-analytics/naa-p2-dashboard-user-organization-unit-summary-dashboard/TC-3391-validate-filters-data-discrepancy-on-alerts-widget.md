@@ -4,7 +4,7 @@ id: TC-3391
 title: Validate Filters Data Discrepancy on  Alerts widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard User/Organization Unit Summary dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

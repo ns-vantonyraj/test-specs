@@ -4,7 +4,7 @@ id: TC-1257
 title: Turn Down BigQuery
 product: Advanced Analytics
 feature: Negative Testing Resilience Testing
-component: unassigned
+component: looker-negative
 owner: '@ns-mhirwani'
 priority: P1
 category:

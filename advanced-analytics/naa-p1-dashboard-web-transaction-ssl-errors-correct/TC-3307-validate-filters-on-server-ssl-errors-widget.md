@@ -4,7 +4,7 @@ id: TC-3307
 title: Validate Filters on Server SSL Errors widget
 product: Advanced Analytics
 feature: NAA P1 Dashboard Web Transaction SSL Errors - correct
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

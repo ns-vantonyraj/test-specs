@@ -4,7 +4,7 @@ id: TC-1240
 title: As a user, I should see Bandwidth Comsumption works properly on the Looker Explorer
 product: Advanced Analytics
 feature: Dashboard (Netskope Lib) DEM Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

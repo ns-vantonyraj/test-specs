@@ -4,7 +4,7 @@ id: TC-3154
 title: 'Section 1: New to Advanced Analytics - Verify Descriptive Text Accuracy'
 product: Advanced Analytics
 feature: NAA P2 Dashboard Advanced Analytics Training Resources
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

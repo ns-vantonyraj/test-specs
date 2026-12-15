@@ -4,7 +4,7 @@ id: TC-3588
 title: Other Category dimension query — alert event
 product: Advanced Analytics
 feature: Looker functionality ENG-1370562 other_categories column queries
-component: unassigned
+component: looker-misc
 owner: '@ns-mhirwani'
 priority: P2
 category:

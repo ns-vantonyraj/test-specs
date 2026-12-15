@@ -4,7 +4,7 @@ id: TC-3564
 title: action='allow' DLP alert is excluded from all 4 ranking widgets
 product: Advanced Analytics
 feature: NAA P1 Dashboard Data Security Insights Map
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

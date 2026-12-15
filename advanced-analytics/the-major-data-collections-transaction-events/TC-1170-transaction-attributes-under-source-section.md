@@ -4,7 +4,7 @@ id: TC-1170
 title: Transaction - Attributes under Source section
 product: Advanced Analytics
 feature: The Major Data Collections Transaction events
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P2
 category:

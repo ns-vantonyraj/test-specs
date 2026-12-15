@@ -4,7 +4,7 @@ id: TC-1531
 title: As a user, I should see the incident events return value for shared_credential_user
 product: Advanced Analytics
 feature: The Major Data Collections Incident Events
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P2
 category:

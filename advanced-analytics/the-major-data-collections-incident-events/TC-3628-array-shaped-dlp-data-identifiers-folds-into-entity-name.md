@@ -4,7 +4,7 @@ id: TC-3628
 title: Array-shaped dlp_data_identifiers folds into entity_name counts
 product: Advanced Analytics
 feature: The Major Data Collections Incident Events
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P1
 category:

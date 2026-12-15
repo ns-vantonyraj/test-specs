@@ -4,7 +4,7 @@ id: TC-1980
 title: Validate filters on the explorer of Trend of Threats &amp; Adoption widget
 product: Advanced Analytics
 feature: NAA P1 Dashboard Security Leader-Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

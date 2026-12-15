@@ -4,7 +4,7 @@ id: TC-1625
 title: 'Alerts - Measures #Sites'
 product: Advanced Analytics
 feature: The Major Data Collections Alerts
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P2
 category:

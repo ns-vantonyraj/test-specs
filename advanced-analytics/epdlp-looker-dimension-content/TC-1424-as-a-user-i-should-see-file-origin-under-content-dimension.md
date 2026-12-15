@@ -4,7 +4,7 @@ id: TC-1424
 title: As a user I should see File Origin  under content dimension
 product: Advanced Analytics
 feature: EPDLP Looker dimension content
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P3
 category:

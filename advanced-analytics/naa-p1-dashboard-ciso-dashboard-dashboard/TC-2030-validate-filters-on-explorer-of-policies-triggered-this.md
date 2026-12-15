@@ -4,7 +4,7 @@ id: TC-2030
 title: "Validate Filters on explorer of Policies Triggered this period\r\nwidget"
 product: Advanced Analytics
 feature: NAA P1 Dashboard CISO Dashboard_Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

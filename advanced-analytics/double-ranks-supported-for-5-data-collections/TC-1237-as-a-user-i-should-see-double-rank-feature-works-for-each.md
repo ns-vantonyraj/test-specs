@@ -4,7 +4,7 @@ id: TC-1237
 title: As a user, I should see double rank feature works for each of the major data collections
 product: Advanced Analytics
 feature: Double Ranks (supported for 5 data collections)
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P1
 category:

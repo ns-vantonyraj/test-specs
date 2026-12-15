@@ -4,7 +4,7 @@ id: TC-1055
 title: Filter by minutes
 product: Advanced Analytics
 feature: Looker Features Time Period
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P2
 category:

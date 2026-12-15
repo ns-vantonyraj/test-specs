@@ -4,7 +4,7 @@ id: TC-3899
 title: organization_unit startswith saves and compiles to right-anchored like
 product: Advanced Analytics
 feature: System & Integration Testing RBAC V3 Query Override
-component: unassigned
+component: looker-integration
 owner: '@ns-mhirwani'
 priority: P2
 category:

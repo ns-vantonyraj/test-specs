@@ -4,7 +4,7 @@ id: TC-1200
 title: Cause disruption to ETL pipeline
 product: Advanced Analytics
 feature: Negative Testing Negative Tests
-component: unassigned
+component: looker-negative
 owner: '@ns-mhirwani'
 priority: P1
 category:

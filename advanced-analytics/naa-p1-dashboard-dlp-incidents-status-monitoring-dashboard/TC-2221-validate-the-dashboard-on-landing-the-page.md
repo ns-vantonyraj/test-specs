@@ -4,7 +4,7 @@ id: TC-2221
 title: Validate the dashboard on landing the page
 product: Advanced Analytics
 feature: NAA P1 Dashboard DLP Incidents Status Monitoring  Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

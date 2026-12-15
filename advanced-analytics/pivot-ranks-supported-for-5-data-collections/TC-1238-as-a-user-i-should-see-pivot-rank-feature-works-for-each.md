@@ -4,7 +4,7 @@ id: TC-1238
 title: As a user, I should see pivot rank feature works for each of the major data collections
 product: Advanced Analytics
 feature: Pivot ranks  (supported for 5 data collections)
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P1
 category:

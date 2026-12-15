@@ -4,7 +4,7 @@ id: TC-3164
 title: 'Section 6: Netskope Support Portal - Verify "Raise support cases here." Text Display'
 product: Advanced Analytics
 feature: NAA P2 Dashboard Advanced Analytics Training Resources
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

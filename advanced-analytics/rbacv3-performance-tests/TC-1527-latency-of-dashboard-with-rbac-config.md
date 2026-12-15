@@ -4,7 +4,7 @@ id: TC-1527
 title: Latency of dashboard with RBAC config
 product: Advanced Analytics
 feature: RBACv3 Performance Tests
-component: unassigned
+component: looker-integration
 owner: '@ns-mhirwani'
 priority: P2
 category:

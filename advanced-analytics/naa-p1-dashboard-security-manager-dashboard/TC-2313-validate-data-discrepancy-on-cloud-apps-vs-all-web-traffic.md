@@ -6,7 +6,7 @@ title: 'Validate Data Discrepancy on Cloud Apps vs. All Web Traffic
   widget'
 product: Advanced Analytics
 feature: NAA P1 Dashboard Security Manager-Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

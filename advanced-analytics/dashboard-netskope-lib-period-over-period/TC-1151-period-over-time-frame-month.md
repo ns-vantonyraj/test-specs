@@ -4,7 +4,7 @@ id: TC-1151
 title: Period over time frame - month
 product: Advanced Analytics
 feature: Dashboard (Netskope Lib) Period over Period
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

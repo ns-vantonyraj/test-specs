@@ -4,7 +4,7 @@ id: TC-1118
 title: user-dst-app-dst
 product: Advanced Analytics
 feature: Pivot / Double Ranks App - Double ranks
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P2
 category:

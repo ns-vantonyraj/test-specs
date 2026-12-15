@@ -4,7 +4,7 @@ id: TC-3446
 title: As a user, I should see custom_number_users_buckets data ingested from URSA
 product: Advanced Analytics
 feature: Industry Benchmark View and Tables Industry Metadata Table
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

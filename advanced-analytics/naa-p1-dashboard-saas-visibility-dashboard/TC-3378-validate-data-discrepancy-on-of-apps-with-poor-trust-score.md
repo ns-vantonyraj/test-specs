@@ -4,7 +4,7 @@ id: TC-3378
 title: Validate Data Discrepancy on % of Apps with Poor Trust Score widget
 product: Advanced Analytics
 feature: NAA P1 Dashboard SaaS Visibility Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

@@ -6,7 +6,7 @@ title: 'Validate Filters on the explorer of Top 15 Policies Triggered
   widget'
 product: Advanced Analytics
 feature: NAA P1 Dashboard CISO Dashboard_Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

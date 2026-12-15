@@ -4,7 +4,7 @@ id: TC-3457
 title: Device - Validate steering and client config looker dimensions after updating it
 product: Advanced Analytics
 feature: The Major Data Collections Device Events a.k.a Client Status Events
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P1
 category:

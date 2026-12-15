@@ -4,7 +4,7 @@ id: TC-2338
 title: Validate the filters on the dashboard
 product: Advanced Analytics
 feature: NAA P1 Dashboard Cloud Risk Assessment-Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

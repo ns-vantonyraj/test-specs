@@ -4,7 +4,7 @@ id: TC-2599
 title: 'Validate Data Discrepancy on # of Users Who Chose to Stop Action widget'
 product: Advanced Analytics
 feature: NAA P2 Dashboard Coaching Policy Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

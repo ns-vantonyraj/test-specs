@@ -4,7 +4,7 @@ id: TC-1939
 title: Validate Data Discrepancy on Active Publishers Widget
 product: Advanced Analytics
 feature: NAA P1 Dashboard Private Application Overview-dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

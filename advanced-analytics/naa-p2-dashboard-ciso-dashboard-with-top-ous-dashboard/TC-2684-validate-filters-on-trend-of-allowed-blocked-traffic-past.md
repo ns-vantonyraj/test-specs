@@ -4,7 +4,7 @@ id: TC-2684
 title: Validate Filters on Trend of Allowed/Blocked Traffic (past 90 days) widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard CISO Dashboard with Top OUs Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

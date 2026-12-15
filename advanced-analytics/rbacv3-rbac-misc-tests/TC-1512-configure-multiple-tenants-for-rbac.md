@@ -4,7 +4,7 @@ id: TC-1512
 title: Configure multiple tenants for RBAC
 product: Advanced Analytics
 feature: RBACv3 RBAC misc tests
-component: unassigned
+component: looker-integration
 owner: '@ns-mhirwani'
 priority: P1
 category:

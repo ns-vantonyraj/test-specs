@@ -6,7 +6,7 @@ title: 'Validate Filters on Private Access Status (#Events)
   widget'
 product: Advanced Analytics
 feature: NAA P1 Dashboard Device Client Overview-Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

@@ -4,7 +4,7 @@ id: TC-3269
 title: Validate Filters on Policies Accessed widget
 product: Advanced Analytics
 feature: NAA P1 Dashboard Cloud Firewall Discovery Dashboard - correct
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

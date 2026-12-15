@@ -4,7 +4,7 @@ id: TC-1165
 title: Transaction - Attributes under Alert section
 product: Advanced Analytics
 feature: The Major Data Collections Transaction events
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P2
 category:

@@ -4,7 +4,7 @@ id: TC-2871
 title: Validate Data Discrepancy on Compliance Failure by Severity widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard SaaS Security Posture Management Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

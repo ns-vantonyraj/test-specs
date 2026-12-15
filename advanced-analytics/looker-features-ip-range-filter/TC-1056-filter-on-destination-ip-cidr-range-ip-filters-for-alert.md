@@ -4,7 +4,7 @@ id: TC-1056
 title: Filter on Destination IP CIDR Range IP Filters for Alert Events
 product: Advanced Analytics
 feature: Looker Features IP Range Filter
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P2
 category:

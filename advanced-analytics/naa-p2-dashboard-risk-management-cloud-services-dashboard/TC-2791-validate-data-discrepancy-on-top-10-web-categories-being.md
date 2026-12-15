@@ -4,7 +4,7 @@ id: TC-2791
 title: Validate Data Discrepancy on Top 10 Web Categories Being Coached  widget
 product: Advanced Analytics
 feature: 'NAA P2 Dashboard Risk Management: Cloud Services Dashboard'
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

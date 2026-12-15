@@ -4,7 +4,7 @@ id: TC-1448
 title: Tests for measures
 product: Advanced Analytics
 feature: The Major Data Collections SSPM
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P2
 category:

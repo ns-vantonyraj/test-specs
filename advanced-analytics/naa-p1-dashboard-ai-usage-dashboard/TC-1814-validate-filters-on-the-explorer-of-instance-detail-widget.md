@@ -4,7 +4,7 @@ id: TC-1814
 title: "Validate filters on the explorer of Instance Detail\r\nwidget"
 product: Advanced Analytics
 feature: NAA P1 Dashboard AI Usage dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

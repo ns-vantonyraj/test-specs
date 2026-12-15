@@ -5,7 +5,7 @@ title: As a user, I should see the user group name with lower case and capital l
   properly
 product: Advanced Analytics
 feature: RBACv3 Usergroups
-component: unassigned
+component: looker-integration
 owner: '@ns-mhirwani'
 priority: P2
 category:

@@ -4,7 +4,7 @@ id: TC-2598
 title: 'Validate Filters on # of Users Who Chose to Proceed widget'
 product: Advanced Analytics
 feature: NAA P2 Dashboard Coaching Policy Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

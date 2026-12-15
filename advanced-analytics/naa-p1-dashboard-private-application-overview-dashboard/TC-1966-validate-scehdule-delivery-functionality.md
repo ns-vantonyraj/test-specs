@@ -4,7 +4,7 @@ id: TC-1966
 title: Validate Scehdule Delivery functionality
 product: Advanced Analytics
 feature: NAA P1 Dashboard Private Application Overview-dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

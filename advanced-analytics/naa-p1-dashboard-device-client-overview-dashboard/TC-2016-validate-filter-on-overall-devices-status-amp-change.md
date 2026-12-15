@@ -6,7 +6,7 @@ title: 'Validate Filter on Overall Devices Status &amp; Change Reasons (#Events)
   widget'
 product: Advanced Analytics
 feature: NAA P1 Dashboard Device Client Overview-Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

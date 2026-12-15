@@ -6,7 +6,7 @@ title: 'Validate Data Discrepancy on Files with PII/PHI/PCI Data this period
   widget'
 product: Advanced Analytics
 feature: NAA P1 Dashboard Data Protection Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

@@ -4,7 +4,7 @@ id: TC-1511
 title: Deprovision tenant
 product: Advanced Analytics
 feature: RBACv3 RBAC misc tests
-component: unassigned
+component: looker-integration
 owner: '@ns-mhirwani'
 priority: P2
 category:

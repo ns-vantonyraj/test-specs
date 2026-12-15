@@ -4,7 +4,7 @@ id: TC-3601
 title: 'Manual: Modern UI on/off visual sanity'
 product: Advanced Analytics
 feature: Looker functionality Dashboard (Netskope Lib)
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

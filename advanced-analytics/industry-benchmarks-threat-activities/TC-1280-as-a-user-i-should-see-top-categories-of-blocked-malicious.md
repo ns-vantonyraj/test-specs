@@ -5,7 +5,7 @@ title: As a user, I should see Top Categories of Blocked Malicious Site - 7 Day 
   under Industry Benchmark
 product: Advanced Analytics
 feature: Industry Benchmarks Threat Activities
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

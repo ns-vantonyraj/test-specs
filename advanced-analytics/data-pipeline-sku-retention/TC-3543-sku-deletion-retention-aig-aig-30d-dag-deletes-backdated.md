@@ -4,7 +4,7 @@ id: TC-3543
 title: SKU Deletion Retention - aig (AIG, 30d) DAG deletes backdated row, preserves control row
 product: Advanced Analytics
 feature: Data Pipeline SKU Retention
-component: unassigned
+component: data-pipeline
 owner: '@ns-mhirwani'
 priority: P3
 category:

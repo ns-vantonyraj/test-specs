@@ -4,7 +4,7 @@ id: TC-2584
 title: Validate Filters on Alerts by Location widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard CISO Dashboard - No Period Comparison dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

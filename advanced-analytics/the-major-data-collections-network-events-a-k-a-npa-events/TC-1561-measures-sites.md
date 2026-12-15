@@ -4,7 +4,7 @@ id: TC-1561
 title: 'Measures - #Sites'
 product: Advanced Analytics
 feature: The Major Data Collections Network events a.k.a NPA events
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P2
 category:

@@ -4,7 +4,7 @@ id: TC-1735
 title: Validate Filters on Sensitive Data Movement to Unmanaged Applications widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard Application Category Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

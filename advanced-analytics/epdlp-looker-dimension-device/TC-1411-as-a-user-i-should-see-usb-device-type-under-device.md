@@ -4,7 +4,7 @@ id: TC-1411
 title: As a user I should see USB device type  under device dimension
 product: Advanced Analytics
 feature: EPDLP Looker dimension device
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P3
 category:

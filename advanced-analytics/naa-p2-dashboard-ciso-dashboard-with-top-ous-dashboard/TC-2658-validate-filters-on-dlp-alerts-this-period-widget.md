@@ -4,7 +4,7 @@ id: TC-2658
 title: Validate Filters on DLP Alerts this period  widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard CISO Dashboard with Top OUs Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

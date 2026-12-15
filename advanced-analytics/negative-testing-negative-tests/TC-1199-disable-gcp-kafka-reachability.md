@@ -4,7 +4,7 @@ id: TC-1199
 title: Disable GCP Kafka reachability
 product: Advanced Analytics
 feature: Negative Testing Negative Tests
-component: unassigned
+component: looker-negative
 owner: '@ns-mhirwani'
 priority: P1
 category:

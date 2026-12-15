@@ -4,7 +4,7 @@ id: TC-2977
 title: 'Validate Data Discrepancy on # of Risky Applications by GDPR Level widget'
 product: Advanced Analytics
 feature: NAA P2 Dashboard GDPR Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

@@ -4,7 +4,7 @@ id: TC-3789
 title: App Events - Dimensions under File Section
 product: Advanced Analytics
 feature: The Major Data Collections Application Events
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P2
 category:

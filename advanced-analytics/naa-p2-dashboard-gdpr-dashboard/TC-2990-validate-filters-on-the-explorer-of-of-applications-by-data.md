@@ -4,7 +4,7 @@ id: TC-2990
 title: 'Validate Filters on the explorer of  # of Applications by Data Deletion Terms widget'
 product: Advanced Analytics
 feature: NAA P2 Dashboard GDPR Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

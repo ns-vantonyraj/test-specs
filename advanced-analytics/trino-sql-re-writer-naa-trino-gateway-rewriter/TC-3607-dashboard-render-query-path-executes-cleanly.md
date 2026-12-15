@@ -4,7 +4,7 @@ id: TC-3607
 title: Dashboard render query path executes cleanly
 product: Advanced Analytics
 feature: Trino SQL Re-Writer NAA Trino Gateway Rewriter
-component: unassigned
+component: trino-sql-rewriter
 owner: '@ns-mhirwani'
 priority: P1
 category:

@@ -4,7 +4,7 @@ id: TC-2813
 title: Validate Data Discrepancy onTotal Files with DLP detected this period widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard Security Operations Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

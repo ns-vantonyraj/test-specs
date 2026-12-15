@@ -4,7 +4,7 @@ id: TC-3625
 title: dlp_data_identifiers parses from the JSON string column
 product: Advanced Analytics
 feature: The Major Data Collections Incident Events
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P1
 category:

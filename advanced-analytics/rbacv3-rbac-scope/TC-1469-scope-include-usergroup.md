@@ -4,7 +4,7 @@ id: TC-1469
 title: Scope - include usergroup
 product: Advanced Analytics
 feature: RBACv3 RBAC Scope
-component: unassigned
+component: looker-integration
 owner: '@ns-mhirwani'
 priority: P3
 category:

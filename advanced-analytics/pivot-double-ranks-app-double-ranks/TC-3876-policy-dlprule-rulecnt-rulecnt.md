@@ -4,7 +4,7 @@ id: TC-3876
 title: policy-dlprule-rulecnt-rulecnt
 product: Advanced Analytics
 feature: Pivot / Double Ranks App - Double ranks
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P2
 category:

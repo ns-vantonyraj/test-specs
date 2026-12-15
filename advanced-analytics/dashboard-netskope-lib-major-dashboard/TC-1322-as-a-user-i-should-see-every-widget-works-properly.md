@@ -4,7 +4,7 @@ id: TC-1322
 title: As a user, I should see every widget works properly on the Device Client Overview without any error
 product: Advanced Analytics
 feature: Dashboard (Netskope Lib) Major Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

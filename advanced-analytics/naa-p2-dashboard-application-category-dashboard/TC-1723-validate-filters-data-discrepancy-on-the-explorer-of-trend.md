@@ -4,7 +4,7 @@ id: TC-1723
 title: "Validate Filters Data Discrepancy  on the explorer of Trend of Risky Application Usage\n widget"
 product: Advanced Analytics
 feature: NAA P2 Dashboard Application Category Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

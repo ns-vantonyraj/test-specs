@@ -4,7 +4,7 @@ id: TC-1474
 title: Scope - configure multiple scope combination
 product: Advanced Analytics
 feature: RBACv3 RBAC Scope
-component: unassigned
+component: looker-integration
 owner: '@ns-mhirwani'
 priority: P2
 category:

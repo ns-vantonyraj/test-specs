@@ -4,7 +4,7 @@ id: TC-1117
 title: src-rule-users-src
 product: Advanced Analytics
 feature: Pivot / Double Ranks App - Double ranks
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P2
 category:

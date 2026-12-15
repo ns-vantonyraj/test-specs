@@ -4,7 +4,7 @@ id: TC-2432
 title: Validate Filters on Top Users by Malicious Sites Widget
 product: Advanced Analytics
 feature: NAA P1 Dashboard Insider Threat Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

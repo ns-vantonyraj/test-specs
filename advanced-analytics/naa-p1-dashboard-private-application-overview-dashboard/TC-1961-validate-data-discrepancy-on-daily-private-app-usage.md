@@ -4,7 +4,7 @@ id: TC-1961
 title: 'Validate Data Discrepancy on Daily Private App Usage by #Users and Total Bytes widget'
 product: Advanced Analytics
 feature: NAA P1 Dashboard Private Application Overview-dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

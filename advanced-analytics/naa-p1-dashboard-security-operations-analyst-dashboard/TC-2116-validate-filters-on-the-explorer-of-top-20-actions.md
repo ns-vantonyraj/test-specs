@@ -6,7 +6,7 @@ title: 'Validate Filters on the explorer of Top 20 Actions by # Alerts
   widget'
 product: Advanced Analytics
 feature: NAA P1 Dashboard Security Operations Analyst_Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

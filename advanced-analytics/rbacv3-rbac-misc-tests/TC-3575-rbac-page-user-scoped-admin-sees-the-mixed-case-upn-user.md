@@ -4,7 +4,7 @@ id: TC-3575
 title: RBAC - PAGE user-scoped admin sees the mixed-case UPN user in the role's user list
 product: Advanced Analytics
 feature: RBACv3 RBAC misc tests
-component: unassigned
+component: looker-integration
 owner: '@ns-mhirwani'
 priority: P2
 category:

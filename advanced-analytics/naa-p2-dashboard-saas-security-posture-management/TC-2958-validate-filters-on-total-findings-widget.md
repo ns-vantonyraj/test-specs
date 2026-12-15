@@ -4,7 +4,7 @@ id: TC-2958
 title: 'Validate Filters on Total #Findings widget'
 product: Advanced Analytics
 feature: NAA P2 Dashboard SaaS Security Posture Management - Compliance Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

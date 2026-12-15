@@ -4,7 +4,7 @@ id: TC-2898
 title: 'Validate Filters on Top 10 Actions by # Alerts  widget'
 product: Advanced Analytics
 feature: NAA P2 Dashboard Data Governance & Privacy Dashboard Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

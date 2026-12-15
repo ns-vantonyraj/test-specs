@@ -4,7 +4,7 @@ id: TC-1484
 title: Obfuscation - App, URL, dest IPs  (wo any conditional)
 product: Advanced Analytics
 feature: RBACv3 Obfuscation Tests
-component: unassigned
+component: looker-integration
 owner: '@ns-mhirwani'
 priority: P2
 category:

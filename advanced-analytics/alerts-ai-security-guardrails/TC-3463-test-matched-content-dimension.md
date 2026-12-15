@@ -4,7 +4,7 @@ id: TC-3463
 title: Test matched_content dimension
 product: Advanced Analytics
 feature: Alerts AI Security Guardrails
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P3
 category:

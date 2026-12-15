@@ -4,7 +4,7 @@ id: TC-3142
 title: "Validate Filters on Top 10 Users by # of DLP Alerts\n widget"
 product: Advanced Analytics
 feature: NAA P2 Dashboard Ai Risk Assessment dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

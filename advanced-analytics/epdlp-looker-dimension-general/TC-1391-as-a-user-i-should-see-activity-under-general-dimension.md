@@ -4,7 +4,7 @@ id: TC-1391
 title: As a user I should see activity under general dimension
 product: Advanced Analytics
 feature: EPDLP Looker dimension general
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P3
 category:

@@ -4,7 +4,7 @@ id: TC-2949
 title: Validate Data Discrepancy on# of Alerts by Category &amp; Application widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard New Visualizations Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

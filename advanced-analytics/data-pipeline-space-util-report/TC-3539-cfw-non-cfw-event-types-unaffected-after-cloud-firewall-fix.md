@@ -4,7 +4,7 @@ id: TC-3539
 title: CFW - Non-CFW event types unaffected after CLOUD-FIREWALL fix in space_util_report
 product: Advanced Analytics
 feature: Data Pipeline Space Util Report
-component: unassigned
+component: data-pipeline
 owner: '@ns-mhirwani'
 priority: P1
 category:

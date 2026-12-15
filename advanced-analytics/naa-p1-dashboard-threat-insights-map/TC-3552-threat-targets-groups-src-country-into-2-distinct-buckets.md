@@ -4,7 +4,7 @@ id: TC-3552
 title: Threat Targets groups src_country into >=2 distinct buckets in descending count order
 product: Advanced Analytics
 feature: NAA P1 Dashboard Threat Insights Map
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

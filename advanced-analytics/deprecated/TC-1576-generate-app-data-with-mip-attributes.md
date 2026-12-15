@@ -4,7 +4,7 @@ id: TC-1576
 title: Generate App data with MIP attributes
 product: Advanced Analytics
 feature: Deprecated
-component: unassigned
+component: deprecated
 owner: '@ns-mhirwani'
 priority: P2
 category:

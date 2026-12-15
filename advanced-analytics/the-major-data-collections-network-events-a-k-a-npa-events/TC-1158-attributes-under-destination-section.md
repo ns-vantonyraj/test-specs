@@ -4,7 +4,7 @@ id: TC-1158
 title: Attributes under Destination Section
 product: Advanced Analytics
 feature: The Major Data Collections Network events a.k.a NPA events
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P3
 category:

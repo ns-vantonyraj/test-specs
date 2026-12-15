@@ -4,7 +4,7 @@ id: TC-3579
 title: Incidents - SMTP-proxy incident keeps its DLP-side fields in the Incidents view
 product: Advanced Analytics
 feature: The Major Data Collections Incident Events
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P1
 category:

@@ -4,7 +4,7 @@ id: TC-3733
 title: Page events - SrcIP & DstIP
 product: Advanced Analytics
 feature: The Major Data Collections Page Events
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P1
 category:

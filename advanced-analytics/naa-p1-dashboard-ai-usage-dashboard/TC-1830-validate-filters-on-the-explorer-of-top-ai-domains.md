@@ -6,7 +6,7 @@ title: 'Validate Filters on the explorer of Top AI Domains (Transactions Data)
   widget'
 product: Advanced Analytics
 feature: NAA P1 Dashboard AI Usage dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

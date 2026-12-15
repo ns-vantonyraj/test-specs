@@ -4,7 +4,7 @@ id: TC-1667
 title: As a user, I should see the enrichment data (Appcategory) common project
 product: Advanced Analytics
 feature: Deprecated
-component: unassigned
+component: deprecated
 owner: '@ns-mhirwani'
 priority: P2
 category:

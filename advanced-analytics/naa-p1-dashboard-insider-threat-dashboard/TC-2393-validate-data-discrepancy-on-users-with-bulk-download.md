@@ -4,7 +4,7 @@ id: TC-2393
 title: 'Validate Data Discrepancy on # Users with Bulk Download Alerts Widget'
 product: Advanced Analytics
 feature: NAA P1 Dashboard Insider Threat Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

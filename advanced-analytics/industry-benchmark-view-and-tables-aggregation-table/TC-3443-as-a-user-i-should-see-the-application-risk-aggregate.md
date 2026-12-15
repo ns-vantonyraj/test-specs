@@ -4,7 +4,7 @@ id: TC-3443
 title: As a user, I should see the application_risk_aggregate ingested data from App event
 product: Advanced Analytics
 feature: Industry Benchmark View and Tables Aggregation Table
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

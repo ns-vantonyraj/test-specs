@@ -4,7 +4,7 @@ id: TC-1508
 title: Disable RBAC for Alert data collection
 product: Advanced Analytics
 feature: RBACv3 RBAC misc tests
-component: unassigned
+component: looker-integration
 owner: '@ns-mhirwani'
 priority: P2
 category:

@@ -4,7 +4,7 @@ id: TC-3487
 title: test_mcp_alert_measures
 product: Advanced Analytics
 feature: Alerts MCP Events
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P2
 category:

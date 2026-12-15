@@ -4,7 +4,7 @@ id: TC-1206
 title: Test the scenario where MariaDB is not reachable
 product: Advanced Analytics
 feature: Negative Testing Negative Tests
-component: unassigned
+component: looker-negative
 owner: '@ns-mhirwani'
 priority: P1
 category:

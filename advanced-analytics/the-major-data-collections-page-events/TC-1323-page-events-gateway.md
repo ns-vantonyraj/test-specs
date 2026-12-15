@@ -4,7 +4,7 @@ id: TC-1323
 title: Page events - Gateway
 product: Advanced Analytics
 feature: The Major Data Collections Page Events
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P3
 category:

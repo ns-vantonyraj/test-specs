@@ -4,7 +4,7 @@ id: TC-1774
 title: Device - Measures Minimum Historical Client Status Last Update Time
 product: Advanced Analytics
 feature: The Major Data Collections Device Events a.k.a Client Status Events
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P2
 category:

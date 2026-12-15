@@ -4,7 +4,7 @@ id: TC-3502
 title: AIG Events - Policy General Dimensions Validation
 product: Advanced Analytics
 feature: The Major Data Collections AI Gateway
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P1
 category:

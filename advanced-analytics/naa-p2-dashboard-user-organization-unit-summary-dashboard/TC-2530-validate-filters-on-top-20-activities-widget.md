@@ -4,7 +4,7 @@ id: TC-2530
 title: Validate filters on Top 20 Activities widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard User/Organization Unit Summary dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

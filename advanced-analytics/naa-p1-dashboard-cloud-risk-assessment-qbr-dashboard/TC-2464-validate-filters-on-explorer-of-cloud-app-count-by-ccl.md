@@ -4,7 +4,7 @@ id: TC-2464
 title: Validate Filters on explorer of Cloud App Count by CCL Widget
 product: Advanced Analytics
 feature: NAA P1 Dashboard Cloud Risk Assessment QBR-dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

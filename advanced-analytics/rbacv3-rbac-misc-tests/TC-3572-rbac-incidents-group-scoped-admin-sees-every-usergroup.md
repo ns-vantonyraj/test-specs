@@ -4,7 +4,7 @@ id: TC-3572
 title: RBAC - INCIDENTS group-scoped admin sees every usergroup member regardless of UPN casing
 product: Advanced Analytics
 feature: RBACv3 RBAC misc tests
-component: unassigned
+component: looker-integration
 owner: '@ns-mhirwani'
 priority: P1
 category:

@@ -4,7 +4,7 @@ id: TC-2540
 title: Validate Filters on the explorer of Trend of Alerts widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard User/Organization Unit Summary dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

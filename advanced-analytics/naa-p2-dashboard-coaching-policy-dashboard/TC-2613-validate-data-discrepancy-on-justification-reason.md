@@ -4,7 +4,7 @@ id: TC-2613
 title: Validate Data Discrepancy on Justification Reason Information for Blocked users widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard Coaching Policy Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

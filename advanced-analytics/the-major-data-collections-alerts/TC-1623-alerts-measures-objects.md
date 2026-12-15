@@ -4,7 +4,7 @@ id: TC-1623
 title: 'Alerts - Measures #Objects'
 product: Advanced Analytics
 feature: The Major Data Collections Alerts
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P2
 category:

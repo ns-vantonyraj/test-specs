@@ -4,7 +4,7 @@ id: TC-1269
 title: As a user, I should see Risk Score for Current Period Widget render properly under Industry Benchmark
 product: Advanced Analytics
 feature: Industry Benchmarks Overall Score
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

@@ -4,7 +4,7 @@ id: TC-2845
 title: Validate Data Discrepancy on Trend of Anomalies by Severity widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard Security Operations Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

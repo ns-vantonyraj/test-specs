@@ -4,7 +4,7 @@ id: TC-1104
 title: nap-org-user-devices-devices
 product: Advanced Analytics
 feature: Pivot / Double Ranks NPA (Network) Double ranks
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P2
 category:

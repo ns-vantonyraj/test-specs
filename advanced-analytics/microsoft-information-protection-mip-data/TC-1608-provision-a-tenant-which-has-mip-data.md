@@ -4,7 +4,7 @@ id: TC-1608
 title: Provision a tenant which has MIP data
 product: Advanced Analytics
 feature: Microsoft Information Protection MIP Data
-component: unassigned
+component: mip-enrichment
 owner: '@ns-mhirwani'
 priority: P0
 category:

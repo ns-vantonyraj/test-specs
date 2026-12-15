@@ -4,7 +4,7 @@ id: TC-3310
 title: Validate the dashboard on landing the page
 product: Advanced Analytics
 feature: NAA P1 Dashboard Transaction Events Investigation - correct
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

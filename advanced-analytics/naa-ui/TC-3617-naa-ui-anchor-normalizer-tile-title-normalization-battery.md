@@ -4,7 +4,7 @@ id: TC-3617
 title: NAA UI anchor normalizer — tile title normalization battery
 product: Advanced Analytics
 feature: NAA UI
-component: unassigned
+component: naa-ui
 owner: '@ns-mhirwani'
 priority: P1
 category:

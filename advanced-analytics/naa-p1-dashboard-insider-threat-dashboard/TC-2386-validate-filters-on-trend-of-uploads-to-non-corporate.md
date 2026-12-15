@@ -4,7 +4,7 @@ id: TC-2386
 title: Validate Filters on Trend of Uploads to Non-Corporate Instances Widget
 product: Advanced Analytics
 feature: NAA P1 Dashboard Insider Threat Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

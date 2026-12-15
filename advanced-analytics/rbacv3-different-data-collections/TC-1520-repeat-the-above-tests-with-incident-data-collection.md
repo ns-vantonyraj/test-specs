@@ -4,7 +4,7 @@ id: TC-1520
 title: Repeat the above tests with Incident data collection
 product: Advanced Analytics
 feature: RBACv3 Different Data collections
-component: unassigned
+component: looker-integration
 owner: '@ns-mhirwani'
 priority: P3
 category:

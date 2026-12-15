@@ -4,7 +4,7 @@ id: TC-1341
 title: Page events - the dst_geo_location should not return null
 product: Advanced Analytics
 feature: The Major Data Collections Page Events
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P1
 category:

@@ -4,7 +4,7 @@ id: TC-1260
 title: Simulate the unexpected Syntax BQ Table Field
 product: Advanced Analytics
 feature: Negative Testing Negative Functional Test
-component: unassigned
+component: looker-negative
 owner: '@ns-mhirwani'
 priority: P1
 category:

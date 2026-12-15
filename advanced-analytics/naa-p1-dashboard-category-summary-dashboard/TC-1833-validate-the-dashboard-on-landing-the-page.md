@@ -4,7 +4,7 @@ id: TC-1833
 title: Validate the dashboard on landing the page
 product: Advanced Analytics
 feature: NAA P1 Dashboard Category Summary-dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

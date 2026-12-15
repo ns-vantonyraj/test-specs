@@ -4,7 +4,7 @@ id: TC-1802
 title: "Validate Filters on explorer of Users querying AI Apps\r\nwidget"
 product: Advanced Analytics
 feature: NAA P1 Dashboard AI Usage dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

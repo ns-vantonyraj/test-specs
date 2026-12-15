@@ -4,7 +4,7 @@ id: TC-1483
 title: Obfuscation - File and object names  (wo any conditional)
 product: Advanced Analytics
 feature: RBACv3 Obfuscation Tests
-component: unassigned
+component: looker-integration
 owner: '@ns-mhirwani'
 priority: P2
 category:

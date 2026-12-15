@@ -4,7 +4,7 @@ id: TC-1172
 title: Transaction events display on the Looker Explorer
 product: Advanced Analytics
 feature: The Major Data Collections Transaction events
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P1
 category:

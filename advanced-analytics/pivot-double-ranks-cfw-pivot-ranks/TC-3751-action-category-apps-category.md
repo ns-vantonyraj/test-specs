@@ -4,7 +4,7 @@ id: TC-3751
 title: action-category-#apps-category
 product: Advanced Analytics
 feature: Pivot / Double Ranks CFW Pivot Ranks
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P1
 category:

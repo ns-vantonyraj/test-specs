@@ -4,7 +4,7 @@ id: TC-1952
 title: Validate Filters on Applications Discovered Widget
 product: Advanced Analytics
 feature: NAA P1 Dashboard Private Application Overview-dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

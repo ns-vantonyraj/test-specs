@@ -4,7 +4,7 @@ id: TC-1386
 title: As a user I should see the Tenant UI include the Endpoint Event under the data collection
 product: Advanced Analytics
 feature: Events Data Collections
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P1
 category:

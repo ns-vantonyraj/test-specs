@@ -4,7 +4,7 @@ id: TC-1613
 title: Incident and corresponding alert had different MIP data
 product: Advanced Analytics
 feature: Microsoft Information Protection MIP Data
-component: unassigned
+component: mip-enrichment
 owner: '@ns-mhirwani'
 priority: P0
 category:

@@ -4,7 +4,7 @@ id: TC-1387
 title: As a user I should see all the table deleted when user deprovision the NAA
 product: Advanced Analytics
 feature: Deprecated
-component: unassigned
+component: deprecated
 owner: '@ns-mhirwani'
 priority: P1
 category:

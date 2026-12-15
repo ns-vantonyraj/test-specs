@@ -4,7 +4,7 @@ id: TC-3449
 title: As a user, I should see daily_malsite_aggregate view display the events
 product: Advanced Analytics
 feature: Industry Benchmark View and Tables Industry Benchmark View
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

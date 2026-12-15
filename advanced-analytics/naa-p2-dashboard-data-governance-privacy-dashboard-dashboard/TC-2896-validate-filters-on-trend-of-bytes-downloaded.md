@@ -4,7 +4,7 @@ id: TC-2896
 title: Validate Filters on Trend of Bytes Downloaded by Application Score (CCL)   widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard Data Governance & Privacy Dashboard Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

@@ -4,7 +4,7 @@ id: TC-2523
 title: Validate Data Discrepancy on Cloud Applications by CCL widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard User/Organization Unit Summary dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

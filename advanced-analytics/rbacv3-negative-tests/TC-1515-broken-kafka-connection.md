@@ -4,7 +4,7 @@ id: TC-1515
 title: Broken kafka connection
 product: Advanced Analytics
 feature: RBACv3 Negative tests
-component: unassigned
+component: looker-integration
 owner: '@ns-mhirwani'
 priority: P1
 category:

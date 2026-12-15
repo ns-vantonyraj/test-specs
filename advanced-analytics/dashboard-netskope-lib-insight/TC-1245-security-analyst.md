@@ -4,7 +4,7 @@ id: TC-1245
 title: Security Analyst
 product: Advanced Analytics
 feature: Dashboard (Netskope Lib) Insight
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

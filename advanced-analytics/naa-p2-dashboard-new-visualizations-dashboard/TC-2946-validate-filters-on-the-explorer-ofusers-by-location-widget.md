@@ -4,7 +4,7 @@ id: TC-2946
 title: Validate Filters on the explorer ofUsers by Location Widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard New Visualizations Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

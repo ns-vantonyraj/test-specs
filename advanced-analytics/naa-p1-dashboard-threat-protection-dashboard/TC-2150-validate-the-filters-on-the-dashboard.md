@@ -4,7 +4,7 @@ id: TC-2150
 title: Validate the filters on the dashboard
 product: Advanced Analytics
 feature: NAA P1 Dashboard Threat Protection -Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

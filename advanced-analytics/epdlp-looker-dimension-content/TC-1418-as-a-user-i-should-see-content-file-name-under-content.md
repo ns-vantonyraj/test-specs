@@ -4,7 +4,7 @@ id: TC-1418
 title: As a user I should see Content File Name  under content dimension
 product: Advanced Analytics
 feature: EPDLP Looker dimension content
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P3
 category:

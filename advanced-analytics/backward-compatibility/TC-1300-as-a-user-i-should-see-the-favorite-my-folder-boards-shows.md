@@ -4,7 +4,7 @@ id: TC-1300
 title: As a user, I should see the favorite / my folder / boards shows properly when looker instance upgrade
 product: Advanced Analytics
 feature: Backward compatibility
-component: unassigned
+component: looker-misc
 owner: '@ns-mhirwani'
 priority: P1
 category:

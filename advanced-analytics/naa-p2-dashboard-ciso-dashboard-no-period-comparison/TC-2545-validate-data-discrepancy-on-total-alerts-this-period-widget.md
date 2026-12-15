@@ -4,7 +4,7 @@ id: TC-2545
 title: Validate Data Discrepancy on Total Alerts this period widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard CISO Dashboard - No Period Comparison dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

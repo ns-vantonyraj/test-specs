@@ -4,7 +4,7 @@ id: TC-1957
 title: 'Validate Data Discrepancy on Top 10 Applications by # Sessions Widget'
 product: Advanced Analytics
 feature: NAA P1 Dashboard Private Application Overview-dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

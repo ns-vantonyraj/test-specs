@@ -4,7 +4,7 @@ id: TC-1013
 title: Page events - Src/Dst Country, zipcode, sum_total_bytes
 product: Advanced Analytics
 feature: The Major Data Collections Page Events
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P3
 category:

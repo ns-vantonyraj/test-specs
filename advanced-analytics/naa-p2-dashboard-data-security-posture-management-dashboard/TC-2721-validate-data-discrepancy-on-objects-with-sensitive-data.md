@@ -4,7 +4,7 @@ id: TC-2721
 title: Validate Data Discrepancy on Objects with sensitive data moving to unmanaged apps widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard Data Security Posture Management Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

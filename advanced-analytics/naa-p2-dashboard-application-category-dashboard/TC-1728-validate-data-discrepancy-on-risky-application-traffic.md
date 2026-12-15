@@ -4,7 +4,7 @@ id: TC-1728
 title: Validate Data Discrepancy on  Risky Application & Traffic Details  widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard Application Category Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

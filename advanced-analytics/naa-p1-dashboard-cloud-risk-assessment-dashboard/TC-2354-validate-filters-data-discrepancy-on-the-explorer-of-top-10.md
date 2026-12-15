@@ -6,7 +6,7 @@ title: 'Validate Filters Data Discrepancy on the explorer of Top 10 Users by # o
   widget'
 product: Advanced Analytics
 feature: NAA P1 Dashboard Cloud Risk Assessment-Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

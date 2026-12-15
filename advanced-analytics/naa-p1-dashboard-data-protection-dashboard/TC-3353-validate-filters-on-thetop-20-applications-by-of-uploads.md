@@ -6,7 +6,7 @@ title: 'Validate Filters on theTop 20 Applications by # of Uploads
   widget'
 product: Advanced Analytics
 feature: NAA P1 Dashboard Data Protection Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

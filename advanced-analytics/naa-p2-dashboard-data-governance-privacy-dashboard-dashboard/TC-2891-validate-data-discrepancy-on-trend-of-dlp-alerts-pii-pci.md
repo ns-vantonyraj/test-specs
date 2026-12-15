@@ -4,7 +4,7 @@ id: TC-2891
 title: Validate Data Discrepancy on Trend of DLP Alerts - PII, PCI, PHI, GDPR widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard Data Governance & Privacy Dashboard Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

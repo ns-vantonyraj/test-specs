@@ -4,7 +4,7 @@ id: TC-3207
 title: Validate Filters on the explorer of User Stitching widget
 product: Advanced Analytics
 feature: NAA P1 Dashboard User Investigation Dashboard - correct
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

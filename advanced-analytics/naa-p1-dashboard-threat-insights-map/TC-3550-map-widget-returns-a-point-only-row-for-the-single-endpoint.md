@@ -4,7 +4,7 @@ id: TC-3550
 title: Map widget returns a point-only row for the single-endpoint IPS case (src geo absent)
 product: Advanced Analytics
 feature: NAA P1 Dashboard Threat Insights Map
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

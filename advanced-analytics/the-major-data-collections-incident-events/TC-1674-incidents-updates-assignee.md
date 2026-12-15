@@ -4,7 +4,7 @@ id: TC-1674
 title: Incidents Updates - Assignee
 product: Advanced Analytics
 feature: The Major Data Collections Incident Events
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P3
 category:

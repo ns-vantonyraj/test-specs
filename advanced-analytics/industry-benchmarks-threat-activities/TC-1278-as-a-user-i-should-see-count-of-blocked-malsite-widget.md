@@ -4,7 +4,7 @@ id: TC-1278
 title: As a user, I should see Count of Blocked Malsite Widget render properly under Industry Benchmark
 product: Advanced Analytics
 feature: Industry Benchmarks Threat Activities
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

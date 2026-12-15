@@ -4,7 +4,7 @@ id: TC-3066
 title: Validate the filters on the dashboard
 product: Advanced Analytics
 feature: NAA P2 Dashboard Multi Cloud CSA Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

@@ -4,7 +4,7 @@ id: TC-1725
 title: Validate Filters on the explorer ofTopTrend of Risky Application Usage widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard Application Category Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

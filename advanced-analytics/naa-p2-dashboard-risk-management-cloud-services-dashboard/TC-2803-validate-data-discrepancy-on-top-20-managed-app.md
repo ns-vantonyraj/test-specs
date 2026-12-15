@@ -4,7 +4,7 @@ id: TC-2803
 title: "Validate Data Discrepancy on Top 20 Managed App with Downloads &amp; Data Loss\n  widget"
 product: Advanced Analytics
 feature: 'NAA P2 Dashboard Risk Management: Cloud Services Dashboard'
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

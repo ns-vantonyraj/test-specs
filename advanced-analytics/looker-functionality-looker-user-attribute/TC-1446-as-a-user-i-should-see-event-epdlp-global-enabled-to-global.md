@@ -4,7 +4,7 @@ id: TC-1446
 title: As a user I should see event_epdlp_global_enabled to Global Config user Attribute
 product: Advanced Analytics
 feature: Looker functionality Looker User Attribute
-component: unassigned
+component: looker-misc
 owner: '@ns-mhirwani'
 priority: P1
 category:

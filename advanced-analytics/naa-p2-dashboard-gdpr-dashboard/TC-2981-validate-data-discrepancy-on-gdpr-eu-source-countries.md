@@ -4,7 +4,7 @@ id: TC-2981
 title: Validate Data Discrepancy on GDPR - EU Source Countries to Non EU Destination Countries widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard GDPR Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

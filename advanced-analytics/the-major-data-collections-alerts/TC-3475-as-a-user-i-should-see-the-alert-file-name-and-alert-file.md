@@ -4,7 +4,7 @@ id: TC-3475
 title: As a User, I should see the Alert File Name and Alert File Paths Populate
 product: Advanced Analytics
 feature: The Major Data Collections Alerts
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P2
 category:

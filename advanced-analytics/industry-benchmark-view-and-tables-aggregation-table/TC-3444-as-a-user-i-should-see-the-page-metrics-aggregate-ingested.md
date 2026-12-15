@@ -4,7 +4,7 @@ id: TC-3444
 title: As a user, I should see the page_metrics_aggregate ingested data from Page event
 product: Advanced Analytics
 feature: Industry Benchmark View and Tables Aggregation Table
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

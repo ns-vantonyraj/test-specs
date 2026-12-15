@@ -4,7 +4,7 @@ id: TC-1414
 title: As a user I should see USB Device Name  under device dimension
 product: Advanced Analytics
 feature: EPDLP Looker dimension device
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P3
 category:

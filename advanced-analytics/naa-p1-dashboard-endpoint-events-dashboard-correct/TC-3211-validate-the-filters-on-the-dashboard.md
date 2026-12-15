@@ -4,7 +4,7 @@ id: TC-3211
 title: Validate the filters on the dashboard
 product: Advanced Analytics
 feature: NAA P1 Dashboard Endpoint Events Dashboard - correct
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

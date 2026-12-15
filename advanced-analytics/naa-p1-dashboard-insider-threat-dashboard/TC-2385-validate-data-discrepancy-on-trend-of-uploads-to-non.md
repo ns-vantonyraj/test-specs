@@ -4,7 +4,7 @@ id: TC-2385
 title: Validate Data Discrepancy on Trend of Uploads to Non-Corporate Instances Widget
 product: Advanced Analytics
 feature: NAA P1 Dashboard Insider Threat Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

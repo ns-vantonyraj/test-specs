@@ -4,7 +4,7 @@ id: TC-3027
 title: 'Validate Data Discrepancy on IaaS DLP - Profile by # Objectswidget'
 product: Advanced Analytics
 feature: NAA P2 Dashboard IaaS DLP Scan Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

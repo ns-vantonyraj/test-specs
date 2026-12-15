@@ -4,7 +4,7 @@ id: TC-1465
 title: As a user, I should see the OR condition take place if multiple condition
 product: Advanced Analytics
 feature: System & Integration Testing RBAC
-component: unassigned
+component: looker-integration
 owner: '@ns-mhirwani'
 priority: P1
 category:

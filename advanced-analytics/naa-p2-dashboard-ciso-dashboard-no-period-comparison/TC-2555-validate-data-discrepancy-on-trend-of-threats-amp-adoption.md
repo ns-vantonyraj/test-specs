@@ -4,7 +4,7 @@ id: TC-2555
 title: Validate Data Discrepancy on Trend of Threats &amp; Adoption widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard CISO Dashboard - No Period Comparison dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

@@ -4,7 +4,7 @@ id: TC-2660
 title: 'Validate Filters on Top 5 Organization Units by # of DLP Alerts  widget'
 product: Advanced Analytics
 feature: NAA P2 Dashboard CISO Dashboard with Top OUs Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

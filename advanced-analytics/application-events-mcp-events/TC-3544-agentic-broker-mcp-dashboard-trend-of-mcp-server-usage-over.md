@@ -5,7 +5,7 @@ title: Agentic Broker MCP Dashboard - Trend of MCP Server Usage Over Time widget
   from app_event
 product: Advanced Analytics
 feature: Application Events MCP Events
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P3
 category:

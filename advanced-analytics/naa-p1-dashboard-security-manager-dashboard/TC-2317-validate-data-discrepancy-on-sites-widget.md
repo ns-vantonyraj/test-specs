@@ -6,7 +6,7 @@ title: 'Validate Data Discrepancy on Sites
   widget'
 product: Advanced Analytics
 feature: NAA P1 Dashboard Security Manager-Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

@@ -4,7 +4,7 @@ id: TC-1023
 title: Alerts - Dimensions under General Section
 product: Advanced Analytics
 feature: The Major Data Collections Alerts
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P3
 category:

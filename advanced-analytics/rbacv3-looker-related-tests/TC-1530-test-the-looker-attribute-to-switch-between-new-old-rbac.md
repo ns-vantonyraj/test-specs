@@ -4,7 +4,7 @@ id: TC-1530
 title: Test the looker attribute to switch between new/old RBAC implementation
 product: Advanced Analytics
 feature: RBACv3 Looker related tests
-component: unassigned
+component: looker-integration
 owner: '@ns-mhirwani'
 priority: P1
 category:

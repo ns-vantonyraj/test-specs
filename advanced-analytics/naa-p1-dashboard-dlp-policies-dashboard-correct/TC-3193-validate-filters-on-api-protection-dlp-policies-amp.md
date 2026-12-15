@@ -4,7 +4,7 @@ id: TC-3193
 title: Validate Filters on API Protection DLP Policies &amp; Resulting Actions widget
 product: Advanced Analytics
 feature: NAA P1 Dashboard DLP Policies Dashboard - correct
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

@@ -4,7 +4,7 @@ id: TC-2176
 title: "Validate Filters on the explorer of Patient Zero Alerts 3 \nwidget"
 product: Advanced Analytics
 feature: NAA P1 Dashboard Threat Protection -Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

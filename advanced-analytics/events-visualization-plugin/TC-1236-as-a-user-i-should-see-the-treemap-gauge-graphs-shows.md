@@ -4,7 +4,7 @@ id: TC-1236
 title: As a user, I should see the Treemap Gauge graphs shows on the Looker Explorer
 product: Advanced Analytics
 feature: Events Visualization Plugin
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P1
 category:

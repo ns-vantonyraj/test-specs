@@ -4,7 +4,7 @@ id: TC-3885
 title: CFW Events - Measures - Sum - Total Bytes / Total Packets
 product: Advanced Analytics
 feature: The Major Data Collections Cloud Firewall events a.k.a CFW events
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P3
 category:

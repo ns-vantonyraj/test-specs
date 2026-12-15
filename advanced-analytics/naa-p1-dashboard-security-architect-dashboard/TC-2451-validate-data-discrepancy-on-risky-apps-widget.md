@@ -4,7 +4,7 @@ id: TC-2451
 title: Validate Data Discrepancy on  Risky Apps widget
 product: Advanced Analytics
 feature: NAA P1 Dashboard Security Architect Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

@@ -5,7 +5,7 @@ title: 'Validate Filters on IaaS DLP by DLP Profiles, Applications, Instance IDs
   widget'
 product: Advanced Analytics
 feature: NAA P2 Dashboard IaaS DLP Scan Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

@@ -4,7 +4,7 @@ id: TC-2440
 title: Validate Filters on Trend of Compromised Credentials Alerts Widget
 product: Advanced Analytics
 feature: NAA P1 Dashboard Insider Threat Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

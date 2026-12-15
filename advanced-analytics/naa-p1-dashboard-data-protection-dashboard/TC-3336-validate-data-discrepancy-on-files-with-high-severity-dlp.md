@@ -4,7 +4,7 @@ id: TC-3336
 title: Validate Data Discrepancy on Files with High Severity DLP Violations this period widget
 product: Advanced Analytics
 feature: NAA P1 Dashboard Data Protection Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

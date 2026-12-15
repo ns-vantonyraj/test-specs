@@ -4,7 +4,7 @@ id: TC-3394
 title: As a user I should see Custom Attribute works for Incident events
 product: Advanced Analytics
 feature: System & Integration Testing Custom attributes
-component: unassigned
+component: looker-integration
 owner: '@ns-mhirwani'
 priority: P2
 category:

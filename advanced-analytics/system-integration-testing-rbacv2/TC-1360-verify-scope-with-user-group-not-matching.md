@@ -4,7 +4,7 @@ id: TC-1360
 title: Verify Scope with User group not matching
 product: Advanced Analytics
 feature: System & Integration Testing RBACv2
-component: unassigned
+component: looker-integration
 owner: '@ns-mhirwani'
 priority: P1
 category:

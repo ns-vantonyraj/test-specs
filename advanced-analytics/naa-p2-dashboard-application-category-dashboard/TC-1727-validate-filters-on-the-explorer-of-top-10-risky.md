@@ -5,7 +5,7 @@ title: Validate Filters on the explorer of Top 10 Risky Applications & Traffic (
   | User | From User | Activity | Action) widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard Application Category Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

@@ -4,7 +4,7 @@ id: TC-1976
 title: Validate Filters on Total Applications accessed this period widget
 product: Advanced Analytics
 feature: NAA P1 Dashboard Security Leader-Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

@@ -4,7 +4,7 @@ id: TC-2692
 title: 'Validate Filters on Top 5 Categories by # of Unsanctioned Risky Applications  widget'
 product: Advanced Analytics
 feature: NAA P2 Dashboard CISO Dashboard with Top OUs Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

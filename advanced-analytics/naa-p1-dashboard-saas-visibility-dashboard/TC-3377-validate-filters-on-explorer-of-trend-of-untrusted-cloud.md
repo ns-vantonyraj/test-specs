@@ -6,7 +6,7 @@ title: 'Validate Filters on explorer of Trend of Untrusted Cloud Applications &a
   widget'
 product: Advanced Analytics
 feature: NAA P1 Dashboard SaaS Visibility Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

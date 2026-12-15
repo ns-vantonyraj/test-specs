@@ -4,7 +4,7 @@ id: TC-2429
 title: Validate Data Discrepancy on Users with Malicious Site Alerts Widget
 product: Advanced Analytics
 feature: NAA P1 Dashboard Insider Threat Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

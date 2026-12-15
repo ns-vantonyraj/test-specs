@@ -4,7 +4,7 @@ id: TC-1208
 title: Validate tenant specific provisioning BQ table schemas for a newly provisioned tenant
 product: Advanced Analytics
 feature: Deprecated
-component: unassigned
+component: deprecated
 owner: '@ns-mhirwani'
 priority: P1
 category:

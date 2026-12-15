@@ -4,7 +4,7 @@ id: TC-1940
 title: Validate Filters on Active Publishers Widget
 product: Advanced Analytics
 feature: NAA P1 Dashboard Private Application Overview-dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

@@ -4,7 +4,7 @@ id: TC-3639
 title: 'Page Events - Measures - #HTTP Transactions'
 product: Advanced Analytics
 feature: The Major Data Collections Page Events
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P2
 category:

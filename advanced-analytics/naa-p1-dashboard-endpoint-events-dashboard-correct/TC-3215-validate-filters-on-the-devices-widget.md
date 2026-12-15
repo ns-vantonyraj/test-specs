@@ -6,7 +6,7 @@ title: 'Validate Filters on the #Devices
   widget'
 product: Advanced Analytics
 feature: NAA P1 Dashboard Endpoint Events Dashboard - correct
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

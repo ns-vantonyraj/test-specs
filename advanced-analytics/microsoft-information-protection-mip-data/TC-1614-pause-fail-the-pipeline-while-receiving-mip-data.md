@@ -4,7 +4,7 @@ id: TC-1614
 title: Pause/Fail the pipeline while receiving MIP data
 product: Advanced Analytics
 feature: Microsoft Information Protection MIP Data
-component: unassigned
+component: mip-enrichment
 owner: '@ns-mhirwani'
 priority: P0
 category:

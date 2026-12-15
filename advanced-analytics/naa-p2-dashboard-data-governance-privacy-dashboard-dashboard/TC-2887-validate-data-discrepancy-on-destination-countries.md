@@ -4,7 +4,7 @@ id: TC-2887
 title: 'Validate Data Discrepancy on Destination Countries / Applications by # Files (Top 10)  widget'
 product: Advanced Analytics
 feature: NAA P2 Dashboard Data Governance & Privacy Dashboard Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

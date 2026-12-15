@@ -4,7 +4,7 @@ id: TC-1788
 title: 'Measures for transaction #Sum - Bytes Download/Uploaded/FileSize/TotalBytes'
 product: Advanced Analytics
 feature: The Major Data Collections Transaction events
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P1
 category:

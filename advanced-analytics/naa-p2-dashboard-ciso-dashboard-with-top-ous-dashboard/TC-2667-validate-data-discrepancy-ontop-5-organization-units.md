@@ -4,7 +4,7 @@ id: TC-2667
 title: 'Validate Data Discrepancy onTop 5 Organization Units by # of Malware Alerts  widget'
 product: Advanced Analytics
 feature: NAA P2 Dashboard CISO Dashboard with Top OUs Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

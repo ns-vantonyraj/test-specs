@@ -5,7 +5,7 @@ title: Validate Filters on  % of AI apps for which there is no security assessme
   - Apps   widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard Ai Risk Assessment dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

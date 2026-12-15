@@ -4,7 +4,7 @@ id: TC-3244
 title: Validate Data Discrepancy on Events without SSL inspection  widget
 product: Advanced Analytics
 feature: NAA P1 Dashboard SSL Inspection Dashboard - correct
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

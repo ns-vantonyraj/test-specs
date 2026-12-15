@@ -4,7 +4,7 @@ id: TC-1592
 title: Sensitivity Label Vendor
 product: Advanced Analytics
 feature: Deprecated
-component: unassigned
+component: deprecated
 owner: '@ns-mhirwani'
 priority: P2
 category:

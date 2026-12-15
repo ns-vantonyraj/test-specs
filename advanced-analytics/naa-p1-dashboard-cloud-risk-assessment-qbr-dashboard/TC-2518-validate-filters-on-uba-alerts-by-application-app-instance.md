@@ -4,7 +4,7 @@ id: TC-2518
 title: Validate Filters on UBA Alerts by Application/App Instance Widget
 product: Advanced Analytics
 feature: NAA P1 Dashboard Cloud Risk Assessment QBR-dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

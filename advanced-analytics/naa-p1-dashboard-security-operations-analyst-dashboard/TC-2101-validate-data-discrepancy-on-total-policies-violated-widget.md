@@ -6,7 +6,7 @@ title: 'Validate Data Discrepancy on Total Policies Violated
   widget'
 product: Advanced Analytics
 feature: NAA P1 Dashboard Security Operations Analyst_Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

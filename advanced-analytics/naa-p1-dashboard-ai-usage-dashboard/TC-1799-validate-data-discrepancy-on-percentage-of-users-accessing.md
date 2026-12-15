@@ -6,7 +6,7 @@ title: 'Validate Data Discrepancy on Percentage of Users accessing AI apps
   widget'
 product: Advanced Analytics
 feature: NAA P1 Dashboard AI Usage dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

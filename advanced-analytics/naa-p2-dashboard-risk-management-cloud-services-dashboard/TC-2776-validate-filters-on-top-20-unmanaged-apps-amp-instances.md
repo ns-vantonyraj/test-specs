@@ -4,7 +4,7 @@ id: TC-2776
 title: Validate Filters on Top 20 Unmanaged Apps &amp; Instances with Uploads  widget
 product: Advanced Analytics
 feature: 'NAA P2 Dashboard Risk Management: Cloud Services Dashboard'
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

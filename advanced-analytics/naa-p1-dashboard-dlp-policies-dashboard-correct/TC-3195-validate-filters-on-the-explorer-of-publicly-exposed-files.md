@@ -6,7 +6,7 @@ title: 'Validate Filters on the explorer of Publicly Exposed Files with DLP Viol
   widget'
 product: Advanced Analytics
 feature: NAA P1 Dashboard DLP Policies Dashboard - correct
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

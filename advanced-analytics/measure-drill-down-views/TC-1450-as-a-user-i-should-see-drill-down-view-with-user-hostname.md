@@ -5,7 +5,7 @@ title: As a user I should see drill down view with User, Hostname, Device Classi
   under User
 product: Advanced Analytics
 feature: Measure Drill-down Views
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P2
 category:

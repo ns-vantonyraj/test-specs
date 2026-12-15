@@ -4,7 +4,7 @@ id: TC-2367
 title: "Validate Data Discrepancy on User Activity by Sessions, Applications and Total Bytes\r\nwidget"
 product: Advanced Analytics
 feature: NAA P1 Dashboard Cloud Risk Assessment-Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

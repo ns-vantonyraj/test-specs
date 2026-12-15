@@ -4,7 +4,7 @@ id: TC-3493
 title: test_mcp_app_all_dimensions
 product: Advanced Analytics
 feature: Application Events MCP Events
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P1
 category:

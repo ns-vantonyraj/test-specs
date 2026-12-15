@@ -4,7 +4,7 @@ id: TC-1401
 title: As a user I should see Alert (Y/N) under policy dimension
 product: Advanced Analytics
 feature: EPDLP Looker dimension policy
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P3
 category:

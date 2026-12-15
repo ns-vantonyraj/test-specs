@@ -4,7 +4,7 @@ id: TC-1180
 title: Attributes under User Section
 product: Advanced Analytics
 feature: The Major Data Collections Incident Events
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P3
 category:

@@ -6,7 +6,7 @@ title: 'Validate Data Discrepancy on IaaS Inline User Account Summary
   widget'
 product: Advanced Analytics
 feature: NAA P2 Dashboard Unsanctioned IaaS Summary dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

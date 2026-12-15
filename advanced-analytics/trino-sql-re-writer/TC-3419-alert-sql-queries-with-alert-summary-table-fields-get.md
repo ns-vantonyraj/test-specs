@@ -4,7 +4,7 @@ id: TC-3419
 title: '[Alert] sql queries with alert_summary table fields get rewritten.'
 product: Advanced Analytics
 feature: Trino SQL Re-Writer
-component: unassigned
+component: trino-sql-rewriter
 owner: '@ns-mhirwani'
 priority: P2
 category:

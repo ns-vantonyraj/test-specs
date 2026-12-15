@@ -4,7 +4,7 @@ id: TC-3454
 title: As a user, I should see alert event return value for the policy name for uba event
 product: Advanced Analytics
 feature: The Major Data Collections Alerts
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P2
 category:

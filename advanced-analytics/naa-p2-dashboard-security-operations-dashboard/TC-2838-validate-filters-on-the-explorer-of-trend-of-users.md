@@ -4,7 +4,7 @@ id: TC-2838
 title: 'Validate Filters on the explorer of Trend of # Users by Malware Type widget'
 product: Advanced Analytics
 feature: NAA P2 Dashboard Security Operations Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

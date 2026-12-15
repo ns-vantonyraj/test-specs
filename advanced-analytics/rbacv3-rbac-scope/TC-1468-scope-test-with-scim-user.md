@@ -4,7 +4,7 @@ id: TC-1468
 title: Scope - test with SCIM user
 product: Advanced Analytics
 feature: RBACv3 RBAC Scope
-component: unassigned
+component: looker-integration
 owner: '@ns-mhirwani'
 priority: P1
 category:

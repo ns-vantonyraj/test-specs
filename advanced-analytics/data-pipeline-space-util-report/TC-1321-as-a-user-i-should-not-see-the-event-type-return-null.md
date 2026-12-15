@@ -4,7 +4,7 @@ id: TC-1321
 title: As a user, I should not see the event type return null
 product: Advanced Analytics
 feature: Data Pipeline Space Util Report
-component: unassigned
+component: data-pipeline
 owner: '@ns-mhirwani'
 priority: P1
 category:

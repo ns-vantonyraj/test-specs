@@ -4,7 +4,7 @@ id: TC-2827
 title: Validate Data Discrepancy on User Coaching - Policy Actionss widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard Security Operations Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

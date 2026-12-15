@@ -4,7 +4,7 @@ id: TC-2987
 title: 'Validate Data Discrepancy on # of Applications Allowing Data Download widget'
 product: Advanced Analytics
 feature: NAA P2 Dashboard GDPR Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

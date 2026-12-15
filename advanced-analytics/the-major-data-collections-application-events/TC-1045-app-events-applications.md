@@ -4,7 +4,7 @@ id: TC-1045
 title: 'App Events - #Applications'
 product: Advanced Analytics
 feature: The Major Data Collections Application Events
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P3
 category:

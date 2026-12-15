@@ -4,7 +4,7 @@ id: TC-1526
 title: Different RBAC for 3 of the data collections
 product: Advanced Analytics
 feature: RBACv3 Different Data collections
-component: unassigned
+component: looker-integration
 owner: '@ns-mhirwani'
 priority: P2
 category:

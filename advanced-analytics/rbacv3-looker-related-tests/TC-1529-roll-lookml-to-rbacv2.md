@@ -4,7 +4,7 @@ id: TC-1529
 title: Roll LookML to RBACv2
 product: Advanced Analytics
 feature: RBACv3 Looker related tests
-component: unassigned
+component: looker-integration
 owner: '@ns-mhirwani'
 priority: P2
 category:

@@ -4,7 +4,7 @@ id: TC-1478
 title: Scope JQL
 product: Advanced Analytics
 feature: RBACv3 RBAC Scope
-component: unassigned
+component: looker-integration
 owner: '@ns-mhirwani'
 priority: P3
 category:

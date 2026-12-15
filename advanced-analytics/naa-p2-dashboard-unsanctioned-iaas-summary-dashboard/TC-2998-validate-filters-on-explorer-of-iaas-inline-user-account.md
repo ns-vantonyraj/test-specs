@@ -4,7 +4,7 @@ id: TC-2998
 title: "Validate Filters on explorer of IaaS Inline User Account Summary  \nwidget"
 product: Advanced Analytics
 feature: NAA P2 Dashboard Unsanctioned IaaS Summary dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

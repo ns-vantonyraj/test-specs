@@ -4,7 +4,7 @@ id: TC-1400
 title: As a user I should see Enforced Policy Action under policy dimension
 product: Advanced Analytics
 feature: EPDLP Looker dimension policy
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P3
 category:

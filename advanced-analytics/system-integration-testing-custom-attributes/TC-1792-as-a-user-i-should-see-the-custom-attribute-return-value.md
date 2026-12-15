@@ -4,7 +4,7 @@ id: TC-1792
 title: As a user, i should see the custom attribute return value for the network events
 product: Advanced Analytics
 feature: System & Integration Testing Custom attributes
-component: unassigned
+component: looker-integration
 owner: '@ns-mhirwani'
 priority: P2
 category:

@@ -4,7 +4,7 @@ id: TC-3468
 title: Test aisec_filtering_by_category
 product: Advanced Analytics
 feature: Alerts AI Security Guardrails
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P2
 category:

@@ -6,7 +6,7 @@ title: 'Validate Filters on Files Externally Shared this period
   widget'
 product: Advanced Analytics
 feature: NAA P1 Dashboard Data Protection Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

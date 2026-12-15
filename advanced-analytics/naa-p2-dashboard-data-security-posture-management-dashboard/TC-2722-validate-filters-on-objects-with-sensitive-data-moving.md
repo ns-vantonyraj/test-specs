@@ -4,7 +4,7 @@ id: TC-2722
 title: Validate Filters on Objects with sensitive data moving to unmanaged apps  widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard Data Security Posture Management Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

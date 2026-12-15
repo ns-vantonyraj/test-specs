@@ -4,7 +4,7 @@ id: TC-1329
 title: As a user, I should see the Rbac Scope setting write to the Looker user attribute
 product: Advanced Analytics
 feature: System & Integration Testing RBAC
-component: unassigned
+component: looker-integration
 owner: '@ns-mhirwani'
 priority: P1
 category:

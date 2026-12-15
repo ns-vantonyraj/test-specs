@@ -4,7 +4,7 @@ id: TC-1385
 title: As a user I should see the {tenant-project}.events_{env}.edlp_v3 create to the common project
 product: Advanced Analytics
 feature: Deprecated
-component: unassigned
+component: deprecated
 owner: '@ns-mhirwani'
 priority: P1
 category:

@@ -4,7 +4,7 @@ id: TC-3563
 title: DLP Profiles returns exact dlp_profile value strings in relative order
 product: Advanced Analytics
 feature: NAA P1 Dashboard Data Security Insights Map
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

@@ -4,7 +4,7 @@ id: TC-1487
 title: Obfuscation user - with a user include
 product: Advanced Analytics
 feature: RBACv3 Conditional Obfuscation Tests
-component: unassigned
+component: looker-integration
 owner: '@ns-mhirwani'
 priority: P2
 category:

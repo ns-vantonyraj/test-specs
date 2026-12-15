@@ -4,7 +4,7 @@ id: TC-2524
 title: Validate Filters onCloud Applications by CCL widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard User/Organization Unit Summary dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

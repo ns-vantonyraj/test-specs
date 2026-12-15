@@ -4,7 +4,7 @@ id: TC-1544
 title: 'App Events - #Device Types'
 product: Advanced Analytics
 feature: The Major Data Collections Application Events
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P2
 category:

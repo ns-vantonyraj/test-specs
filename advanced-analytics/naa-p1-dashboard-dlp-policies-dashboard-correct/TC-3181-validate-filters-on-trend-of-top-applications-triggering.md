@@ -4,7 +4,7 @@ id: TC-3181
 title: Validate Filters on Trend of Top Applications Triggering DLP Alerts widget
 product: Advanced Analytics
 feature: NAA P1 Dashboard DLP Policies Dashboard - correct
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

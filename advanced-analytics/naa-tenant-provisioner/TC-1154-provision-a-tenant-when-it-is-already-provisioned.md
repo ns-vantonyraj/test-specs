@@ -4,7 +4,7 @@ id: TC-1154
 title: Provision a tenant when it is already provisioned
 product: Advanced Analytics
 feature: NAA Tenant Provisioner
-component: unassigned
+component: naa-tenant-provisioner
 owner: '@ns-mhirwani'
 priority: P2
 category:

@@ -5,7 +5,7 @@ title: Validate Data Discrepancy onTop 10 Risky Applications & Traffic (Applicat
   | From User | Activity | Action) widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard Application Category Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

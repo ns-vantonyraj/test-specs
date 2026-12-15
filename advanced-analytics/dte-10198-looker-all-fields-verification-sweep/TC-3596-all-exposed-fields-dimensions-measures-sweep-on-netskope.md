@@ -4,7 +4,7 @@ id: TC-3596
 title: All exposed fields (dimensions + measures) sweep on Netskope model explores
 product: Advanced Analytics
 feature: DTE-10198 Looker all-fields verification sweep
-component: unassigned
+component: looker-misc
 owner: '@ns-mhirwani'
 priority: P2
 category:

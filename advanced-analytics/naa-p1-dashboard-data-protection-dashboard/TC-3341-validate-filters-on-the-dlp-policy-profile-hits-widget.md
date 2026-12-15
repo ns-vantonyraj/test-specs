@@ -6,7 +6,7 @@ title: 'Validate Filters on the DLP Policy/Profile Hits
   widget'
 product: Advanced Analytics
 feature: NAA P1 Dashboard Data Protection Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

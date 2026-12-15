@@ -4,7 +4,7 @@ id: TC-3206
 title: Validate Data Discrepancy on User Stitching widget
 product: Advanced Analytics
 feature: NAA P1 Dashboard User Investigation Dashboard - correct
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

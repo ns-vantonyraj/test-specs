@@ -4,7 +4,7 @@ id: TC-1067
 title: Network events - Pivot ranks
 product: Advanced Analytics
 feature: Looker Features Pivot / Double Ranks
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P2
 category:

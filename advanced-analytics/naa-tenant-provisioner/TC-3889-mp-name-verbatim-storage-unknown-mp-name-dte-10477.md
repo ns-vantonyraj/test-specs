@@ -4,7 +4,7 @@ id: TC-3889
 title: mp_name verbatim storage - unknown MP name (DTE-10477)
 product: Advanced Analytics
 feature: NAA Tenant Provisioner
-component: unassigned
+component: naa-tenant-provisioner
 owner: '@ns-mhirwani'
 priority: P1
 category:

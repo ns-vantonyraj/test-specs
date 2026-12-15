@@ -4,7 +4,7 @@ id: TC-2472
 title: Validate Filters on Trend of Uploads Over Time by CCL Widget
 product: Advanced Analytics
 feature: NAA P1 Dashboard Cloud Risk Assessment QBR-dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

@@ -4,7 +4,7 @@ id: TC-3173
 title: Validate Filters on explorer of Users Triggering Alerts This Month widget
 product: Advanced Analytics
 feature: NAA P1 Dashboard DLP Policies Dashboard - correct
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

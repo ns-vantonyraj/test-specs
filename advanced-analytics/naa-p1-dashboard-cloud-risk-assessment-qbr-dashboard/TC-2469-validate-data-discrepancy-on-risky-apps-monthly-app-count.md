@@ -4,7 +4,7 @@ id: TC-2469
 title: Validate Data Discrepancy on Risky Apps - Monthly App Count Widget
 product: Advanced Analytics
 feature: NAA P1 Dashboard Cloud Risk Assessment QBR-dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

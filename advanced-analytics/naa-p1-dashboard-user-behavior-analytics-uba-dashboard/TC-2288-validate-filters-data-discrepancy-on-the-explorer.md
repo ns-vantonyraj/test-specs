@@ -6,7 +6,7 @@ title: 'Validate Filters Data Discrepancy on the explorer of Suspicious Data Mov
   widget'
 product: Advanced Analytics
 feature: NAA P1 Dashboard User Behavior Analytics (UBA) Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

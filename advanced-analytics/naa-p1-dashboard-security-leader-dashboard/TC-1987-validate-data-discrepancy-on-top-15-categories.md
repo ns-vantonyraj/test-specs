@@ -4,7 +4,7 @@ id: TC-1987
 title: "Validate Data Discrepancy on Top 15 Categories by # of Malicious Site Alerts\r\nwidget"
 product: Advanced Analytics
 feature: NAA P1 Dashboard Security Leader-Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

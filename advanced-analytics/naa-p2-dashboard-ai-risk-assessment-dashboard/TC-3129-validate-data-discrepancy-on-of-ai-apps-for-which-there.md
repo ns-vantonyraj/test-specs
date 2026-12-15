@@ -4,7 +4,7 @@ id: TC-3129
 title: Validate Data Discrepancy on % of AI apps for which there is no genAI usage policy - Apps widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard Ai Risk Assessment dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

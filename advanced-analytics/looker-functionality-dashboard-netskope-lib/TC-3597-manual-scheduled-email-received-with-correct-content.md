@@ -4,7 +4,7 @@ id: TC-3597
 title: 'Manual: scheduled email received with correct content'
 product: Advanced Analytics
 feature: Looker functionality Dashboard (Netskope Lib)
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

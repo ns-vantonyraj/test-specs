@@ -4,7 +4,7 @@ id: TC-3712
 title: npa-app-users-events-user
 product: Advanced Analytics
 feature: Pivot / Double Ranks NPA (Network) Pivot ranks
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P2
 category:

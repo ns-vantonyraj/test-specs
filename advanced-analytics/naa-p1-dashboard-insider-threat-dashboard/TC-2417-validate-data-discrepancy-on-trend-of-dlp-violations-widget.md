@@ -4,7 +4,7 @@ id: TC-2417
 title: Validate Data Discrepancy on Trend of DLP Violations widget
 product: Advanced Analytics
 feature: NAA P1 Dashboard Insider Threat Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

@@ -4,7 +4,7 @@ id: TC-1494
 title: Obfuscation - User IPs
 product: Advanced Analytics
 feature: RBACv3 Conditional Obfuscation Tests
-component: unassigned
+component: looker-integration
 owner: '@ns-mhirwani'
 priority: P2
 category:

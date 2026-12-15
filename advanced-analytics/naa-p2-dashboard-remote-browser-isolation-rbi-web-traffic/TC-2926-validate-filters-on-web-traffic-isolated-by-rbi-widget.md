@@ -4,7 +4,7 @@ id: TC-2926
 title: Validate Filters on % Web Traffic Isolated by RBI widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard Remote Browser Isolation (RBI) Web Traffic Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

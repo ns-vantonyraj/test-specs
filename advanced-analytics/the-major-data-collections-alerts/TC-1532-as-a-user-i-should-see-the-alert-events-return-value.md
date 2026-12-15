@@ -4,7 +4,7 @@ id: TC-1532
 title: As a user, I should see the alert events return value for shared_credential_user
 product: Advanced Analytics
 feature: The Major Data Collections Alerts
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P3
 category:

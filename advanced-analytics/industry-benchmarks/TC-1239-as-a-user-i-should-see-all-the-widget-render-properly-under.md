@@ -4,7 +4,7 @@ id: TC-1239
 title: As a user, I should see all the Widget render properly under Industry Benchmark
 product: Advanced Analytics
 feature: Industry Benchmarks
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

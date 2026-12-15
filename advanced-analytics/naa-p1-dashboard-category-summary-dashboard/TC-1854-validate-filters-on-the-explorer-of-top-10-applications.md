@@ -6,7 +6,7 @@ title: 'Validate Filters on the explorer of Top 10 Applications by Total Bytes
   widget'
 product: Advanced Analytics
 feature: NAA P1 Dashboard Category Summary-dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

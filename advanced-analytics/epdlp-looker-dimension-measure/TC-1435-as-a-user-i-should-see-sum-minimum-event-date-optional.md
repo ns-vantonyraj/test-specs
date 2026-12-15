@@ -4,7 +4,7 @@ id: TC-1435
 title: As a user I should see Sum - Minimum Event Date (Optional) works under measure
 product: Advanced Analytics
 feature: EPDLP Looker dimension Measure
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P2
 category:

@@ -4,7 +4,7 @@ id: TC-3447
 title: As a user, I should see industry_mapping data ingested from URSA
 product: Advanced Analytics
 feature: Industry Benchmark View and Tables Industry Metadata Table
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

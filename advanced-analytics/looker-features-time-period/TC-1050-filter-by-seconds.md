@@ -4,7 +4,7 @@ id: TC-1050
 title: Filter by seconds
 product: Advanced Analytics
 feature: Looker Features Time Period
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P2
 category:

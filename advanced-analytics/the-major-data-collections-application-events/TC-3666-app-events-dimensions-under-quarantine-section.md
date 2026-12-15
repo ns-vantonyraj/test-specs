@@ -4,7 +4,7 @@ id: TC-3666
 title: App Events - Dimensions under Quarantine Section
 product: Advanced Analytics
 feature: The Major Data Collections Application Events
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P2
 category:

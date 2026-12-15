@@ -4,7 +4,7 @@ id: TC-3039
 title: 'Validate Data Discrepancy onDLP Alert Trending by #Objects widget'
 product: Advanced Analytics
 feature: NAA P2 Dashboard IaaS DLP Scan Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

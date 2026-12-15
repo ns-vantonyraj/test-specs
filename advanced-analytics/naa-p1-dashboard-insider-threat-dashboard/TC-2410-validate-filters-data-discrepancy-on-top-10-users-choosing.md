@@ -4,7 +4,7 @@ id: TC-2410
 title: Validate Filters Data Discrepancy on Top 10 Users Choosing to Proceed when Coached here widget
 product: Advanced Analytics
 feature: NAA P1 Dashboard Insider Threat Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

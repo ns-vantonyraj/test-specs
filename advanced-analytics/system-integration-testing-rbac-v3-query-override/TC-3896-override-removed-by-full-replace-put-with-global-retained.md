@@ -4,7 +4,7 @@ id: TC-3896
 title: Override removed by full-replace PUT with global retained
 product: Advanced Analytics
 feature: System & Integration Testing RBAC V3 Query Override
-component: unassigned
+component: looker-integration
 owner: '@ns-mhirwani'
 priority: P2
 category:

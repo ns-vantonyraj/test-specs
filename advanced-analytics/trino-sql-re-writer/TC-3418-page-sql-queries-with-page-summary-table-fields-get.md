@@ -4,7 +4,7 @@ id: TC-3418
 title: '[Page] sql queries with page_summary table fields get rewritten.'
 product: Advanced Analytics
 feature: Trino SQL Re-Writer
-component: unassigned
+component: trino-sql-rewriter
 owner: '@ns-mhirwani'
 priority: P2
 category:

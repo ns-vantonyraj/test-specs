@@ -4,7 +4,7 @@ id: TC-2723
 title: Validate Data Discrepancy on Data Movement to Non-Corporate Instances (# of Events) widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard Data Security Posture Management Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

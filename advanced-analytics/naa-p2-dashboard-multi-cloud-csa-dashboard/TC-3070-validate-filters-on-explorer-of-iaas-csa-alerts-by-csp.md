@@ -4,7 +4,7 @@ id: TC-3070
 title: "Validate Filters on explorer of  IaaS CSA Alerts by CSP  \nwidget"
 product: Advanced Analytics
 feature: NAA P2 Dashboard Multi Cloud CSA Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

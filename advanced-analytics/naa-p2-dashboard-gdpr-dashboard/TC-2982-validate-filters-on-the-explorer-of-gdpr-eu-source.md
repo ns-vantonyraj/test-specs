@@ -5,7 +5,7 @@ title: Validate filters on the explorer of GDPR - EU Source Countries to Non EU 
   widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard GDPR Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

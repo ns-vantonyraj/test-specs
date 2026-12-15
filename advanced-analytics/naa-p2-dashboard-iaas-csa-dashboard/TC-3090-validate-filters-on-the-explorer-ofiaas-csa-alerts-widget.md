@@ -4,7 +4,7 @@ id: TC-3090
 title: Validate Filters on the explorer ofIaaS CSA Alerts widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard IaaS CSA Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

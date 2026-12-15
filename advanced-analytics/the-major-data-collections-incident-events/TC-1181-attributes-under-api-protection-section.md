@@ -4,7 +4,7 @@ id: TC-1181
 title: Attributes under API protection Section
 product: Advanced Analytics
 feature: The Major Data Collections Incident Events
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P2
 category:

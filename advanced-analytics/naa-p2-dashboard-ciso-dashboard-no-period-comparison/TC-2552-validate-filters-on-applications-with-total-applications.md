@@ -4,7 +4,7 @@ id: TC-2552
 title: Validate Filters on Applications with Total Applications accessed this period widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard CISO Dashboard - No Period Comparison dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

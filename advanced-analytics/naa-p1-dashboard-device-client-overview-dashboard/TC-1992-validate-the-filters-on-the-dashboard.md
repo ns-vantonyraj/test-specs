@@ -4,7 +4,7 @@ id: TC-1992
 title: Validate the filters on the dashboard
 product: Advanced Analytics
 feature: NAA P1 Dashboard Device Client Overview-Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

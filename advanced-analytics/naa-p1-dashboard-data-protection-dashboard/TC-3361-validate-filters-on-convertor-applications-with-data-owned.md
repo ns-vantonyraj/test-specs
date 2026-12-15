@@ -6,7 +6,7 @@ title: 'Validate Filters on Convertor Applications with Data Owned by Vendor
   widget'
 product: Advanced Analytics
 feature: NAA P1 Dashboard Data Protection Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

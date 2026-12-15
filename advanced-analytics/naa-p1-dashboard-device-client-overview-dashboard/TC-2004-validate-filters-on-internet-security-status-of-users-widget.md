@@ -4,7 +4,7 @@ id: TC-2004
 title: Validate Filters on Internet Security Status of Users Widget
 product: Advanced Analytics
 feature: NAA P1 Dashboard Device Client Overview-Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

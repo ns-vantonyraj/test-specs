@@ -4,7 +4,7 @@ id: TC-1087
 title: appinstance-users-alerttype
 product: Advanced Analytics
 feature: Pivot / Double Ranks Alerts - Pivot Ranks
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P2
 category:

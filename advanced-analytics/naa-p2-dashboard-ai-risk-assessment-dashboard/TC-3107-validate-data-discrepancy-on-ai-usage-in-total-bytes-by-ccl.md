@@ -4,7 +4,7 @@ id: TC-3107
 title: Validate Data Discrepancy on AI Usage in Total Bytes by CCL widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard Ai Risk Assessment dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

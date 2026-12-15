@@ -4,7 +4,7 @@ id: TC-3159
 title: 'Section 4: Advanced Analytics Documentation - Verify "docs.netskope.com" Link Functionality'
 product: Advanced Analytics
 feature: NAA P2 Dashboard Advanced Analytics Training Resources
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

@@ -4,7 +4,7 @@ id: TC-2836
 title: Validate Filters on the explorer of Threat Detection widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard Security Operations Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

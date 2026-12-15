@@ -4,7 +4,7 @@ id: TC-2482
 title: Validate Filters on Alerts by User Location Widget
 product: Advanced Analytics
 feature: NAA P1 Dashboard Cloud Risk Assessment QBR-dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

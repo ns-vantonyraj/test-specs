@@ -4,7 +4,7 @@ id: TC-3668
 title: 'Alerts - Measures #Applications'
 product: Advanced Analytics
 feature: The Major Data Collections Alerts
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P2
 category:

@@ -4,7 +4,7 @@ id: TC-1228
 title: As a user, I should see the Radial Gauge graphs shows on the Looker Explorer
 product: Advanced Analytics
 feature: Events Visualization Plugin
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P1
 category:

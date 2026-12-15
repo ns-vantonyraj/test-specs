@@ -6,7 +6,7 @@ title: 'Validate Data Discrepancy on Top 15 Policies Triggered
   widget'
 product: Advanced Analytics
 feature: NAA P1 Dashboard CISO Dashboard_Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

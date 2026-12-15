@@ -4,7 +4,7 @@ id: TC-3155
 title: 'Section 2: Verify "Training Video Library" Link Functionality'
 product: Advanced Analytics
 feature: NAA P2 Dashboard Advanced Analytics Training Resources
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

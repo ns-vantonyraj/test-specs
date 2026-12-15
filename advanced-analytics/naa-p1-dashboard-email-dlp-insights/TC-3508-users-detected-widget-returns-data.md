@@ -4,7 +4,7 @@ id: TC-3508
 title: Users Detected widget returns data
 product: Advanced Analytics
 feature: NAA P1 Dashboard Email DLP Insights
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P3
 category:

@@ -4,7 +4,7 @@ id: TC-2624
 title: 'Validate Filters on Device Breakdown by #Events widget'
 product: Advanced Analytics
 feature: NAA P2 Dashboard Transaction Events - Activity Summary Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

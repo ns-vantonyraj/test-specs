@@ -4,7 +4,7 @@ id: TC-3890
 title: Query-fields vocabulary covers the 9 NAA event types
 product: Advanced Analytics
 feature: System & Integration Testing RBAC V3 Query Override
-component: unassigned
+component: looker-integration
 owner: '@ns-mhirwani'
 priority: P1
 category:

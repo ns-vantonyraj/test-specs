@@ -4,7 +4,7 @@ id: TC-1442
 title: As a user I should see the data inject to the tenant project
 product: Advanced Analytics
 feature: EPDLP Events ETL Bigquery
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P1
 category:

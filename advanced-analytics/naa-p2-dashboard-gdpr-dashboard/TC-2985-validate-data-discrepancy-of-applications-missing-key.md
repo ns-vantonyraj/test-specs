@@ -4,7 +4,7 @@ id: TC-2985
 title: Validate Data Discrepancy % of Applications Missing Key Privacy Features widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard GDPR Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

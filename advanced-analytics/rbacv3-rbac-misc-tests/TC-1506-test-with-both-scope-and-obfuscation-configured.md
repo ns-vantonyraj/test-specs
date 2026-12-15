@@ -4,7 +4,7 @@ id: TC-1506
 title: Test with both scope and obfuscation configured
 product: Advanced Analytics
 feature: RBACv3 RBAC misc tests
-component: unassigned
+component: looker-integration
 owner: '@ns-mhirwani'
 priority: P1
 category:

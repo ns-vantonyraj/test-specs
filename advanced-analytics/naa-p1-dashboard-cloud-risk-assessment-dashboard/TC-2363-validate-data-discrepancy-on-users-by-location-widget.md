@@ -4,7 +4,7 @@ id: TC-2363
 title: Validate Data Discrepancy on Users by Location widget
 product: Advanced Analytics
 feature: NAA P1 Dashboard Cloud Risk Assessment-Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

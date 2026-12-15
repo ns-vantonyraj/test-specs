@@ -4,7 +4,7 @@ id: TC-2452
 title: Validate Filters onRisky Apps widget
 product: Advanced Analytics
 feature: NAA P1 Dashboard Security Architect Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

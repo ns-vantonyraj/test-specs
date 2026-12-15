@@ -4,7 +4,7 @@ id: TC-1025
 title: Alerts - Dimensions under Legal Hold Section
 product: Advanced Analytics
 feature: The Major Data Collections Alerts
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P3
 category:

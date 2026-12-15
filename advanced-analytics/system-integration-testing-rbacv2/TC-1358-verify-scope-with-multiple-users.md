@@ -4,7 +4,7 @@ id: TC-1358
 title: Verify Scope with multiple Users
 product: Advanced Analytics
 feature: System & Integration Testing RBACv2
-component: unassigned
+component: looker-integration
 owner: '@ns-mhirwani'
 priority: P1
 category:

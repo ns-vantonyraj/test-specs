@@ -4,7 +4,7 @@ id: TC-3471
 title: Test matched_prompt_responses dimensions
 product: Advanced Analytics
 feature: Alerts AI Security Guardrails
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P3
 category:

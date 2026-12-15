@@ -5,7 +5,7 @@ title: As a user, I should see the object_name dimension query properly for inci
   attribute tenant_privacy_field_object enabled
 product: Advanced Analytics
 feature: The Major Data Collections Incident Events
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P3
 category:

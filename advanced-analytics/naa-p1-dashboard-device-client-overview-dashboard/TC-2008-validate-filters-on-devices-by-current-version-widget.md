@@ -4,7 +4,7 @@ id: TC-2008
 title: Validate Filters on Devices by Current Version Widget
 product: Advanced Analytics
 feature: NAA P1 Dashboard Device Client Overview-Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

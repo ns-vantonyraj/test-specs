@@ -4,7 +4,7 @@ id: TC-1678
 title: As a user, I should see the Tenant table status enable to 0 updated after netskope customer deprovision
 product: Advanced Analytics
 feature: NAA Tenant Provisioner New Customer Onboarding (Not Enabled the NAA)
-component: unassigned
+component: naa-tenant-provisioner
 owner: '@ns-mhirwani'
 priority: P2
 category:

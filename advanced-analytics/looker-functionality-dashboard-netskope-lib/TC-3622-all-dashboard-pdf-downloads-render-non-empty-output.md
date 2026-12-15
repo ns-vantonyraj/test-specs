@@ -4,7 +4,7 @@ id: TC-3622
 title: All dashboard PDF downloads render non-empty output
 product: Advanced Analytics
 feature: Looker functionality Dashboard (Netskope Lib)
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

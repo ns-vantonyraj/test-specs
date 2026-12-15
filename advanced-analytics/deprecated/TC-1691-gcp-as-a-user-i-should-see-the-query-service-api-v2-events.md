@@ -5,7 +5,7 @@ title: '[GCP] As a User, I should see the Query Service ({"/api/v2/events/token/
   get the Transaction Token from raven provisioner'
 product: Advanced Analytics
 feature: Deprecated
-component: unassigned
+component: deprecated
 owner: '@ns-mhirwani'
 priority: P2
 category:

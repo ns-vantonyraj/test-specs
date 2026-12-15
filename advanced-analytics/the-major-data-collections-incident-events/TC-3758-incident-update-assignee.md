@@ -4,7 +4,7 @@ id: TC-3758
 title: Incident update - assignee
 product: Advanced Analytics
 feature: The Major Data Collections Incident Events
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P1
 category:

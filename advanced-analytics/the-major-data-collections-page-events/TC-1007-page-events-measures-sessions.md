@@ -4,7 +4,7 @@ id: TC-1007
 title: 'Page Events - Measures - #Sessions'
 product: Advanced Analytics
 feature: The Major Data Collections Page Events
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P3
 category:

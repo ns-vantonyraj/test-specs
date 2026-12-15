@@ -4,7 +4,7 @@ id: TC-1635
 title: 'Incident Events - Measures - #Device Types'
 product: Advanced Analytics
 feature: The Major Data Collections Incident Events
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P2
 category:

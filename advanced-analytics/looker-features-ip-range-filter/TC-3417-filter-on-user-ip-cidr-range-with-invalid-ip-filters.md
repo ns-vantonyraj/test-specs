@@ -4,7 +4,7 @@ id: TC-3417
 title: Filter on User IP CIDR Range with invalid IP Filters for all Major Events
 product: Advanced Analytics
 feature: Looker Features IP Range Filter
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P2
 category:

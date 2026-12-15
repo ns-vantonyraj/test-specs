@@ -4,7 +4,7 @@ id: TC-3561
 title: DLP Source returns >=2 distinct src_country buckets in descending count order
 product: Advanced Analytics
 feature: NAA P1 Dashboard Data Security Insights Map
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

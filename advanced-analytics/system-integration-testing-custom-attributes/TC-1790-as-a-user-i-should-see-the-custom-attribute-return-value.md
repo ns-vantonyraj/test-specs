@@ -4,7 +4,7 @@ id: TC-1790
 title: As a user, i should see the custom attribute return value for the app events
 product: Advanced Analytics
 feature: System & Integration Testing Custom attributes
-component: unassigned
+component: looker-integration
 owner: '@ns-mhirwani'
 priority: P2
 category:

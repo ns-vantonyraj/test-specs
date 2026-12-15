@@ -4,7 +4,7 @@ id: TC-3432
 title: '[txn_event] test looker query with non summary table fields'
 product: Advanced Analytics
 feature: Trino SQL Re-Writer
-component: unassigned
+component: trino-sql-rewriter
 owner: '@ns-mhirwani'
 priority: P2
 category:

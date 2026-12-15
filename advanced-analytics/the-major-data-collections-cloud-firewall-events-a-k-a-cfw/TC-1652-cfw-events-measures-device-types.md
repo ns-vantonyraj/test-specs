@@ -4,7 +4,7 @@ id: TC-1652
 title: 'CFW Events - Measures - #Device Types'
 product: Advanced Analytics
 feature: The Major Data Collections Cloud Firewall events a.k.a CFW events
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P2
 category:

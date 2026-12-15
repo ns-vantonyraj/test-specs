@@ -4,7 +4,7 @@ id: TC-1124
 title: filetype-dlprule-accessmethod
 product: Advanced Analytics
 feature: Pivot / Double Ranks App events - Pivot Ranks
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P2
 category:

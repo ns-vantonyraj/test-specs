@@ -4,7 +4,7 @@ id: TC-3721
 title: User-App-IP protocol
 product: Advanced Analytics
 feature: Pivot / Double Ranks NPA (Network) Pivot ranks
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P2
 category:

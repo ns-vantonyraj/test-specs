@@ -4,7 +4,7 @@ id: TC-1440
 title: As a user, I should see the Kafka mirror config with event_epdlp
 product: Advanced Analytics
 feature: EPDLP Events ETL Bigquery
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P1
 category:

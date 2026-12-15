@@ -4,7 +4,7 @@ id: TC-3271
 title: Validate Filters on Trend of Network Activities widget
 product: Advanced Analytics
 feature: NAA P1 Dashboard Cloud Firewall Discovery Dashboard - correct
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

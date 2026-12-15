@@ -5,7 +5,7 @@ title: Tenant org update should emit UPDATE event to kafka topic and can be obse
   pod
 product: Advanced Analytics
 feature: NAA Tenant Provisioner Event Driven Tenant Creatoin
-component: unassigned
+component: naa-tenant-provisioner
 owner: '@ns-mhirwani'
 priority: P2
 category:

@@ -4,7 +4,7 @@ id: TC-1687
 title: As a user, I should see the DELETE /api/v1/provision/tenants working
 product: Advanced Analytics
 feature: Functionality API Endpoint
-component: unassigned
+component: naa-tenant-provisioner
 owner: '@ns-mhirwani'
 priority: P2
 category:

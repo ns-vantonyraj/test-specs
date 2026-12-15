@@ -4,7 +4,7 @@ id: TC-2644
 title: Validate Filters on Applications with Total Alerts this period widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard CISO Dashboard with Top OUs Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

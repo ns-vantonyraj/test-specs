@@ -4,7 +4,7 @@ id: TC-3895
 title: Uncompilable override fails closed and never widens the dataset
 product: Advanced Analytics
 feature: System & Integration Testing RBAC V3 Query Override
-component: unassigned
+component: looker-integration
 owner: '@ns-mhirwani'
 priority: P2
 category:

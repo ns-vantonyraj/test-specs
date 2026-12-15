@@ -4,7 +4,7 @@ id: TC-2005
 title: Validate Data Discrepancy on Private Access Status Widget
 product: Advanced Analytics
 feature: NAA P1 Dashboard Device Client Overview-Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

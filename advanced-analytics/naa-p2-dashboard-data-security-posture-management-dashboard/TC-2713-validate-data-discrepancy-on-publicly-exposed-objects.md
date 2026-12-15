@@ -4,7 +4,7 @@ id: TC-2713
 title: Validate Data Discrepancy on Publicly exposed objects with sensitive data (DLP violations) widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard Data Security Posture Management Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

@@ -4,7 +4,7 @@ id: TC-1053
 title: Filter by month
 product: Advanced Analytics
 feature: Looker Features Time Period
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P2
 category:

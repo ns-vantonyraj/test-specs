@@ -4,7 +4,7 @@ id: TC-3613
 title: NAA UI interactions — Schedule dialog opens
 product: Advanced Analytics
 feature: NAA UI
-component: unassigned
+component: naa-ui
 owner: '@ns-mhirwani'
 priority: P1
 category:

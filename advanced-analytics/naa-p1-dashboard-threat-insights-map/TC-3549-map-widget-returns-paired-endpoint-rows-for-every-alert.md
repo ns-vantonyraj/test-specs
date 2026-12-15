@@ -4,7 +4,7 @@ id: TC-3549
 title: Map widget returns paired-endpoint rows for every alert_type in the Map filter list
 product: Advanced Analytics
 feature: NAA P1 Dashboard Threat Insights Map
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

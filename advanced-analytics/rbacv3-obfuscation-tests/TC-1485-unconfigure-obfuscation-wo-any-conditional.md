@@ -4,7 +4,7 @@ id: TC-1485
 title: Unconfigure Obfuscation  (wo any conditional)
 product: Advanced Analytics
 feature: RBACv3 Obfuscation Tests
-component: unassigned
+component: looker-integration
 owner: '@ns-mhirwani'
 priority: P1
 category:

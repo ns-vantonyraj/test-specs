@@ -5,7 +5,7 @@ title: 'Validate Filters on the explorer of IaaS DLP by DLP Profiles, Applicatio
   and # Objects widget'
 product: Advanced Analytics
 feature: NAA P2 Dashboard IaaS Storage Scan Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

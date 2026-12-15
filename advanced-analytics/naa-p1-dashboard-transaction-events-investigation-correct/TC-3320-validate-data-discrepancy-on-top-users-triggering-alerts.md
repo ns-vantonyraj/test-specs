@@ -4,7 +4,7 @@ id: TC-3320
 title: Validate Data Discrepancy on Top Users Triggering Alerts widget
 product: Advanced Analytics
 feature: NAA P1 Dashboard Transaction Events Investigation - correct
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

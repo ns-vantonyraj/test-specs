@@ -4,7 +4,7 @@ id: TC-1721
 title: "Validate Filters on the explorer of Managed vs. Unmanaged File Size\r\n widget"
 product: Advanced Analytics
 feature: NAA P2 Dashboard Application Category Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

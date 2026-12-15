@@ -4,7 +4,7 @@ id: TC-1231
 title: As a user, I should see the Tunnel Statuses graphs shows on the Looker Explorer
 product: Advanced Analytics
 feature: Events Visualization Plugin
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P1
 category:

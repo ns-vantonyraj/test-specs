@@ -4,7 +4,7 @@ id: TC-1395
 title: As a user I should see Process Certificate Subject under general dimension
 product: Advanced Analytics
 feature: EPDLP Looker dimension general
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P3
 category:

@@ -4,7 +4,7 @@ id: TC-2042
 title: 'Validate Filters on explorer of Top 15 Categories by # of DLP Alerts widget'
 product: Advanced Analytics
 feature: NAA P1 Dashboard CISO Dashboard_Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

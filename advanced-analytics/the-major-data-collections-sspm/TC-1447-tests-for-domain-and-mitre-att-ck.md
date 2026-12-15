@@ -4,7 +4,7 @@ id: TC-1447
 title: Tests for Domain and MITRE ATT&CK
 product: Advanced Analytics
 feature: The Major Data Collections SSPM
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P2
 category:

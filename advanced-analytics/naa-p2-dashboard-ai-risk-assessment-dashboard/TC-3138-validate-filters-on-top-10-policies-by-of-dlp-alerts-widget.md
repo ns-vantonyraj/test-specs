@@ -4,7 +4,7 @@ id: TC-3138
 title: 'Validate Filters on Top 10 Policies by # of DLP Alerts  widget'
 product: Advanced Analytics
 feature: NAA P2 Dashboard Ai Risk Assessment dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

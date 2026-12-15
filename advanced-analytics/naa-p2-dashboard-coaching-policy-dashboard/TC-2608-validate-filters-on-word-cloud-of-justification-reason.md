@@ -4,7 +4,7 @@ id: TC-2608
 title: Validate Filters on Word Cloud of Justification Reason Information for Proceed users widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard Coaching Policy Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

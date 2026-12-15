@@ -4,7 +4,7 @@ id: TC-1176
 title: Attributes under Policy section
 product: Advanced Analytics
 feature: The Major Data Collections Cloud Firewall events a.k.a CFW events
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P3
 category:

@@ -4,7 +4,7 @@ id: TC-1741
 title: "Validate Filters Data Discrepancy  on the explorer of Top 10 Policies by # Alerts\n widget"
 product: Advanced Analytics
 feature: NAA P2 Dashboard Application Category Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

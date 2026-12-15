@@ -4,7 +4,7 @@ id: TC-1318
 title: As a user, I should see the event type TRANSACTION return size bytes and row count
 product: Advanced Analytics
 feature: Data Pipeline Space Util Report
-component: unassigned
+component: data-pipeline
 owner: '@ns-mhirwani'
 priority: P1
 category:

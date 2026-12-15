@@ -4,7 +4,7 @@ id: TC-1308
 title: Test for Nested Usergroup
 product: Advanced Analytics
 feature: RBACv3 Usergroups
-component: unassigned
+component: looker-integration
 owner: '@ns-mhirwani'
 priority: P1
 category:

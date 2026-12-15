@@ -4,7 +4,7 @@ id: TC-3410
 title: Filter on Source IP CIDR Range IP Filters for Transaction Events
 product: Advanced Analytics
 feature: Looker Features IP Range Filter
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P2
 category:

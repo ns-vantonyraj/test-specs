@@ -4,7 +4,7 @@ id: TC-3152
 title: Verify "Open in New Tab" Text Consistency
 product: Advanced Analytics
 feature: NAA P2 Dashboard Advanced Analytics Training Resources
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

@@ -6,7 +6,7 @@ title: 'Validate Data Discrepancy on Trend of Endpoint Alerts Overtime
   widget'
 product: Advanced Analytics
 feature: NAA P1 Dashboard Endpoint Events Dashboard - correct
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

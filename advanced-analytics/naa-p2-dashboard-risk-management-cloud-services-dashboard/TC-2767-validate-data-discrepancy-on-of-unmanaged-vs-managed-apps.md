@@ -4,7 +4,7 @@ id: TC-2767
 title: Validate Data Discrepancy on % of Unmanaged vs. Managed Apps   widget
 product: Advanced Analytics
 feature: 'NAA P2 Dashboard Risk Management: Cloud Services Dashboard'
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

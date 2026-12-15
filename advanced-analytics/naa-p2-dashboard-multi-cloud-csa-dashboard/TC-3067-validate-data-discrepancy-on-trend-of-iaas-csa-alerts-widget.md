@@ -4,7 +4,7 @@ id: TC-3067
 title: Validate Data Discrepancy on Trend of IaaS CSA Alerts widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard Multi Cloud CSA Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

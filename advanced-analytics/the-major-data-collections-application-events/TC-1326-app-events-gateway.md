@@ -4,7 +4,7 @@ id: TC-1326
 title: App Events - Gateway
 product: Advanced Analytics
 feature: The Major Data Collections Application Events
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P1
 category:

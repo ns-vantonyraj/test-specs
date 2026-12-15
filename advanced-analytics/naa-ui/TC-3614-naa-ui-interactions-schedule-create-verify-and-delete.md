@@ -4,7 +4,7 @@ id: TC-3614
 title: NAA UI interactions — schedule create, verify and delete lifecycle
 product: Advanced Analytics
 feature: NAA UI
-component: unassigned
+component: naa-ui
 owner: '@ns-mhirwani'
 priority: P1
 category:

@@ -4,7 +4,7 @@ id: TC-3162
 title: 'Section 5: Netskope Community - Verify Descriptive Text Accuracy'
 product: Advanced Analytics
 feature: NAA P2 Dashboard Advanced Analytics Training Resources
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

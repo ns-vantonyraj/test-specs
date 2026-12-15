@@ -4,7 +4,7 @@ id: TC-1832
 title: Validate Scehdule Delivery functionality
 product: Advanced Analytics
 feature: NAA P1 Dashboard AI Usage dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

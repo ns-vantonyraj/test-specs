@@ -4,7 +4,7 @@ id: TC-2532
 title: Validate Filters on the explorer ofTop 10 Policies widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard User/Organization Unit Summary dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

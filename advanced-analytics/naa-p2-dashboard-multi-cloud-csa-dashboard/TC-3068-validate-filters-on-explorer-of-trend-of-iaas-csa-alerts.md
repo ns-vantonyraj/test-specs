@@ -4,7 +4,7 @@ id: TC-3068
 title: Validate Filters on explorer of Trend of IaaS CSA Alerts widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard Multi Cloud CSA Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

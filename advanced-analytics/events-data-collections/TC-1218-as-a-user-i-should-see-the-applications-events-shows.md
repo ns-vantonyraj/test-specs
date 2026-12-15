@@ -4,7 +4,7 @@ id: TC-1218
 title: As a user, I should see the Applications Events shows on the Looker Explorer
 product: Advanced Analytics
 feature: Events Data Collections
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P2
 category:

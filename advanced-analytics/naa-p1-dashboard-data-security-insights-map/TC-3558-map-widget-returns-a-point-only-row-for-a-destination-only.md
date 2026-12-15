@@ -4,7 +4,7 @@ id: TC-3558
 title: Map widget returns a point-only row for a destination-only DLP alert (src geo empty)
 product: Advanced Analytics
 feature: NAA P1 Dashboard Data Security Insights Map
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

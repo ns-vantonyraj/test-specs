@@ -4,7 +4,7 @@ id: TC-1964
 title: 'Validate Filters on Hourly Private App Usage by #Users, Events and Total Widget'
 product: Advanced Analytics
 feature: NAA P1 Dashboard Private Application Overview-dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

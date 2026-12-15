@@ -4,7 +4,7 @@ id: TC-3400
 title: Filter on Destination IP CIDR Range IP Filters for Network Events
 product: Advanced Analytics
 feature: Looker Features IP Range Filter
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P2
 category:

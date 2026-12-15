@@ -5,7 +5,7 @@ title: RBAC usergroup change - group membership propagates to the per-tenant use
   in the latest DAG snapshot
 product: Advanced Analytics
 feature: RBACv3 Usergroups
-component: unassigned
+component: looker-integration
 owner: '@ns-mhirwani'
 priority: P2
 category:

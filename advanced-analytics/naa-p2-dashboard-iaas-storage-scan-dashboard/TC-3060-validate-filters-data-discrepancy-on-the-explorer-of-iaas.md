@@ -4,7 +4,7 @@ id: TC-3060
 title: Validate Filters Data Discrepancy  on the explorer of IaaS - Public Buckets widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard IaaS Storage Scan Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

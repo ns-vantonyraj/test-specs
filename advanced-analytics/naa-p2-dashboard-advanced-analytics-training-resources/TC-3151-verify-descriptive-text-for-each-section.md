@@ -4,7 +4,7 @@ id: TC-3151
 title: Verify Descriptive Text for Each Section
 product: Advanced Analytics
 feature: NAA P2 Dashboard Advanced Analytics Training Resources
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

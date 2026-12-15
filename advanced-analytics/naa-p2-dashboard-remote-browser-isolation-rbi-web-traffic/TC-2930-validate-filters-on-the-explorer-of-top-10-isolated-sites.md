@@ -4,7 +4,7 @@ id: TC-2930
 title: Validate filters on the explorer of Top 10 Isolated Sites by Total Bytes widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard Remote Browser Isolation (RBI) Web Traffic Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

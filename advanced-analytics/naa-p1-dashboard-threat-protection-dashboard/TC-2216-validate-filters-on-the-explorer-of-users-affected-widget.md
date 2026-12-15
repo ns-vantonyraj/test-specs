@@ -4,7 +4,7 @@ id: TC-2216
 title: "Validate Filters on the explorer of Users Affected\r\nwidget"
 product: Advanced Analytics
 feature: NAA P1 Dashboard Threat Protection -Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

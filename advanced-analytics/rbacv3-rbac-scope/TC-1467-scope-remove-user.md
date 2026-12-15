@@ -4,7 +4,7 @@ id: TC-1467
 title: Scope - remove user
 product: Advanced Analytics
 feature: RBACv3 RBAC Scope
-component: unassigned
+component: looker-integration
 owner: '@ns-mhirwani'
 priority: P1
 category:

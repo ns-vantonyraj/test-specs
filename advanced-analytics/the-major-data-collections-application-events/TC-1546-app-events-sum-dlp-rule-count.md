@@ -4,7 +4,7 @@ id: TC-1546
 title: App Events - Sum - DLP Rule Count
 product: Advanced Analytics
 feature: The Major Data Collections Application Events
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P2
 category:

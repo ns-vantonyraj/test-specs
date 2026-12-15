@@ -4,7 +4,7 @@ id: TC-1998
 title: Validate Filters on explorer of Users With Currently Disabled Devices Widget
 product: Advanced Analytics
 feature: NAA P1 Dashboard Device Client Overview-Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

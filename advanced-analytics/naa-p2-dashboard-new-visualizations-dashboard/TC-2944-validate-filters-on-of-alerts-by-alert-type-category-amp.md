@@ -4,7 +4,7 @@ id: TC-2944
 title: 'Validate filters on # of Alerts by Alert Type, Category &amp; Application widget'
 product: Advanced Analytics
 feature: NAA P2 Dashboard New Visualizations Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

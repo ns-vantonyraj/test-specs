@@ -4,7 +4,7 @@ id: TC-3540
 title: Devices - daily_max_client_version_major returns per-device daily highest major version
 product: Advanced Analytics
 feature: The Major Data Collections Device Events a.k.a Client Status Events
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P2
 category:

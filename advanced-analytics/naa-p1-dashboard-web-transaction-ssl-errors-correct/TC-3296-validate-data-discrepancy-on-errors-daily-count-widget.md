@@ -4,7 +4,7 @@ id: TC-3296
 title: 'Validate Data Discrepancy on # Errors Daily Count widget'
 product: Advanced Analytics
 feature: NAA P1 Dashboard Web Transaction SSL Errors - correct
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

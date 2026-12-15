@@ -4,7 +4,7 @@ id: TC-1768
 title: 'Device - Measures #Device Models'
 product: Advanced Analytics
 feature: The Major Data Collections Device Events a.k.a Client Status Events
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P2
 category:

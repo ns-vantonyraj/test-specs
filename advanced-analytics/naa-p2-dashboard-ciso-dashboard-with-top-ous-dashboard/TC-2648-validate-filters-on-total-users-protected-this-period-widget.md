@@ -4,7 +4,7 @@ id: TC-2648
 title: Validate Filters on Total Users protected this period widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard CISO Dashboard with Top OUs Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

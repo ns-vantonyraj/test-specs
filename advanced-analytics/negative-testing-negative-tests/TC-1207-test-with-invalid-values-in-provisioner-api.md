@@ -4,7 +4,7 @@ id: TC-1207
 title: Test with invalid values in provisioner API
 product: Advanced Analytics
 feature: Negative Testing Negative Tests
-component: unassigned
+component: looker-negative
 owner: '@ns-mhirwani'
 priority: P1
 category:

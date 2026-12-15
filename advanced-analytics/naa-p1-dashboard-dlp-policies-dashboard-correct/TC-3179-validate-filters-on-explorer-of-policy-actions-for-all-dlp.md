@@ -4,7 +4,7 @@ id: TC-3179
 title: Validate Filters on explorer of  Policy Actions for All DLP Policies widget
 product: Advanced Analytics
 feature: NAA P1 Dashboard DLP Policies Dashboard - correct
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

@@ -4,7 +4,7 @@ id: TC-1972
 title: "Validate Filters on Policies Triggered this period\r\nwidget"
 product: Advanced Analytics
 feature: NAA P1 Dashboard Security Leader-Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

@@ -4,7 +4,7 @@ id: TC-2913
 title: Validate Data Discrepancy on Alerts by Action Taken widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard Transaction Events Insights Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

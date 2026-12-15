@@ -4,7 +4,7 @@ id: TC-3599
 title: 'Manual: embed telemetry events fire correctly'
 product: Advanced Analytics
 feature: Looker functionality MISC
-component: unassigned
+component: looker-misc
 owner: '@ns-mhirwani'
 priority: P1
 category:

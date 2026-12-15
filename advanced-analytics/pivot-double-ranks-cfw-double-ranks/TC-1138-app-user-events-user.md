@@ -4,7 +4,7 @@ id: TC-1138
 title: app-user-#events-user
 product: Advanced Analytics
 feature: Pivot / Double Ranks CFW Double Ranks
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P1
 category:

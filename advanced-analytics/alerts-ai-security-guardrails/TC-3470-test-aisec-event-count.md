@@ -4,7 +4,7 @@ id: TC-3470
 title: Test aisec_event count
 product: Advanced Analytics
 feature: Alerts AI Security Guardrails
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P2
 category:

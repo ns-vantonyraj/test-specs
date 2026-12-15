@@ -4,7 +4,7 @@ id: TC-2401
 title: Validate Data Discrepancy on Users with Shared Credentials Alerts Widget
 product: Advanced Analytics
 feature: NAA P1 Dashboard Insider Threat Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

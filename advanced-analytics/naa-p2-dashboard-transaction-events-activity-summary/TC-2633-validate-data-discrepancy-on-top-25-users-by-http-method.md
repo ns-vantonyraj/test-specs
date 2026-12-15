@@ -4,7 +4,7 @@ id: TC-2633
 title: Validate Data Discrepancy on Top 25 Users by HTTP Method widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard Transaction Events - Activity Summary Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

@@ -4,7 +4,7 @@ id: TC-1344
 title: Transaction event ''Error Type' field should not empty
 product: Advanced Analytics
 feature: The Major Data Collections Transaction events
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P1
 category:

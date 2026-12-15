@@ -4,7 +4,7 @@ id: TC-1375
 title: Verify Scope in downloaded/emailed content
 product: Advanced Analytics
 feature: System & Integration Testing RBACv2
-component: unassigned
+component: looker-integration
 owner: '@ns-mhirwani'
 priority: P1
 category:

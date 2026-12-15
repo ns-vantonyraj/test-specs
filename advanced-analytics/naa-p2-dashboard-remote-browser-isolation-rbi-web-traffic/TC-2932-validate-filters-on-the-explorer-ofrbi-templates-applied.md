@@ -4,7 +4,7 @@ id: TC-2932
 title: "Validate Filters on the explorer ofRBI Templates Applied\r\n widget"
 product: Advanced Analytics
 feature: NAA P2 Dashboard Remote Browser Isolation (RBI) Web Traffic Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

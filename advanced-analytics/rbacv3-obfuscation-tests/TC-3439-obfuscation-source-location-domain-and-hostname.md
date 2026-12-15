@@ -4,7 +4,7 @@ id: TC-3439
 title: Obfuscation - Source Location , Domain and Hostname
 product: Advanced Analytics
 feature: RBACv3 Obfuscation Tests
-component: unassigned
+component: looker-integration
 owner: '@ns-mhirwani'
 priority: P1
 category:

@@ -4,7 +4,7 @@ id: TC-3474
 title: Test alert type and action should capture the block event
 product: Advanced Analytics
 feature: Alerts AI Security Guardrails
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P2
 category:

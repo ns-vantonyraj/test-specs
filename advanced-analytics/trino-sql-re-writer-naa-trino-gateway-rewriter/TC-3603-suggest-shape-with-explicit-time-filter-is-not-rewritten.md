@@ -4,7 +4,7 @@ id: TC-3603
 title: Suggest shape with explicit time filter is not rewritten
 product: Advanced Analytics
 feature: Trino SQL Re-Writer NAA Trino Gateway Rewriter
-component: unassigned
+component: trino-sql-rewriter
 owner: '@ns-mhirwani'
 priority: P1
 category:

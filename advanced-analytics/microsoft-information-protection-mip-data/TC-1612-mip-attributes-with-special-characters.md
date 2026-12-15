@@ -4,7 +4,7 @@ id: TC-1612
 title: MIP attributes with special characters
 product: Advanced Analytics
 feature: Microsoft Information Protection MIP Data
-component: unassigned
+component: mip-enrichment
 owner: '@ns-mhirwani'
 priority: P0
 category:

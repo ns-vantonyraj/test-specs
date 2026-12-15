@@ -4,7 +4,7 @@ id: TC-1299
 title: As a user, I should not see any error or warning happens when do the Looker ML scan
 product: Advanced Analytics
 feature: Static Scan
-component: unassigned
+component: looker-misc
 owner: '@ns-mhirwani'
 priority: P2
 category:

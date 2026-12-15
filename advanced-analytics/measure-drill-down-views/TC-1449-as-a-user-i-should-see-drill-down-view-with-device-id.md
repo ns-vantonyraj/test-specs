@@ -5,7 +5,7 @@ title: As a user I should see drill down view with Device ID, Device Name, Devic
   Device Type, Model, Manufacturer User, Hostname under device
 product: Advanced Analytics
 feature: Measure Drill-down Views
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P2
 category:

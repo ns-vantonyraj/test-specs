@@ -6,7 +6,7 @@ title: 'Validate Filters on explorer ofQuery error
   widget'
 product: Advanced Analytics
 feature: NAA P1 Dashboard SaaS Visibility Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

@@ -4,7 +4,7 @@ id: TC-2093
 title: Validate Data Discrepancy on Trend of Files Uploaded/Downloaded widget
 product: Advanced Analytics
 feature: NAA P1 Dashboard Application Activity Summary_Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

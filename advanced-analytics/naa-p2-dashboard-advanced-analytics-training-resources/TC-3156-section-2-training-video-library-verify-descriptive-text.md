@@ -4,7 +4,7 @@ id: TC-3156
 title: 'Section 2: Training Video Library - Verify Descriptive Text Accuracy'
 product: Advanced Analytics
 feature: NAA P2 Dashboard Advanced Analytics Training Resources
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

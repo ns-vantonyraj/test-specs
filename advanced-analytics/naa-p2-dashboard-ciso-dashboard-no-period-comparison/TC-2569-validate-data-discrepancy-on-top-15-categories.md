@@ -4,7 +4,7 @@ id: TC-2569
 title: "Validate Data Discrepancy on Top 15 Categories by # of Malicious Site Alerts\n widget"
 product: Advanced Analytics
 feature: NAA P2 Dashboard CISO Dashboard - No Period Comparison dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

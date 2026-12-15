@@ -4,7 +4,7 @@ id: TC-3633
 title: Page events, User related dimensions
 product: Advanced Analytics
 feature: The Major Data Collections Page Events
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P2
 category:

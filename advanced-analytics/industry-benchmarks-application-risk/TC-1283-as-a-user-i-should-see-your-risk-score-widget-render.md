@@ -4,7 +4,7 @@ id: TC-1283
 title: As a user, I should see Your Risk Score Widget render properly under Industry Benchmark
 product: Advanced Analytics
 feature: Industry Benchmarks Application Risk
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

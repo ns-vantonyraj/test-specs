@@ -4,7 +4,7 @@ id: TC-2868
 title: Validate Filters Data Discrepancy on Failed Findings by Severity widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard SaaS Security Posture Management Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

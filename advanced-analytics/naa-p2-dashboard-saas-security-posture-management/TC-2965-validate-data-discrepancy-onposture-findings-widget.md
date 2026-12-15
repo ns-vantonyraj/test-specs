@@ -4,7 +4,7 @@ id: TC-2965
 title: Validate Data Discrepancy onPosture Findings widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard SaaS Security Posture Management - Compliance Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

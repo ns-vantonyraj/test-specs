@@ -6,7 +6,7 @@ title: 'Validate Filters on the explorer of Top 10 Malicious Site Categories
   widget'
 product: Advanced Analytics
 feature: NAA P1 Dashboard Threat Protection -Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

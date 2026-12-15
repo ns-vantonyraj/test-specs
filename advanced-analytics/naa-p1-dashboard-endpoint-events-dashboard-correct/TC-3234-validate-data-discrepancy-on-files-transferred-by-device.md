@@ -6,7 +6,7 @@ title: 'Validate Data Discrepancy on #Files Transferred by Device Type
   widget'
 product: Advanced Analytics
 feature: NAA P1 Dashboard Endpoint Events Dashboard - correct
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

@@ -4,7 +4,7 @@ id: TC-1785
 title: 'Measures for transaction #Sites'
 product: Advanced Analytics
 feature: The Major Data Collections Transaction events
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P1
 category:

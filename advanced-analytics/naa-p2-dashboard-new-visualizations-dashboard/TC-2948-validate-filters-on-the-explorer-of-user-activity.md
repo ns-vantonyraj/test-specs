@@ -4,7 +4,7 @@ id: TC-2948
 title: Validate Filters on the explorer of  User Activity by Sessions, Applications and Total Bytes  Widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard New Visualizations Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

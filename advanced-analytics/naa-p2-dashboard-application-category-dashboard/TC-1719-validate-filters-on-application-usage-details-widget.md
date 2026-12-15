@@ -4,7 +4,7 @@ id: TC-1719
 title: Validate filters on Application Usage Details widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard Application Category Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

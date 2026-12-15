@@ -4,7 +4,7 @@ id: TC-1537
 title: Transactions - check 'RTP Action'   dimension should match to the correct rtp_action
 product: Advanced Analytics
 feature: The Major Data Collections Transaction events
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P3
 category:

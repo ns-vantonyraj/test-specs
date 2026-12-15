@@ -4,7 +4,7 @@ id: TC-1455
 title: As a user, I should see the Skope IT Content USB data display same as looker
 product: Advanced Analytics
 feature: EPDLP Events MISC
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P3
 category:

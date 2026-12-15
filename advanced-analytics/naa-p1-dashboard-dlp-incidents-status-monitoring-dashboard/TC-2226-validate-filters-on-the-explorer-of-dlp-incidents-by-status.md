@@ -6,7 +6,7 @@ title: 'Validate Filters on the explorer of DLP Incidents by Status
   widget'
 product: Advanced Analytics
 feature: NAA P1 Dashboard DLP Incidents Status Monitoring  Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

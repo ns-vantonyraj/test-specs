@@ -4,7 +4,7 @@ id: TC-2079
 title: Validate Download PDF functionality
 product: Advanced Analytics
 feature: NAA P1 Dashboard Network Admin-Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

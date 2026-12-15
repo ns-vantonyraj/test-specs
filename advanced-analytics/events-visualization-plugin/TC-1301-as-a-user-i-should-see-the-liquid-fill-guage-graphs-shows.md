@@ -4,7 +4,7 @@ id: TC-1301
 title: As a user, I should see the liquid_fill_guage graphs shows on the Looker Explorer
 product: Advanced Analytics
 feature: Events Visualization Plugin
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P2
 category:

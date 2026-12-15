@@ -4,7 +4,7 @@ id: TC-3081
 title: Validate Data Discrepancy on IaaS Critical &amp; High CSA Alerts by Rule (Top 10) widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard IaaS CSA Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

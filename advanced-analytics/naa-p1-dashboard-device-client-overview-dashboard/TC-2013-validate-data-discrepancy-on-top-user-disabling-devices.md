@@ -6,7 +6,7 @@ title: 'Validate Data Discrepancy on Top User Disabling Devices
   widget'
 product: Advanced Analytics
 feature: NAA P1 Dashboard Device Client Overview-Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

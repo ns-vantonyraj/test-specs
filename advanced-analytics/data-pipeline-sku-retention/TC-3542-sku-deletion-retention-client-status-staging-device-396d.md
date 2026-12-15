@@ -5,7 +5,7 @@ title: SKU Deletion Retention - client_status_staging (DEVICE, 396d) DAG deletes
   ns_creation_timestamp UPDATE, preserves control row
 product: Advanced Analytics
 feature: Data Pipeline SKU Retention
-component: unassigned
+component: data-pipeline
 owner: '@ns-mhirwani'
 priority: P3
 category:

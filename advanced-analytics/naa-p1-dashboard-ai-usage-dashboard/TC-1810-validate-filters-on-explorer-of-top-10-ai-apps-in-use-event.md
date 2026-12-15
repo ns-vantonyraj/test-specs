@@ -4,7 +4,7 @@ id: TC-1810
 title: Validate Filters on explorer of Top 10 AI Apps in Use (Event &amp; User Count) widget
 product: Advanced Analytics
 feature: NAA P1 Dashboard AI Usage dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

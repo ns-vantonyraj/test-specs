@@ -4,7 +4,7 @@ id: TC-1109
 title: npa-domain-site-user-domain-site
 product: Advanced Analytics
 feature: Pivot / Double Ranks NPA (Network) Double ranks
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P2
 category:

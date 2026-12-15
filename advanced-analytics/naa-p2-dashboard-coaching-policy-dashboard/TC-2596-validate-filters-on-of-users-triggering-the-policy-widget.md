@@ -4,7 +4,7 @@ id: TC-2596
 title: 'Validate Filters on # of Users Triggering the Policy widget'
 product: Advanced Analytics
 feature: NAA P2 Dashboard Coaching Policy Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

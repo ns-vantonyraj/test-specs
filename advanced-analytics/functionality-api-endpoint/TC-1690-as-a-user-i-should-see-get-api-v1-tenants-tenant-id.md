@@ -4,7 +4,7 @@ id: TC-1690
 title: As a user, I should see GET /api/v1/tenants/{tenant_id}/features/{feature}/feature_flag working
 product: Advanced Analytics
 feature: Functionality API Endpoint
-component: unassigned
+component: naa-tenant-provisioner
 owner: '@ns-mhirwani'
 priority: P2
 category:

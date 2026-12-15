@@ -4,7 +4,7 @@ id: TC-3385
 title: Validate Filters on explorer of DLP Violations per App Instance widget
 product: Advanced Analytics
 feature: NAA P1 Dashboard SaaS Visibility Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

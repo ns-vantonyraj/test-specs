@@ -6,7 +6,7 @@ title: 'Validate Filters onApplications With DLP Violations this period
   widget'
 product: Advanced Analytics
 feature: NAA P1 Dashboard Data Protection Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

@@ -4,7 +4,7 @@ id: TC-3578
 title: Incidents - array-shaped dlp_data_identifiers folds into entity_name-to-count map
 product: Advanced Analytics
 feature: The Major Data Collections Incident Events
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P2
 category:

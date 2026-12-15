@@ -4,7 +4,7 @@ id: TC-1275
 title: As a user, I should see Industry Peers Risk Scores Widget render properly under Industry Benchmark
 product: Advanced Analytics
 feature: Industry Benchmarks Threat Activities
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

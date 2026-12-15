@@ -4,7 +4,7 @@ id: TC-2879
 title: Validate Download PDF functionality
 product: Advanced Analytics
 feature: NAA P2 Dashboard SaaS Security Posture Management Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

@@ -4,7 +4,7 @@ id: TC-3565
 title: Validate sku update update run and complete successful
 product: Advanced Analytics
 feature: System & Integration Testing SKU + SKU in Fedramp
-component: unassigned
+component: looker-integration
 owner: '@ns-mhirwani'
 priority: P1
 category:

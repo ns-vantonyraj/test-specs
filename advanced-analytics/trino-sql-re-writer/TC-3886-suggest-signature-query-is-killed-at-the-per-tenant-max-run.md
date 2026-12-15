@@ -4,7 +4,7 @@ id: TC-3886
 title: Suggest-signature query is killed at the per-tenant max run time (EXPLORATORY)
 product: Advanced Analytics
 feature: Trino SQL Re-Writer
-component: unassigned
+component: trino-sql-rewriter
 owner: '@ns-mhirwani'
 priority: P2
 category:

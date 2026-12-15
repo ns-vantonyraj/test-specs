@@ -6,7 +6,7 @@ title: 'Validate Filters on AI Usage Trend (App Events)
   widget'
 product: Advanced Analytics
 feature: NAA P1 Dashboard AI Usage dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

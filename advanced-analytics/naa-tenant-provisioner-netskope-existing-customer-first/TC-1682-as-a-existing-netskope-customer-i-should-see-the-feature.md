@@ -5,7 +5,7 @@ title: As a existing Netskope Customer, I should see the feature flag table's fe
   0 after provision when deprovision NAA
 product: Advanced Analytics
 feature: NAA Tenant Provisioner Netskope Existing Customer First Purchase NAA
-component: unassigned
+component: naa-tenant-provisioner
 owner: '@ns-mhirwani'
 priority: P2
 category:

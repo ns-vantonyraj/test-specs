@@ -4,7 +4,7 @@ id: TC-2455
 title: Validate Data Discrepancy on Trend of Uploads Over Time by CCL widget
 product: Advanced Analytics
 feature: NAA P1 Dashboard Security Architect Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

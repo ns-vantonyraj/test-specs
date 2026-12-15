@@ -4,7 +4,7 @@ id: TC-2996
 title: Validate Filters on explorer of IaaS Accounts by Account IDs, and Users widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard Unsanctioned IaaS Summary dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

@@ -4,7 +4,7 @@ id: TC-1306
 title: 'Device - Measures #Client Versions'
 product: Advanced Analytics
 feature: The Major Data Collections Device Events a.k.a Client Status Events
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P3
 category:

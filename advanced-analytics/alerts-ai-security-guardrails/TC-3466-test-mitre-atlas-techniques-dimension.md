@@ -4,7 +4,7 @@ id: TC-3466
 title: Test mitre_atlas_techniques dimension
 product: Advanced Analytics
 feature: Alerts AI Security Guardrails
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P3
 category:

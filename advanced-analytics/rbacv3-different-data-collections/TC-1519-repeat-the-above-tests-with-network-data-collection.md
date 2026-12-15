@@ -4,7 +4,7 @@ id: TC-1519
 title: Repeat the above tests with Network data collection
 product: Advanced Analytics
 feature: RBACv3 Different Data collections
-component: unassigned
+component: looker-integration
 owner: '@ns-mhirwani'
 priority: P3
 category:

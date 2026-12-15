@@ -4,7 +4,7 @@ id: TC-1756
 title: As a user, I should see the User OU match to the user name on App Events
 product: Advanced Analytics
 feature: System & Integration Testing User OU
-component: unassigned
+component: looker-integration
 owner: '@ns-mhirwani'
 priority: P2
 category:

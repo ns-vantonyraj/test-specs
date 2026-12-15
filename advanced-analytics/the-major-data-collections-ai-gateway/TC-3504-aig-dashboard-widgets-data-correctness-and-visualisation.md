@@ -4,7 +4,7 @@ id: TC-3504
 title: AIG Dashboard - Widgets data correctness and visualisation validation
 product: Advanced Analytics
 feature: The Major Data Collections AI Gateway
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P1
 category:

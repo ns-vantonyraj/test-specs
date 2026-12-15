@@ -4,7 +4,7 @@ id: TC-1748
 title: As a user, I should see the user group match to the user name on App Events
 product: Advanced Analytics
 feature: System & Integration Testing User Groups
-component: unassigned
+component: looker-integration
 owner: '@ns-mhirwani'
 priority: P2
 category:

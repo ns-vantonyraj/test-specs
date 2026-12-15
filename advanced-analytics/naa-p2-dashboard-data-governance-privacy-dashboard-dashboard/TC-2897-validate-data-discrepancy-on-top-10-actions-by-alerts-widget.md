@@ -4,7 +4,7 @@ id: TC-2897
 title: 'Validate Data Discrepancy on Top 10 Actions by # Alerts widget'
 product: Advanced Analytics
 feature: NAA P2 Dashboard Data Governance & Privacy Dashboard Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

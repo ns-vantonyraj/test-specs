@@ -4,7 +4,7 @@ id: TC-2601
 title: Validate Data Discrepancy on Users Triggering the Policy widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard Coaching Policy Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

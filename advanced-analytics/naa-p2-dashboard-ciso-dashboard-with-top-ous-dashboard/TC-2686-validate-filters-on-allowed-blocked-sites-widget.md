@@ -4,7 +4,7 @@ id: TC-2686
 title: Validate Filters on Allowed/Blocked Sites  widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard CISO Dashboard with Top OUs Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

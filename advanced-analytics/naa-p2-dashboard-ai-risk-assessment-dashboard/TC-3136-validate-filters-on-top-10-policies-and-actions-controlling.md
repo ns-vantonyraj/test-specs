@@ -4,7 +4,7 @@ id: TC-3136
 title: Validate Filters on Top 10 Policies and Actions Controlling AI Usage widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard Ai Risk Assessment dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

@@ -4,7 +4,7 @@ id: TC-1672
 title: As a user, I should see the enrichment data (CustomAttribute) common project
 product: Advanced Analytics
 feature: Deprecated
-component: unassigned
+component: deprecated
 owner: '@ns-mhirwani'
 priority: P2
 category:

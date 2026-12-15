@@ -4,7 +4,7 @@ id: TC-3364
 title: "Validate Data Discrepancy on Trend of # DLP Alerts by Top 5 Applications \nwidget"
 product: Advanced Analytics
 feature: NAA P1 Dashboard Data Protection Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

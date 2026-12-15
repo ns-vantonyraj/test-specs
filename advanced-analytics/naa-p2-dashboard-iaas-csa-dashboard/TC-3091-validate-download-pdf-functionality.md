@@ -4,7 +4,7 @@ id: TC-3091
 title: Validate Download PDF functionality
 product: Advanced Analytics
 feature: NAA P2 Dashboard IaaS CSA Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

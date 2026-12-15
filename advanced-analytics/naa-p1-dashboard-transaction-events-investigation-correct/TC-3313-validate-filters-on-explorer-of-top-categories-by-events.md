@@ -6,7 +6,7 @@ title: 'Validate Filters on explorer of Top Categories by #Events
   Explore from here widget'
 product: Advanced Analytics
 feature: NAA P1 Dashboard Transaction Events Investigation - correct
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

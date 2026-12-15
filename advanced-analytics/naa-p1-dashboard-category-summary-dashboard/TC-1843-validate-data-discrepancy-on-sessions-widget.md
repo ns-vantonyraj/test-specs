@@ -4,7 +4,7 @@ id: TC-1843
 title: Validate Data Discrepancy on Sessions widget
 product: Advanced Analytics
 feature: NAA P1 Dashboard Category Summary-dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

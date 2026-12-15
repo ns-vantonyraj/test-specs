@@ -4,7 +4,7 @@ id: TC-2527
 title: Validate Data Discrepancy onTop 10 Sites widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard User/Organization Unit Summary dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

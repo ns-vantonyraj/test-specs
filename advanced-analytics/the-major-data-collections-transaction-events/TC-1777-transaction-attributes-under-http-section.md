@@ -4,7 +4,7 @@ id: TC-1777
 title: Transaction - Attributes under HTTP section
 product: Advanced Analytics
 feature: The Major Data Collections Transaction events
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P3
 category:

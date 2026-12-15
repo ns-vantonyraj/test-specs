@@ -4,7 +4,7 @@ id: TC-1879
 title: Validate Data Discrepancy on Trend of Alerts widget
 product: Advanced Analytics
 feature: NAA P1 Dashboard Category Summary-dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

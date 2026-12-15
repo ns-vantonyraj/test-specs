@@ -4,7 +4,7 @@ id: TC-1706
 title: "Validate Data Discrepancy onTop Application by # Events\r\n widget"
 product: Advanced Analytics
 feature: NAA P2 Dashboard Application Category Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

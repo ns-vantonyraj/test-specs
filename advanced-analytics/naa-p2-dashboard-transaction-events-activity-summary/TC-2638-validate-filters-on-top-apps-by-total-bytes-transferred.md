@@ -4,7 +4,7 @@ id: TC-2638
 title: Validate Filters on Top Apps by Total Bytes Transferred widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard Transaction Events - Activity Summary Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

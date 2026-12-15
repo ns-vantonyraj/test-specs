@@ -4,7 +4,7 @@ id: TC-3515
 title: Email Traffic Summary widget returns data
 product: Advanced Analytics
 feature: NAA P1 Dashboard Email DLP Insights
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

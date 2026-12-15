@@ -4,7 +4,7 @@ id: TC-1988
 title: "Validate Filters on the explorer of Top 15 Categories by # of Malicious Site Alerts\r\nwidget"
 product: Advanced Analytics
 feature: NAA P1 Dashboard Security Leader-Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

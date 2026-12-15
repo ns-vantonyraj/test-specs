@@ -6,7 +6,7 @@ title: 'Validate Filters on explorer of Total Alerts Breakdown by Type (past 30 
   widget'
 product: Advanced Analytics
 feature: NAA P1 Dashboard CISO Dashboard_Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

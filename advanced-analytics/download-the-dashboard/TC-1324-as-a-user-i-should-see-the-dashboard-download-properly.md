@@ -4,7 +4,7 @@ id: TC-1324
 title: As a user, I should see the dashboard download properly
 product: Advanced Analytics
 feature: Download the dashboard
-component: unassigned
+component: looker-misc
 owner: '@ns-mhirwani'
 priority: P1
 category:

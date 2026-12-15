@@ -4,7 +4,7 @@ id: TC-2843
 title: Validate Data Discrepancy on Top 20 Categories with Malsite Violations widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard Security Operations Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

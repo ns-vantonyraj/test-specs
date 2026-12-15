@@ -4,7 +4,7 @@ id: TC-3034
 title: Validate Filters on the explorer of  DLP Profiles, Rules, Objects  Widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard IaaS DLP Scan Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

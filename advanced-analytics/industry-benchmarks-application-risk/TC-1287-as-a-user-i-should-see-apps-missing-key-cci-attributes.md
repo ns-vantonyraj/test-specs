@@ -5,7 +5,7 @@ title: 'As a user, I should see # Apps Missing Key CCI Attributes Widget render 
   Benchmark'
 product: Advanced Analytics
 feature: Industry Benchmarks Application Risk
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

@@ -4,7 +4,7 @@ id: TC-2972
 title: Validate Filters on Applications with Low GDPR Level widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard GDPR Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

@@ -4,7 +4,7 @@ id: TC-1607
 title: Multiple attribute values in the same event
 product: Advanced Analytics
 feature: Deprecated
-component: unassigned
+component: deprecated
 owner: '@ns-mhirwani'
 priority: P2
 category:

@@ -4,7 +4,7 @@ id: TC-3062
 title: Validate Filters on the explorer of IaaS - Public Buckets w/ DLP widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard IaaS Storage Scan Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

@@ -4,7 +4,7 @@ id: TC-1787
 title: 'Measures for transaction #Maximum / Minimum Event Date'
 product: Advanced Analytics
 feature: The Major Data Collections Transaction events
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P1
 category:

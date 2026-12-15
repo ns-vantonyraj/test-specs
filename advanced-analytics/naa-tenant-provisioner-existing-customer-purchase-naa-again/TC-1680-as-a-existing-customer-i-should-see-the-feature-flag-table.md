@@ -5,7 +5,7 @@ title: As a existing customer, I should see the feature flag table's feature fla
   deprovision
 product: Advanced Analytics
 feature: NAA Tenant Provisioner Existing Customer Purchase NAA again
-component: unassigned
+component: naa-tenant-provisioner
 owner: '@ns-mhirwani'
 priority: P2
 category:

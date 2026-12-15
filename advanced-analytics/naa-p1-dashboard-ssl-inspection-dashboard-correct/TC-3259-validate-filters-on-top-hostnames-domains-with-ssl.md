@@ -4,7 +4,7 @@ id: TC-3259
 title: Validate Filters on Top Hostnames/Domains with SSL Inspection widget
 product: Advanced Analytics
 feature: NAA P1 Dashboard SSL Inspection Dashboard - correct
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

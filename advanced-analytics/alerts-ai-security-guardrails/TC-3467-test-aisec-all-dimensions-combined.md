@@ -4,7 +4,7 @@ id: TC-3467
 title: Test aisec_all_dimensions_combined
 product: Advanced Analytics
 feature: Alerts AI Security Guardrails
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P2
 category:

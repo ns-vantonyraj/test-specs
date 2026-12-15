@@ -4,7 +4,7 @@ id: TC-1618
 title: Page events - Application CCI related Dimensions
 product: Advanced Analytics
 feature: The Major Data Collections Page Events
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P2
 category:

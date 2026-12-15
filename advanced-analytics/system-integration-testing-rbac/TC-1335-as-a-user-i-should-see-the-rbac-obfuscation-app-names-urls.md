@@ -5,7 +5,7 @@ title: As a user, I should see the Rbac obfuscation App names, URLs, and destina
   on the BQ and looker
 product: Advanced Analytics
 feature: System & Integration Testing RBAC
-component: unassigned
+component: looker-integration
 owner: '@ns-mhirwani'
 priority: P1
 category:

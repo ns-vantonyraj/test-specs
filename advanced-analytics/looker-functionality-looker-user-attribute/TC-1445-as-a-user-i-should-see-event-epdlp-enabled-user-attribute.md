@@ -4,7 +4,7 @@ id: TC-1445
 title: As a user I should see event_epdlp_enabled user Attribute
 product: Advanced Analytics
 feature: Looker functionality Looker User Attribute
-component: unassigned
+component: looker-misc
 owner: '@ns-mhirwani'
 priority: P1
 category:

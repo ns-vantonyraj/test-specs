@@ -4,7 +4,7 @@ id: TC-1528
 title: Latency of ETL jobs for RBAC
 product: Advanced Analytics
 feature: RBACv3 Performance Tests
-component: unassigned
+component: looker-integration
 owner: '@ns-mhirwani'
 priority: P2
 category:

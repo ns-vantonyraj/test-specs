@@ -4,7 +4,7 @@ id: TC-3071
 title: "Validate Data Discrepancy on IaaS CSA Alerts by CSP &amp; Account ID \nwidget"
 product: Advanced Analytics
 feature: NAA P2 Dashboard Multi Cloud CSA Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

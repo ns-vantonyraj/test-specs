@@ -4,7 +4,7 @@ id: TC-1059
 title: App events - Pivot Ranks
 product: Advanced Analytics
 feature: Looker Features Pivot / Double Ranks
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P2
 category:

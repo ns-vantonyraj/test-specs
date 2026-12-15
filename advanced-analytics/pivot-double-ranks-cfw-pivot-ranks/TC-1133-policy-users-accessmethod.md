@@ -4,7 +4,7 @@ id: TC-1133
 title: policy-#users-accessmethod
 product: Advanced Analytics
 feature: Pivot / Double Ranks CFW Pivot Ranks
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P1
 category:

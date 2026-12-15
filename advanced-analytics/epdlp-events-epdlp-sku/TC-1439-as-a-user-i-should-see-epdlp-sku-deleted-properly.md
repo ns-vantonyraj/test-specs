@@ -4,7 +4,7 @@ id: TC-1439
 title: As a user I should see EPDLP SKU deleted properly
 product: Advanced Analytics
 feature: EPDLP Events EPDLP SKU
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P1
 category:

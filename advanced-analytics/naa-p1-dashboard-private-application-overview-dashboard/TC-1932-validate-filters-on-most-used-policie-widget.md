@@ -4,7 +4,7 @@ id: TC-1932
 title: Validate Filters on Most Used Policie Widget
 product: Advanced Analytics
 feature: NAA P1 Dashboard Private Application Overview-dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

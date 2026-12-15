@@ -4,7 +4,7 @@ id: TC-2853
 title: Validate the dashboard on landing the page
 product: Advanced Analytics
 feature: NAA P2 Dashboard SaaS Security Posture Management Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

@@ -6,7 +6,7 @@ title: 'Validate Filters on the explorer of Applications
   widget'
 product: Advanced Analytics
 feature: NAA P1 Dashboard Cloud Usage Summary-Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

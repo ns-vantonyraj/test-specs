@@ -4,7 +4,7 @@ id: TC-1962
 title: 'Validate Filters on Daily Private App Usage by #Users and Total Bytes Widget'
 product: Advanced Analytics
 feature: NAA P1 Dashboard Private Application Overview-dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

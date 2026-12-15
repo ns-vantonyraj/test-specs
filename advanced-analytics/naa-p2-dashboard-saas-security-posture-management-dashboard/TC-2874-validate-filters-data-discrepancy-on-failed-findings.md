@@ -4,7 +4,7 @@ id: TC-2874
 title: 'Validate Filters Data Discrepancy on  #Failed Findings by Domain widget'
 product: Advanced Analytics
 feature: NAA P2 Dashboard SaaS Security Posture Management Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

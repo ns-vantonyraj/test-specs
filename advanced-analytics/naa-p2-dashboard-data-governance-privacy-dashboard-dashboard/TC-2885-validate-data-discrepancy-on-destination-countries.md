@@ -4,7 +4,7 @@ id: TC-2885
 title: Validate Data Discrepancy on Destination Countries with Critical &amp; High DLP Alerts  widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard Data Governance & Privacy Dashboard Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

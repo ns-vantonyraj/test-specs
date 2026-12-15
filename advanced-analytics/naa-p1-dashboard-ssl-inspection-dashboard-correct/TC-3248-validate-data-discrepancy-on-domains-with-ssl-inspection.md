@@ -4,7 +4,7 @@ id: TC-3248
 title: Validate Data Discrepancy on  Domains with SSL Inspection widget
 product: Advanced Analytics
 feature: NAA P1 Dashboard SSL Inspection Dashboard - correct
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

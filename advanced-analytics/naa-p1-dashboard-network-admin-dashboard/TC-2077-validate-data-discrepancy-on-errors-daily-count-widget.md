@@ -6,7 +6,7 @@ title: 'Validate Data Discrepancy on # Errors Daily Count
   widget'
 product: Advanced Analytics
 feature: NAA P1 Dashboard Network Admin-Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

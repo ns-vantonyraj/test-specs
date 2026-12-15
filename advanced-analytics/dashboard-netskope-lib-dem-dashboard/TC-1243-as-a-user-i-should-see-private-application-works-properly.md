@@ -4,7 +4,7 @@ id: TC-1243
 title: As a user, I should see Private Application works properly on the Looker explorer
 product: Advanced Analytics
 feature: Dashboard (Netskope Lib) DEM Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

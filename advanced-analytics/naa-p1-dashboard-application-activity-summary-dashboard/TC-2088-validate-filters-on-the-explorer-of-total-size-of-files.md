@@ -4,7 +4,7 @@ id: TC-2088
 title: Validate filters on the explorer of Total Size of Files Uploaded/Downloaded widget
 product: Advanced Analytics
 feature: NAA P1 Dashboard Application Activity Summary_Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

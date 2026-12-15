@@ -4,7 +4,7 @@ id: TC-3779
 title: Alerts - Dimensions under IaaS CSA Section
 product: Advanced Analytics
 feature: The Major Data Collections Alerts
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P2
 category:

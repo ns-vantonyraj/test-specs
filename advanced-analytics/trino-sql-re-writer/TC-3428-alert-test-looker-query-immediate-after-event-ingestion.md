@@ -4,7 +4,7 @@ id: TC-3428
 title: '[Alert] test looker query immediate after event ingestion to base table'
 product: Advanced Analytics
 feature: Trino SQL Re-Writer
-component: unassigned
+component: trino-sql-rewriter
 owner: '@ns-mhirwani'
 priority: P2
 category:

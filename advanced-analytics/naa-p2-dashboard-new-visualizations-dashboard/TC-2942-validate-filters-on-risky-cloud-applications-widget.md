@@ -4,7 +4,7 @@ id: TC-2942
 title: Validate Filters on Risky Cloud Applications widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard New Visualizations Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

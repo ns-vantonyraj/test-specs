@@ -4,7 +4,7 @@ id: TC-2383
 title: Validate Data Discrepancy on Top Users Uploading to Non-Corporate Instances Widget
 product: Advanced Analytics
 feature: NAA P1 Dashboard Insider Threat Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

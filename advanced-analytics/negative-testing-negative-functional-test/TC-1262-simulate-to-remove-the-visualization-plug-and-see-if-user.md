@@ -5,7 +5,7 @@ title: Simulate to remove the visualization plug and see if user is able to gene
   explorer
 product: Advanced Analytics
 feature: Negative Testing Negative Functional Test
-component: unassigned
+component: looker-negative
 owner: '@ns-mhirwani'
 priority: P2
 category:

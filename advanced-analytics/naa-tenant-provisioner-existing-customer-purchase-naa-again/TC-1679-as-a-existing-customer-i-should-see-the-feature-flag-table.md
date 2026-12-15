@@ -4,7 +4,7 @@ id: TC-1679
 title: As a existing customer, I should see the feature flag table's feature flag enabled to 1 after provision
 product: Advanced Analytics
 feature: NAA Tenant Provisioner Existing Customer Purchase NAA again
-component: unassigned
+component: naa-tenant-provisioner
 owner: '@ns-mhirwani'
 priority: P2
 category:

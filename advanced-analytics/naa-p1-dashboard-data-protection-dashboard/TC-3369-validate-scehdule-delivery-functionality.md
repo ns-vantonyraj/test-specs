@@ -4,7 +4,7 @@ id: TC-3369
 title: Validate Scehdule Delivery functionality
 product: Advanced Analytics
 feature: NAA P1 Dashboard Data Protection Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

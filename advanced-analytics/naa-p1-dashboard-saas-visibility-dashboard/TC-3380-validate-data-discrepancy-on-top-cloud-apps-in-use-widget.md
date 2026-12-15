@@ -4,7 +4,7 @@ id: TC-3380
 title: Validate Data Discrepancy on Top Cloud Apps in Use widget
 product: Advanced Analytics
 feature: NAA P1 Dashboard SaaS Visibility Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

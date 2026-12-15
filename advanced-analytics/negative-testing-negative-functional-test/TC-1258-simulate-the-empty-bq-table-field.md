@@ -4,7 +4,7 @@ id: TC-1258
 title: Simulate the empty BQ Table Field
 product: Advanced Analytics
 feature: Negative Testing Negative Functional Test
-component: unassigned
+component: looker-negative
 owner: '@ns-mhirwani'
 priority: P1
 category:

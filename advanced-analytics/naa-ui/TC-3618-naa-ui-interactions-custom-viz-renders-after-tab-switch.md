@@ -4,7 +4,7 @@ id: TC-3618
 title: NAA UI interactions — custom viz renders after tab switch
 product: Advanced Analytics
 feature: NAA UI
-component: unassigned
+component: naa-ui
 owner: '@ns-mhirwani'
 priority: P1
 category:

@@ -4,7 +4,7 @@ id: TC-3082
 title: Validate filters onIaaS Critical &amp; High CSA Alerts by Rule (Top 10) widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard IaaS CSA Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

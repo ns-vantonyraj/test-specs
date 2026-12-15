@@ -4,7 +4,7 @@ id: TC-3897
 title: Unconverted global pasted into every override is rejected (negative)
 product: Advanced Analytics
 feature: System & Integration Testing RBAC V3 Query Override
-component: unassigned
+component: looker-integration
 owner: '@ns-mhirwani'
 priority: P2
 category:

@@ -4,7 +4,7 @@ id: TC-1797
 title: "Validate Data Discrepancy on Percentage of Users Querying AI Apps\r\nwidget"
 product: Advanced Analytics
 feature: NAA P1 Dashboard AI Usage dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

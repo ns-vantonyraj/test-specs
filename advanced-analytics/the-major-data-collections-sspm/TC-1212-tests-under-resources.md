@@ -4,7 +4,7 @@ id: TC-1212
 title: Tests under resources
 product: Advanced Analytics
 feature: The Major Data Collections SSPM
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P2
 category:

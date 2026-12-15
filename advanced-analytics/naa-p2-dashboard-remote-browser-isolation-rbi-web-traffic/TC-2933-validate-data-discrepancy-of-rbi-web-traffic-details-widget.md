@@ -4,7 +4,7 @@ id: TC-2933
 title: Validate Data Discrepancy of RBI Web Traffic Details widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard Remote Browser Isolation (RBI) Web Traffic Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

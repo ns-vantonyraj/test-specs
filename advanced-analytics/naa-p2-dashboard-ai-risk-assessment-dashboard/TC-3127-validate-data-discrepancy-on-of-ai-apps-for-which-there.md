@@ -5,7 +5,7 @@ title: Validate Data Discrepancy on % of AI apps for which there is no genAI usa
   widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard Ai Risk Assessment dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

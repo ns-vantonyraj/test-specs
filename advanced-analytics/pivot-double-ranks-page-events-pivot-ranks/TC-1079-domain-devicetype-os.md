@@ -4,7 +4,7 @@ id: TC-1079
 title: domain-devicetype-os
 product: Advanced Analytics
 feature: Pivot / Double Ranks Page events - Pivot Ranks
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P2
 category:

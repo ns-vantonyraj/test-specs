@@ -4,7 +4,7 @@ id: TC-2411
 title: Validate Data Discrepancy on Trend of User Coaching Page Proceed Responses widget
 product: Advanced Analytics
 feature: NAA P1 Dashboard Insider Threat Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

@@ -4,7 +4,7 @@ id: TC-3623
 title: Client status reporting reaches Looker
 product: Advanced Analytics
 feature: Events
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P1
 category:

@@ -6,7 +6,7 @@ title: 'Validate Filters on Trend of # DLP Alerts (past 90 days)
   widget'
 product: Advanced Analytics
 feature: NAA P2 Dashboard CISO Dashboard - No Period Comparison dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

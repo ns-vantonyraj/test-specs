@@ -4,7 +4,7 @@ id: TC-3205
 title: Validate Filters on Top Users  widget
 product: Advanced Analytics
 feature: NAA P1 Dashboard User Investigation Dashboard - correct
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

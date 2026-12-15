@@ -4,7 +4,7 @@ id: TC-1076
 title: App-Events-Dest
 product: Advanced Analytics
 feature: Pivot / Double Ranks Page events - Pivot Ranks
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P2
 category:

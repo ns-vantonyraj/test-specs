@@ -4,7 +4,7 @@ id: TC-1144
 title: app-user-sum_total-sum_total
 product: Advanced Analytics
 feature: Pivot / Double Ranks Page events - Double ranks
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P1
 category:

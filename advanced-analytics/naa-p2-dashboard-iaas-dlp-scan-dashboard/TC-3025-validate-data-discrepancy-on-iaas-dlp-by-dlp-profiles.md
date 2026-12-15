@@ -5,7 +5,7 @@ title: 'Validate Data Discrepancy on IaaS DLP by DLP Profiles, Applications, Ins
   # Objects widget'
 product: Advanced Analytics
 feature: NAA P2 Dashboard IaaS DLP Scan Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

@@ -4,7 +4,7 @@ id: TC-3506
 title: Validate the dashboard on landing the page
 product: Advanced Analytics
 feature: AI Guardrails Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

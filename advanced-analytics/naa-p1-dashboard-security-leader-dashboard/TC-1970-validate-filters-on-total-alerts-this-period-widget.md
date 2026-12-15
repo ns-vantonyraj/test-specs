@@ -4,7 +4,7 @@ id: TC-1970
 title: "Validate Filters on Total Alerts this period\r\n widget"
 product: Advanced Analytics
 feature: NAA P1 Dashboard Security Leader-Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

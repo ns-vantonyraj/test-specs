@@ -5,7 +5,7 @@ title: As a user I should see drill down view with Timestamp, Policy Name, Enfor
   Version, Policy Action, Enforce Policy Action under Alert
 product: Advanced Analytics
 feature: Measure Drill-down Views
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P2
 category:

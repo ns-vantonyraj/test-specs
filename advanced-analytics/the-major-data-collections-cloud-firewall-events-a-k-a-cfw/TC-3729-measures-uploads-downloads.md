@@ -4,7 +4,7 @@ id: TC-3729
 title: Measures - uploads/downloads
 product: Advanced Analytics
 feature: The Major Data Collections Cloud Firewall events a.k.a CFW events
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P1
 category:

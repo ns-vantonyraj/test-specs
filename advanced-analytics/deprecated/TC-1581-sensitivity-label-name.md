@@ -4,7 +4,7 @@ id: TC-1581
 title: Sensitivity Label Name
 product: Advanced Analytics
 feature: Deprecated
-component: unassigned
+component: deprecated
 owner: '@ns-mhirwani'
 priority: P2
 category:

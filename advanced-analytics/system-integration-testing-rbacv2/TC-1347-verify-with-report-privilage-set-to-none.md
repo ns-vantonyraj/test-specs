@@ -4,7 +4,7 @@ id: TC-1347
 title: Verify with Report privilage set to None
 product: Advanced Analytics
 feature: System & Integration Testing RBACv2
-component: unassigned
+component: looker-integration
 owner: '@ns-mhirwani'
 priority: P1
 category:

@@ -4,7 +4,7 @@ id: TC-1979
 title: Validate Data Discrepancy on Trend of Threats &amp; Adoption widget
 product: Advanced Analytics
 feature: NAA P1 Dashboard Security Leader-Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

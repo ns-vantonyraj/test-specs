@@ -4,7 +4,7 @@ id: TC-2548
 title: Validate Filters on Applications with Policies Triggered this period widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard CISO Dashboard - No Period Comparison dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

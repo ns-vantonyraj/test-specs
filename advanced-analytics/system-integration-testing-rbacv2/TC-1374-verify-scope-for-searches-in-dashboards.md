@@ -4,7 +4,7 @@ id: TC-1374
 title: Verify Scope for searches in Dashboards
 product: Advanced Analytics
 feature: System & Integration Testing RBACv2
-component: unassigned
+component: looker-integration
 owner: '@ns-mhirwani'
 priority: P1
 category:

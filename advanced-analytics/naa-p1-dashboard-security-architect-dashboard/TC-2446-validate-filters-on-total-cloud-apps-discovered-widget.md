@@ -4,7 +4,7 @@ id: TC-2446
 title: Validate Filters on Total Cloud Apps Discovered widget
 product: Advanced Analytics
 feature: NAA P1 Dashboard Security Architect Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

@@ -4,7 +4,7 @@ id: TC-1281
 title: As a user, I should see Trend of Threat Risk Score Widget render properly under Industry Benchmark
 product: Advanced Analytics
 feature: Industry Benchmarks Threat Activities
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

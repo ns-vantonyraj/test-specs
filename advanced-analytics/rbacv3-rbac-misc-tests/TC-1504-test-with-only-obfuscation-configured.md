@@ -4,7 +4,7 @@ id: TC-1504
 title: Test with only obfuscation configured
 product: Advanced Analytics
 feature: RBACv3 RBAC misc tests
-component: unassigned
+component: looker-integration
 owner: '@ns-mhirwani'
 priority: P1
 category:

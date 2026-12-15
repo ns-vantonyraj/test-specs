@@ -56,10 +56,10 @@ Ownership is assigned: `_meta/owners.yaml` groups the 158 feature folders into
 12 families and `rail2git ownership` applied it, so every spec names a real
 owner. `_meta/products.yaml` assigns all 21 suites of project 17.
 
-Two things remain open. `component:` still reads `unassigned` on every spec —
-the family component names in `owners.yaml` are proposals, not confirmed
-service names. And the three products that have not been imported yet still
-carry a placeholder owner, so the first person to import one has to claim it.
+`component:` comes from the same worksheet, so every spec names both an owner
+and a component. One thing remains open: the three products that have not been
+imported yet still carry a placeholder owner, so the first person to import one
+has to claim it, and their component names will need the same treatment.
 
 `examples/example-spec.md` is documentation and is deliberately outside the
 `TC-*.md` glob, so it is not validated by CI.

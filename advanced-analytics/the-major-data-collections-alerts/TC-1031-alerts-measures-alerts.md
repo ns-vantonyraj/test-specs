@@ -4,7 +4,7 @@ id: TC-1031
 title: 'Alerts - Measures #Alerts'
 product: Advanced Analytics
 feature: The Major Data Collections Alerts
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P3
 category:

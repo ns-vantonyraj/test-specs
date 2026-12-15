@@ -4,7 +4,7 @@ id: TC-2989
 title: 'Validate Data Discrepancy on # of Applications by Data Deletion Terms widget'
 product: Advanced Analytics
 feature: NAA P2 Dashboard GDPR Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

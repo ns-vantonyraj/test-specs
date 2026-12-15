@@ -4,7 +4,7 @@ id: TC-1749
 title: As a user, I should see the user group match to the user name on EPDLP Events
 product: Advanced Analytics
 feature: System & Integration Testing User Groups
-component: unassigned
+component: looker-integration
 owner: '@ns-mhirwani'
 priority: P2
 category:

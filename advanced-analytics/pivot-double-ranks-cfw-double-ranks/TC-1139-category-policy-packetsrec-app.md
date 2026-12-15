@@ -4,7 +4,7 @@ id: TC-1139
 title: category-policy-#packetsrec-app
 product: Advanced Analytics
 feature: Pivot / Double Ranks CFW Double Ranks
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P1
 category:

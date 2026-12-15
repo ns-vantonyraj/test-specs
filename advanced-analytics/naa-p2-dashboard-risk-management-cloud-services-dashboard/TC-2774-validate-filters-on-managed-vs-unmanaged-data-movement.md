@@ -4,7 +4,7 @@ id: TC-2774
 title: Validate Filters on Managed vs. Unmanaged Data Movement (Upload/Download)  widget
 product: Advanced Analytics
 feature: 'NAA P2 Dashboard Risk Management: Cloud Services Dashboard'
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

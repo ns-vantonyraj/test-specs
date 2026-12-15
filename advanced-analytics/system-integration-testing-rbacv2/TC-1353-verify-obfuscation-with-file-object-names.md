@@ -4,7 +4,7 @@ id: TC-1353
 title: Verify Obfuscation with File/Object names
 product: Advanced Analytics
 feature: System & Integration Testing RBACv2
-component: unassigned
+component: looker-integration
 owner: '@ns-mhirwani'
 priority: P1
 category:

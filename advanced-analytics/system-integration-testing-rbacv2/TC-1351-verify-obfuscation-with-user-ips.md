@@ -4,7 +4,7 @@ id: TC-1351
 title: Verify Obfuscation with User IPs
 product: Advanced Analytics
 feature: System & Integration Testing RBACv2
-component: unassigned
+component: looker-integration
 owner: '@ns-mhirwani'
 priority: P1
 category:

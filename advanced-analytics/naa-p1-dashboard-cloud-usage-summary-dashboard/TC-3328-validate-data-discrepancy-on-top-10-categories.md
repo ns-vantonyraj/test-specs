@@ -4,7 +4,7 @@ id: TC-3328
 title: Validate Data Discrepancy on Top 10 Categories by Application widget
 product: Advanced Analytics
 feature: NAA P1 Dashboard Cloud Usage Summary-Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

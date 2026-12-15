@@ -4,7 +4,7 @@ id: TC-2978
 title: 'Validate Filters on  # of Risky Applications by GDPR Level widget'
 product: Advanced Analytics
 feature: NAA P2 Dashboard GDPR Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

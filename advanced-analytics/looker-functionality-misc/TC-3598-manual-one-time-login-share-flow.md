@@ -4,7 +4,7 @@ id: TC-3598
 title: 'Manual: one-time-login share flow'
 product: Advanced Analytics
 feature: Looker functionality MISC
-component: unassigned
+component: looker-misc
 owner: '@ns-mhirwani'
 priority: P1
 category:

@@ -5,7 +5,7 @@ title: As a user, I should see the Rbac obfuscation File and object names settin
   looker
 product: Advanced Analytics
 feature: System & Integration Testing RBAC
-component: unassigned
+component: looker-integration
 owner: '@ns-mhirwani'
 priority: P1
 category:

@@ -4,7 +4,7 @@ id: TC-1365
 title: Verify scope with different custom queries with OR
 product: Advanced Analytics
 feature: System & Integration Testing RBACv2
-component: unassigned
+component: looker-integration
 owner: '@ns-mhirwani'
 priority: P1
 category:

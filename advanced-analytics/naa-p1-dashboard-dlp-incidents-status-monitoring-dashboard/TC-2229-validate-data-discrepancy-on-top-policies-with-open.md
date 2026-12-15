@@ -6,7 +6,7 @@ title: 'Validate Data Discrepancy on Top Policies With Open Incidents
   widget'
 product: Advanced Analytics
 feature: NAA P1 Dashboard DLP Incidents Status Monitoring  Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

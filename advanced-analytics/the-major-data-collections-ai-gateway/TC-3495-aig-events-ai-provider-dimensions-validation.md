@@ -4,7 +4,7 @@ id: TC-3495
 title: AIG Events - AI Provider Dimensions Validation
 product: Advanced Analytics
 feature: The Major Data Collections AI Gateway
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P1
 category:

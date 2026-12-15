@@ -4,7 +4,7 @@ id: TC-1604
 title: Previous Sensitivity Label Instance
 product: Advanced Analytics
 feature: Deprecated
-component: unassigned
+component: deprecated
 owner: '@ns-mhirwani'
 priority: P2
 category:

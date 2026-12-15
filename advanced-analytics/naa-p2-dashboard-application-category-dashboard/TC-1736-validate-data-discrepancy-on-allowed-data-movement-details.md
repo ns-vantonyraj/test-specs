@@ -4,7 +4,7 @@ id: TC-1736
 title: "Validate Data Discrepancy on Allowed Data Movement Details\r\nwidget"
 product: Advanced Analytics
 feature: NAA P2 Dashboard Application Category Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

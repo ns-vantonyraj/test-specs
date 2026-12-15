@@ -4,7 +4,7 @@ id: TC-1203
 title: Cause failure in Looker VM
 product: Advanced Analytics
 feature: Negative Testing Negative Tests
-component: unassigned
+component: looker-negative
 owner: '@ns-mhirwani'
 priority: P1
 category:

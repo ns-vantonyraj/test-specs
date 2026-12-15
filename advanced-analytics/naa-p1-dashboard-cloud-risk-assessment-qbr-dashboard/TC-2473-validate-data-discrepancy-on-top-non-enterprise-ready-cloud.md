@@ -4,7 +4,7 @@ id: TC-2473
 title: Validate Data Discrepancy on Top Non Enterprise-Ready Cloud Categories by Uploads Widget
 product: Advanced Analytics
 feature: NAA P1 Dashboard Cloud Risk Assessment QBR-dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

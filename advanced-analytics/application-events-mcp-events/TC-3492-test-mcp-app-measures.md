@@ -4,7 +4,7 @@ id: TC-3492
 title: test_mcp_app_measures
 product: Advanced Analytics
 feature: Application Events MCP Events
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P2
 category:

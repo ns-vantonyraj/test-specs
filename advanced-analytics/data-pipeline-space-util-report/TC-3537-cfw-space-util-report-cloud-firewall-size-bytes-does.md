@@ -4,7 +4,7 @@ id: TC-3537
 title: CFW - space_util_report CLOUD-FIREWALL size_bytes does not exceed NETWORK size_bytes
 product: Advanced Analytics
 feature: Data Pipeline Space Util Report
-component: unassigned
+component: data-pipeline
 owner: '@ns-mhirwani'
 priority: P1
 category:

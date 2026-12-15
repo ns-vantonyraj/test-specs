@@ -4,7 +4,7 @@ id: TC-2787
 title: Validate Data Discrepancy on Top Unmanaged Apps breakdown by Activity, Risk, and Policy Action  widget
 product: Advanced Analytics
 feature: 'NAA P2 Dashboard Risk Management: Cloud Services Dashboard'
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

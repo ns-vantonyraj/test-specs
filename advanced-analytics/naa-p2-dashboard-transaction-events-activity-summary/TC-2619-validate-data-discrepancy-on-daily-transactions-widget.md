@@ -4,7 +4,7 @@ id: TC-2619
 title: Validate Data Discrepancy on Daily Transactions widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard Transaction Events - Activity Summary Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

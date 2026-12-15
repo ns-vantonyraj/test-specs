@@ -4,7 +4,7 @@ id: TC-3146
 title: Validate Scehdule Delivery functionality
 product: Advanced Analytics
 feature: NAA P2 Dashboard Ai Risk Assessment dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

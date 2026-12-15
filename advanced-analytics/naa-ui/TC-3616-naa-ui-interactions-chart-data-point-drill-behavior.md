@@ -4,7 +4,7 @@ id: TC-3616
 title: NAA UI interactions — chart data point drill behavior
 product: Advanced Analytics
 feature: NAA UI
-component: unassigned
+component: naa-ui
 owner: '@ns-mhirwani'
 priority: P1
 category:

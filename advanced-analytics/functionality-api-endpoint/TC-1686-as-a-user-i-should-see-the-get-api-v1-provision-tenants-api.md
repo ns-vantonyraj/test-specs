@@ -5,7 +5,7 @@ title: As a user, I should see the GET /api/v1/provision/tenants  /api/v1/provis
   provisioned tenant Ids
 product: Advanced Analytics
 feature: Functionality API Endpoint
-component: unassigned
+component: naa-tenant-provisioner
 owner: '@ns-mhirwani'
 priority: P2
 category:

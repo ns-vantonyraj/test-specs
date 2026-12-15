@@ -4,7 +4,7 @@ id: TC-3566
 title: RBAC - APP group-scoped admin sees every usergroup member regardless of UPN casing
 product: Advanced Analytics
 feature: RBACv3 RBAC misc tests
-component: unassigned
+component: looker-integration
 owner: '@ns-mhirwani'
 priority: P2
 category:

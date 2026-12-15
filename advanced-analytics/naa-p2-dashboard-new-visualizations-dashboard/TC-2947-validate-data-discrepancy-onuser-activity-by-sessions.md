@@ -4,7 +4,7 @@ id: TC-2947
 title: Validate Data Discrepancy onUser Activity by Sessions, Applications and Total Bytes widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard New Visualizations Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

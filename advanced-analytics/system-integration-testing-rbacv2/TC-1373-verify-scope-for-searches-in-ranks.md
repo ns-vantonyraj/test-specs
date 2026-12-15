@@ -4,7 +4,7 @@ id: TC-1373
 title: Verify Scope for searches in Ranks
 product: Advanced Analytics
 feature: System & Integration Testing RBACv2
-component: unassigned
+component: looker-integration
 owner: '@ns-mhirwani'
 priority: P1
 category:

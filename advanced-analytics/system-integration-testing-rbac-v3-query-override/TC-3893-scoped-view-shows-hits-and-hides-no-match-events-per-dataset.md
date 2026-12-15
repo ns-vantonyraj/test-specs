@@ -4,7 +4,7 @@ id: TC-3893
 title: Scoped view shows hits and hides no-match events per dataset
 product: Advanced Analytics
 feature: System & Integration Testing RBAC V3 Query Override
-component: unassigned
+component: looker-integration
 owner: '@ns-mhirwani'
 priority: P2
 category:

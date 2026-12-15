@@ -4,7 +4,7 @@ id: TC-1205
 title: Test with synthetic data which does not match the schema in BQ
 product: Advanced Analytics
 feature: Negative Testing Negative Tests
-component: unassigned
+component: looker-negative
 owner: '@ns-mhirwani'
 priority: P1
 category:

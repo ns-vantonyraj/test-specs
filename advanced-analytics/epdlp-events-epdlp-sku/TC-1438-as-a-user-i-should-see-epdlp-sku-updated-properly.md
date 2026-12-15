@@ -4,7 +4,7 @@ id: TC-1438
 title: As a user I should see EPDLP SKU updated properly
 product: Advanced Analytics
 feature: EPDLP Events EPDLP SKU
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P1
 category:

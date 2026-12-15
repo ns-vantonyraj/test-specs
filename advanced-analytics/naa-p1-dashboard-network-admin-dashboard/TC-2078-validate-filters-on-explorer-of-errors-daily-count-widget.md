@@ -4,7 +4,7 @@ id: TC-2078
 title: 'Validate Filters on explorer of # Errors Daily Count widget'
 product: Advanced Analytics
 feature: NAA P1 Dashboard Network Admin-Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

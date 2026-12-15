@@ -4,7 +4,7 @@ id: TC-1945
 title: Validate Data Discrepancy on Sessions Widget
 product: Advanced Analytics
 feature: NAA P1 Dashboard Private Application Overview-dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

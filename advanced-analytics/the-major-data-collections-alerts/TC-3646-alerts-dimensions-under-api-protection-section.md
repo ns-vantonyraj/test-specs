@@ -4,7 +4,7 @@ id: TC-3646
 title: Alerts - Dimensions under API protection Section
 product: Advanced Analytics
 feature: The Major Data Collections Alerts
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P2
 category:

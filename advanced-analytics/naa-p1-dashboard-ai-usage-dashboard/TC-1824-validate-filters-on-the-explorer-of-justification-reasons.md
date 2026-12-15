@@ -6,7 +6,7 @@ title: 'Validate Filters on the explorer of Justification Reasons
   widget'
 product: Advanced Analytics
 feature: NAA P1 Dashboard AI Usage dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

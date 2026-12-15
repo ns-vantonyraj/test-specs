@@ -4,7 +4,7 @@ id: TC-1150
 title: users-category-app-cci
 product: Advanced Analytics
 feature: Pivot / Double Ranks Page events - Double ranks
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P1
 category:

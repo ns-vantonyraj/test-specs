@@ -6,7 +6,7 @@ title: 'Validate Data Discrepancy on Bulk Download Details
   widget'
 product: Advanced Analytics
 feature: NAA P1 Dashboard User Behavior Analytics (UBA) Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

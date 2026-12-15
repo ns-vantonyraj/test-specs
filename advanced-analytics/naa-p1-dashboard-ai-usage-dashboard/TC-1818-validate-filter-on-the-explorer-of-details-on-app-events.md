@@ -6,7 +6,7 @@ title: 'Validate Filter on the explorer of Details on App Events
   widget'
 product: Advanced Analytics
 feature: NAA P1 Dashboard AI Usage dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

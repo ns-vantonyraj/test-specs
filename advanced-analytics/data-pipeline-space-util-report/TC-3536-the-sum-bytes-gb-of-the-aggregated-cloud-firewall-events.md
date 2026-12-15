@@ -4,7 +4,7 @@ id: TC-3536
 title: The sum_bytes_gb of the aggregated CLOUD-FIREWALL events is non-zero
 product: Advanced Analytics
 feature: Data Pipeline Space Util Report
-component: unassigned
+component: data-pipeline
 owner: '@ns-mhirwani'
 priority: P3
 category:

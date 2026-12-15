@@ -4,7 +4,7 @@ id: TC-2006
 title: Validate Filters on Private Access Status Widget
 product: Advanced Analytics
 feature: NAA P1 Dashboard Device Client Overview-Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

@@ -4,7 +4,7 @@ id: TC-2859
 title: 'Validate Data Discrepancy on Total #Passed Findings widget'
 product: Advanced Analytics
 feature: NAA P2 Dashboard SaaS Security Posture Management Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

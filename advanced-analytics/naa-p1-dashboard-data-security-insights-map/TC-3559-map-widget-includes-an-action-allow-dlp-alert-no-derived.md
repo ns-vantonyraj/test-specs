@@ -4,7 +4,7 @@ id: TC-3559
 title: Map widget includes an action='allow' DLP alert (no derived_action exclusion)
 product: Advanced Analytics
 feature: NAA P1 Dashboard Data Security Insights Map
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

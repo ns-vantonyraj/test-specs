@@ -4,7 +4,7 @@ id: TC-1216
 title: Tests for deleting a rule
 product: Advanced Analytics
 feature: The Major Data Collections SSPM
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P2
 category:

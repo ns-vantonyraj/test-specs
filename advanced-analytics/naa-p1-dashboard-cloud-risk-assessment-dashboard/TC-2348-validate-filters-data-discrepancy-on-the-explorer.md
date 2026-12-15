@@ -6,7 +6,7 @@ title: 'Validate Filters Data Discrepancy on the explorer of Downloads by CCL
   widget'
 product: Advanced Analytics
 feature: NAA P1 Dashboard Cloud Risk Assessment-Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

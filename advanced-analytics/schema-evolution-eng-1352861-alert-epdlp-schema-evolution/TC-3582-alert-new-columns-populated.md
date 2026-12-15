@@ -4,7 +4,7 @@ id: TC-3582
 title: Alert new columns populated
 product: Advanced Analytics
 feature: Schema Evolution ENG-1352861 alert&epdlp schema evolution
-component: unassigned
+component: schema-evolution
 owner: '@ns-mhirwani'
 priority: P1
 category:

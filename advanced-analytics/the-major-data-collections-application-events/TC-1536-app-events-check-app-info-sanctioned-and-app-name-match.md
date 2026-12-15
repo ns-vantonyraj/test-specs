@@ -4,7 +4,7 @@ id: TC-1536
 title: App Events - Check app info sanctioned and app name match to the app info db
 product: Advanced Analytics
 feature: The Major Data Collections Application Events
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P3
 category:

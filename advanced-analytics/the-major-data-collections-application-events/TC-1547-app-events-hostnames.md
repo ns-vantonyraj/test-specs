@@ -4,7 +4,7 @@ id: TC-1547
 title: 'App Events - # Hostnames'
 product: Advanced Analytics
 feature: The Major Data Collections Application Events
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P2
 category:

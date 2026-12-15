@@ -4,7 +4,7 @@ id: TC-1753
 title: As a user, I should see the user group match to the user name on Client Status Events
 product: Advanced Analytics
 feature: System & Integration Testing User Groups
-component: unassigned
+component: looker-integration
 owner: '@ns-mhirwani'
 priority: P2
 category:

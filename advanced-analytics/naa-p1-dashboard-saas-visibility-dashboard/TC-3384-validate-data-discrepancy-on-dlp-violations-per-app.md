@@ -4,7 +4,7 @@ id: TC-3384
 title: Validate Data Discrepancy on DLP Violations per App Instance widget
 product: Advanced Analytics
 feature: NAA P1 Dashboard SaaS Visibility Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

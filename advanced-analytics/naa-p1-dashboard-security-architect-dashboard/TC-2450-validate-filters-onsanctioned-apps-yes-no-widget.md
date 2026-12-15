@@ -6,7 +6,7 @@ title: 'Validate Filters onSanctioned Apps (Yes/No)
   widget'
 product: Advanced Analytics
 feature: NAA P1 Dashboard Security Architect Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

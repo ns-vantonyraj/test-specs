@@ -4,7 +4,7 @@ id: TC-1956
 title: Validate Filters on Application Ports Discovered widget
 product: Advanced Analytics
 feature: NAA P1 Dashboard Private Application Overview-dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

@@ -4,7 +4,7 @@ id: TC-3581
 title: RBAC user-OU change - OU propagates to the per-tenant userou iceberg table in the latest DAG snapshot
 product: Advanced Analytics
 feature: RBACv3 Usergroups
-component: unassigned
+component: looker-integration
 owner: '@ns-mhirwani'
 priority: P2
 category:

@@ -4,7 +4,7 @@ id: TC-3615
 title: NAA UI interactions — Transaction Events filter operator restriction (W2 witness)
 product: Advanced Analytics
 feature: NAA UI
-component: unassigned
+component: naa-ui
 owner: '@ns-mhirwani'
 priority: P1
 category:

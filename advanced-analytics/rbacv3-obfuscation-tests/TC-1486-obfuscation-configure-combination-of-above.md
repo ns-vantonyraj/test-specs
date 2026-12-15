@@ -4,7 +4,7 @@ id: TC-1486
 title: Obfuscation - configure combination of above
 product: Advanced Analytics
 feature: RBACv3 Obfuscation Tests
-component: unassigned
+component: looker-integration
 owner: '@ns-mhirwani'
 priority: P2
 category:

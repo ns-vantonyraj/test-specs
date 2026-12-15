@@ -4,7 +4,7 @@ id: TC-3624
 title: dlpMatchInfo and dlpRules schema fields are parsed on incident rows
 product: Advanced Analytics
 feature: The Major Data Collections Incident Events
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P1
 category:

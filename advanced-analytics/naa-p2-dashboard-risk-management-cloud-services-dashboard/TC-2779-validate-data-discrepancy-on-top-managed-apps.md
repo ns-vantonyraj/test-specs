@@ -4,7 +4,7 @@ id: TC-2779
 title: Validate Data Discrepancy on Top Managed Apps with Downloads to Unmanaged Devices widget
 product: Advanced Analytics
 feature: 'NAA P2 Dashboard Risk Management: Cloud Services Dashboard'
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

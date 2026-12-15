@@ -4,7 +4,7 @@ id: TC-1549
 title: 'Page Events - Measures - # Hostnames'
 product: Advanced Analytics
 feature: The Major Data Collections Page Events
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P2
 category:

@@ -4,7 +4,7 @@ id: TC-1648
 title: Incident Events - Measures - Formatted Measures
 product: Advanced Analytics
 feature: The Major Data Collections Incident Events
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P2
 category:

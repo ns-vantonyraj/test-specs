@@ -4,7 +4,7 @@ id: TC-1461
 title: As a user, I should see the endpoint event dlp_incident_id match to the incident events
 product: Advanced Analytics
 feature: EPDLP Events MISC
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P3
 category:

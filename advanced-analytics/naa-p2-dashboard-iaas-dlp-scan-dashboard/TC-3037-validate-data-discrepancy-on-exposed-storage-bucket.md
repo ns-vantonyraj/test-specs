@@ -4,7 +4,7 @@ id: TC-3037
 title: Validate Data Discrepancy on Exposed Storage Bucket Subtotal Chart widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard IaaS DLP Scan Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

@@ -4,7 +4,7 @@ id: TC-1342
 title: Alerts - the src_geo_location should not return null
 product: Advanced Analytics
 feature: The Major Data Collections Alerts
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P1
 category:

@@ -4,7 +4,7 @@ id: TC-3548
 title: Device -  Tests for device_classification_custom_status attribute under General
 product: Advanced Analytics
 feature: The Major Data Collections Device Events a.k.a Client Status Events
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P3
 category:

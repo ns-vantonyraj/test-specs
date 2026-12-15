@@ -4,7 +4,7 @@ id: TC-1552
 title: 'App Events - # Sessions'
 product: Advanced Analytics
 feature: The Major Data Collections Application Events
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P2
 category:

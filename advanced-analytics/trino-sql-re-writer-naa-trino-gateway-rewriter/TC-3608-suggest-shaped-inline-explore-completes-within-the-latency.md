@@ -4,7 +4,7 @@ id: TC-3608
 title: Suggest-shaped inline explore completes within the latency budget
 product: Advanced Analytics
 feature: Trino SQL Re-Writer NAA Trino Gateway Rewriter
-component: unassigned
+component: trino-sql-rewriter
 owner: '@ns-mhirwani'
 priority: P2
 category:

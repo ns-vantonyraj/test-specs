@@ -4,7 +4,7 @@ id: TC-1184
 title: Attributes under DLP Section
 product: Advanced Analytics
 feature: The Major Data Collections Incident Events
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P3
 category:

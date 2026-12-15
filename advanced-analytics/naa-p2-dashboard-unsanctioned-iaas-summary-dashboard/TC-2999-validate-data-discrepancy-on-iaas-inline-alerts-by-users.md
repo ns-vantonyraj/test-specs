@@ -5,7 +5,7 @@ title: "Validate Data Discrepancy on IaaS Inline Alerts by Users, Applications, 
   \ \nwidget"
 product: Advanced Analytics
 feature: NAA P2 Dashboard Unsanctioned IaaS Summary dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

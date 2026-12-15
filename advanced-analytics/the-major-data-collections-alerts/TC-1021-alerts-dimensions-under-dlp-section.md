@@ -4,7 +4,7 @@ id: TC-1021
 title: Alerts - Dimensions under DLP Section
 product: Advanced Analytics
 feature: The Major Data Collections Alerts
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P3
 category:

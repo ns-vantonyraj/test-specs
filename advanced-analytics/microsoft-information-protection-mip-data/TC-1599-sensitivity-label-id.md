@@ -4,7 +4,7 @@ id: TC-1599
 title: Sensitivity Label ID
 product: Advanced Analytics
 feature: Microsoft Information Protection MIP Data
-component: unassigned
+component: mip-enrichment
 owner: '@ns-mhirwani'
 priority: P2
 category:

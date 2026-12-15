@@ -4,7 +4,7 @@ id: TC-2394
 title: 'Validate Filters on # Users with Bulk Download Alerts  Widget'
 product: Advanced Analytics
 feature: NAA P1 Dashboard Insider Threat Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

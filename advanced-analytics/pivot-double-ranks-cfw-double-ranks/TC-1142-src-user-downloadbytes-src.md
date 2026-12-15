@@ -4,7 +4,7 @@ id: TC-1142
 title: src-user-#downloadbytes-src
 product: Advanced Analytics
 feature: Pivot / Double Ranks CFW Double Ranks
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P1
 category:

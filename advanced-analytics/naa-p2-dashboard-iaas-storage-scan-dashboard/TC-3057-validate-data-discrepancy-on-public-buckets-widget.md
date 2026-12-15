@@ -6,7 +6,7 @@ title: 'Validate Data Discrepancy on Public Buckets
   widget'
 product: Advanced Analytics
 feature: NAA P2 Dashboard IaaS Storage Scan Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

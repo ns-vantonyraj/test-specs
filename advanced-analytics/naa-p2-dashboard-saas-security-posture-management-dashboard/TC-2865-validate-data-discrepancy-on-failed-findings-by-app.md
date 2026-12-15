@@ -4,7 +4,7 @@ id: TC-2865
 title: Validate Data Discrepancy on Failed Findings by App and Severity widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard SaaS Security Posture Management Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

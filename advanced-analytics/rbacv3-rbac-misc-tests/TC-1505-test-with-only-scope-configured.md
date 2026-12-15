@@ -4,7 +4,7 @@ id: TC-1505
 title: Test with only scope configured
 product: Advanced Analytics
 feature: RBACv3 RBAC misc tests
-component: unassigned
+component: looker-integration
 owner: '@ns-mhirwani'
 priority: P1
 category:

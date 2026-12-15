@@ -4,7 +4,7 @@ id: TC-2158
 title: Validate Filters on the explorer of Top 10 File Types widget
 product: Advanced Analytics
 feature: NAA P1 Dashboard Threat Protection -Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

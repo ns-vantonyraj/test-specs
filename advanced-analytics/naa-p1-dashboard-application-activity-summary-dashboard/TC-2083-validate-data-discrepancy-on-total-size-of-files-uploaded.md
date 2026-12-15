@@ -4,7 +4,7 @@ id: TC-2083
 title: Validate Data Discrepancy on Total Size of Files Uploaded/Downloaded widget
 product: Advanced Analytics
 feature: NAA P1 Dashboard Application Activity Summary_Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

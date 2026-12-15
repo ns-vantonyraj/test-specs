@@ -4,7 +4,7 @@ id: TC-2912
 title: Validate Filters on Events with Alerts by Type widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard Transaction Events Insights Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

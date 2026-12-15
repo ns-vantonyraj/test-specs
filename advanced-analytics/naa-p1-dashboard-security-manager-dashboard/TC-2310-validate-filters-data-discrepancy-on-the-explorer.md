@@ -7,7 +7,7 @@ title: 'Validate Filters Data Discrepancy on the explorer of Categories &amp; Ac
   widget'
 product: Advanced Analytics
 feature: NAA P1 Dashboard Security Manager-Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

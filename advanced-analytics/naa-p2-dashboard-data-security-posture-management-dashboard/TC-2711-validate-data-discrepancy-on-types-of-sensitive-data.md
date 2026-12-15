@@ -4,7 +4,7 @@ id: TC-2711
 title: Validate Data Discrepancy on Types of sensitive data detected widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard Data Security Posture Management Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

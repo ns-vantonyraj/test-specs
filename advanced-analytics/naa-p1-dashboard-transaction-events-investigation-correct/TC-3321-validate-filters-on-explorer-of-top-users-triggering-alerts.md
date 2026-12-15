@@ -4,7 +4,7 @@ id: TC-3321
 title: Validate Filters on explorer of Top Users Triggering Alerts widget
 product: Advanced Analytics
 feature: NAA P1 Dashboard Transaction Events Investigation - correct
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

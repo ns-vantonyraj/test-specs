@@ -4,7 +4,7 @@ id: TC-3620
 title: usb_device column is parsed for incident events
 product: Advanced Analytics
 feature: The Major Data Collections Incident Events
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P1
 category:

@@ -4,7 +4,7 @@ id: TC-3629
 title: 'Alert schema: the 55 new columns carry ingested values'
 product: Advanced Analytics
 feature: Schema Evolution ENG-1416342 alert table 55 fields (schema evolution)
-component: unassigned
+component: schema-evolution
 owner: '@ns-mhirwani'
 priority: P1
 category:

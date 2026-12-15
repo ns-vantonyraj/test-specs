@@ -4,7 +4,7 @@ id: TC-3472
 title: Test owasp_llm_top10_risks dimension
 product: Advanced Analytics
 feature: Alerts AI Security Guardrails
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P3
 category:

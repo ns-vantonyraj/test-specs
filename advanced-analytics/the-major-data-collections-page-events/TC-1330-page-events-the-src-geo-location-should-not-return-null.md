@@ -4,7 +4,7 @@ id: TC-1330
 title: Page events - the src_geo_location should not return null
 product: Advanced Analytics
 feature: The Major Data Collections Page Events
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P1
 category:

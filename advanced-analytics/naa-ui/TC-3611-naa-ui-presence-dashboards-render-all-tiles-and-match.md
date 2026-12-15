@@ -4,7 +4,7 @@ id: TC-3611
 title: NAA UI presence — dashboards render all tiles and match baselines
 product: Advanced Analytics
 feature: NAA UI
-component: unassigned
+component: naa-ui
 owner: '@ns-mhirwani'
 priority: P1
 category:

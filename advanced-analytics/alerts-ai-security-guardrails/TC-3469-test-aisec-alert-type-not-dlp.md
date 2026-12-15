@@ -4,7 +4,7 @@ id: TC-3469
 title: Test aisec_alert_type_not_dlp
 product: Advanced Analytics
 feature: Alerts AI Security Guardrails
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P2
 category:

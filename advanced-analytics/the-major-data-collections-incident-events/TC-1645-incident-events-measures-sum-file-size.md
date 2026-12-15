@@ -4,7 +4,7 @@ id: TC-1645
 title: Incident Events - Measures - Sum - File Size
 product: Advanced Analytics
 feature: The Major Data Collections Incident Events
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P2
 category:

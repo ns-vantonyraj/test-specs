@@ -4,7 +4,7 @@ id: TC-2976
 title: Validate Filters on Applications accessed from outside of EU widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard GDPR Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

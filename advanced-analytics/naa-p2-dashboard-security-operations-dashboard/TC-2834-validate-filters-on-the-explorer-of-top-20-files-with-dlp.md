@@ -4,7 +4,7 @@ id: TC-2834
 title: Validate Filters on the explorer of Top 20 Files with DLP Violations widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard Security Operations Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

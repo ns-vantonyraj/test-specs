@@ -4,7 +4,7 @@ id: TC-3101
 title: Validate Data Discrepancy on Top 10 Organization Unit Using Risky AI Apps widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard Ai Risk Assessment dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

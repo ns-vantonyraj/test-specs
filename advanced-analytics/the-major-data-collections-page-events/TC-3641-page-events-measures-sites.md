@@ -4,7 +4,7 @@ id: TC-3641
 title: 'Page Events - Measures - #Sites'
 product: Advanced Analytics
 feature: The Major Data Collections Page Events
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P2
 category:

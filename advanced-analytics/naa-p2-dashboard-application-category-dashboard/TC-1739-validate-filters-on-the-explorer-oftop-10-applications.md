@@ -4,7 +4,7 @@ id: TC-1739
 title: 'Validate Filters on the explorer ofTop 10 Applications by # Alerts widget'
 product: Advanced Analytics
 feature: NAA P2 Dashboard Application Category Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

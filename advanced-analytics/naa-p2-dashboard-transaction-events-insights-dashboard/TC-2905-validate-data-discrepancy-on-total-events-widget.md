@@ -4,7 +4,7 @@ id: TC-2905
 title: 'Validate Data Discrepancy on Total # Events widget'
 product: Advanced Analytics
 feature: NAA P2 Dashboard Transaction Events Insights Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

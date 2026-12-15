@@ -4,7 +4,7 @@ id: TC-1588
 title: Encryption Status
 product: Advanced Analytics
 feature: Microsoft Information Protection MIP Data
-component: unassigned
+component: mip-enrichment
 owner: '@ns-mhirwani'
 priority: P2
 category:

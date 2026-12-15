@@ -4,7 +4,7 @@ id: TC-1815
 title: "Validate Data Discrepancy on Top 20 User Groups with High AI Usage\r\nwidget"
 product: Advanced Analytics
 feature: NAA P1 Dashboard AI Usage dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

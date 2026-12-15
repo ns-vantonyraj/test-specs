@@ -4,7 +4,7 @@ id: TC-3208
 title: Validate Download PDF functionality
 product: Advanced Analytics
 feature: NAA P1 Dashboard User Investigation Dashboard - correct
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

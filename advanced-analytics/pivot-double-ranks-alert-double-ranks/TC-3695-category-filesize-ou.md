@@ -4,7 +4,7 @@ id: TC-3695
 title: category-filesize-ou
 product: Advanced Analytics
 feature: Pivot / Double Ranks Alert - Double Ranks
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P2
 category:

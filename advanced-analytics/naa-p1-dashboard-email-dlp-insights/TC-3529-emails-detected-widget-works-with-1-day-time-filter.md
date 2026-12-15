@@ -4,7 +4,7 @@ id: TC-3529
 title: Emails Detected widget works with 1-day time filter
 product: Advanced Analytics
 feature: NAA P1 Dashboard Email DLP Insights
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

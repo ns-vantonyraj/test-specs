@@ -4,7 +4,7 @@ id: TC-3473
 title: Test aisec_multiple_alerts_single_prompt
 product: Advanced Analytics
 feature: Alerts AI Security Guardrails
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P2
 category:

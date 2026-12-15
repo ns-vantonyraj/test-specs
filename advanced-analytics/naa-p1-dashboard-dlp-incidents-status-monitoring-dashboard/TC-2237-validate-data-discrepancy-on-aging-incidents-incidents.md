@@ -6,7 +6,7 @@ title: 'Validate Data Discrepancy on Aging Incidents - Incidents Not Updated &gt
   widget'
 product: Advanced Analytics
 feature: NAA P1 Dashboard DLP Incidents Status Monitoring  Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

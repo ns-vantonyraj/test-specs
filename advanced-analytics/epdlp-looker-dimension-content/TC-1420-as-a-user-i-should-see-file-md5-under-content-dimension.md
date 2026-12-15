@@ -4,7 +4,7 @@ id: TC-1420
 title: As a user I should see File MD5  under content dimension
 product: Advanced Analytics
 feature: EPDLP Looker dimension content
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P3
 category:

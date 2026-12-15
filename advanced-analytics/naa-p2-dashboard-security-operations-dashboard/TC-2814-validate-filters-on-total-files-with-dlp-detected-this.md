@@ -4,7 +4,7 @@ id: TC-2814
 title: Validate Filters on Total Files with DLP detected this period widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard Security Operations Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

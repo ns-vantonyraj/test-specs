@@ -4,7 +4,7 @@ id: TC-3606
 title: Wide-range explore query is not narrowed to the default window
 product: Advanced Analytics
 feature: Trino SQL Re-Writer NAA Trino Gateway Rewriter
-component: unassigned
+component: trino-sql-rewriter
 owner: '@ns-mhirwani'
 priority: P1
 category:

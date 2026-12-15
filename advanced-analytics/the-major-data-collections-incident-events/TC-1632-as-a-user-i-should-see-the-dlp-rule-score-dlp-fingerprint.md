@@ -4,7 +4,7 @@ id: TC-1632
 title: As a user, I should see the dlp_rule_score/dlp_fingerprint_score cast Long even provide integer
 product: Advanced Analytics
 feature: The Major Data Collections Incident Events
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P2
 category:

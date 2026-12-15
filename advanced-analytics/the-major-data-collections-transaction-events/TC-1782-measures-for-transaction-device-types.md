@@ -4,7 +4,7 @@ id: TC-1782
 title: 'Measures for transaction #Device Types'
 product: Advanced Analytics
 feature: The Major Data Collections Transaction events
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P1
 category:

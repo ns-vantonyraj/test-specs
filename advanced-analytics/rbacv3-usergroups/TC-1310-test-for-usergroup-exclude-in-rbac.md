@@ -4,7 +4,7 @@ id: TC-1310
 title: Test for Usergroup exclude in RBAC
 product: Advanced Analytics
 feature: RBACv3 Usergroups
-component: unassigned
+component: looker-integration
 owner: '@ns-mhirwani'
 priority: P1
 category:

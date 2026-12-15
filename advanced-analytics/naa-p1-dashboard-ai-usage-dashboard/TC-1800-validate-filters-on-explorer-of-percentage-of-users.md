@@ -4,7 +4,7 @@ id: TC-1800
 title: Validate Filters on explorer of Percentage of Users accessing AI apps widget
 product: Advanced Analytics
 feature: NAA P1 Dashboard AI Usage dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

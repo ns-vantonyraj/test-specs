@@ -4,7 +4,7 @@ id: TC-3078
 title: "Validate Filters on  IaaS Alerts Heat Map - Accounts x Resource Category\n widget"
 product: Advanced Analytics
 feature: NAA P2 Dashboard IaaS CSA Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

@@ -4,7 +4,7 @@ id: TC-1683
 title: As a user, I should see tenant table schema expected created.
 product: Advanced Analytics
 feature: Deprecated
-component: unassigned
+component: deprecated
 owner: '@ns-mhirwani'
 priority: P2
 category:

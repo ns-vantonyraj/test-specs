@@ -4,7 +4,7 @@ id: TC-3371
 title: Validate Filters Data Discrepancy on Top 20 Users with DLP Violations widget
 product: Advanced Analytics
 feature: NAA P1 Dashboard Data Protection Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

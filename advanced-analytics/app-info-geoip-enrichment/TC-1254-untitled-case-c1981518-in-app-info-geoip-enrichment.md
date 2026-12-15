@@ -4,7 +4,7 @@ id: TC-1254
 title: Untitled case C1981518 in App Info/GeoIP enrichment
 product: Advanced Analytics
 feature: App Info/GeoIP enrichment
-component: unassigned
+component: looker-integration
 owner: '@ns-mhirwani'
 priority: P1
 category:

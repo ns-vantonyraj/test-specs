@@ -4,7 +4,7 @@ id: TC-3546
 title: Tenant deletion should go through new event based path for deprovision
 product: Advanced Analytics
 feature: NAA Tenant Provisioner Event Driven Tenant Creatoin
-component: unassigned
+component: naa-tenant-provisioner
 owner: '@ns-mhirwani'
 priority: P2
 category:

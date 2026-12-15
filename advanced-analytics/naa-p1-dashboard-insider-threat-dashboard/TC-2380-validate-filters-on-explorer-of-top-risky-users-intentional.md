@@ -4,7 +4,7 @@ id: TC-2380
 title: Validate Filters on explorer of Top Risky Users - Intentional Risky Behavior Widget
 product: Advanced Analytics
 feature: NAA P1 Dashboard Insider Threat Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

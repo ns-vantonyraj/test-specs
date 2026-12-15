@@ -4,7 +4,7 @@ id: TC-2010
 title: Validate Filters on Client Version Update Trend Widget
 product: Advanced Analytics
 feature: NAA P1 Dashboard Device Client Overview-Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

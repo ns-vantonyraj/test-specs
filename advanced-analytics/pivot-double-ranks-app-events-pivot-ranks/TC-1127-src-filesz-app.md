@@ -4,7 +4,7 @@ id: TC-1127
 title: src-filesz-app
 product: Advanced Analytics
 feature: Pivot / Double Ranks App events - Pivot Ranks
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P2
 category:

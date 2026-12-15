@@ -4,7 +4,7 @@ id: TC-3110
 title: Validate Filters on AI Apps Used by CCL Score  widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard Ai Risk Assessment dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

@@ -4,7 +4,7 @@ id: TC-1881
 title: Validate Download PDF functionality
 product: Advanced Analytics
 feature: NAA P1 Dashboard Category Summary-dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

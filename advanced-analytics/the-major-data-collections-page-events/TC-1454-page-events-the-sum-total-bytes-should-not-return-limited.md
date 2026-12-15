@@ -4,7 +4,7 @@ id: TC-1454
 title: Page events - the sum_total_bytes should not return limited count
 product: Advanced Analytics
 feature: The Major Data Collections Page Events
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P2
 category:

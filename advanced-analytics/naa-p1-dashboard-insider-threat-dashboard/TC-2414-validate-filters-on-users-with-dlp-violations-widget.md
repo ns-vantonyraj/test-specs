@@ -4,7 +4,7 @@ id: TC-2414
 title: Validate Filters on Users with DLP Violations Widget
 product: Advanced Analytics
 feature: NAA P1 Dashboard Insider Threat Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

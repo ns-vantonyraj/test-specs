@@ -4,7 +4,7 @@ id: TC-2899
 title: Validate Data Discrepancy on Disabled Accounts in Use (Past 7 days) widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard Data Governance & Privacy Dashboard Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

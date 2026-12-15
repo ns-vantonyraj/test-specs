@@ -4,7 +4,7 @@ id: TC-3157
 title: 'Section 3: Verify "Advanced Analytics Top Dashboards" Link Functionality'
 product: Advanced Analytics
 feature: NAA P2 Dashboard Advanced Analytics Training Resources
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P1
 category:

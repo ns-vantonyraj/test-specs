@@ -4,7 +4,7 @@ id: TC-3366
 title: "Validate Data Discrepancy onTrend of # DLP Alerts by Top 5 Destination Countries \nwidget"
 product: Advanced Analytics
 feature: NAA P1 Dashboard Data Protection Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:

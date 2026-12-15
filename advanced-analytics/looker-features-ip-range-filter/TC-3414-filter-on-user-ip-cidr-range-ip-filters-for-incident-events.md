@@ -4,7 +4,7 @@ id: TC-3414
 title: Filter on User IP CIDR Range IP Filters for Incident Events
 product: Advanced Analytics
 feature: Looker Features IP Range Filter
-component: unassigned
+component: looker-events
 owner: '@ns-mhirwani'
 priority: P2
 category:

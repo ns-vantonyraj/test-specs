@@ -4,7 +4,7 @@ id: TC-3605
 title: information_schema metadata query is not rewritten
 product: Advanced Analytics
 feature: Trino SQL Re-Writer NAA Trino Gateway Rewriter
-component: unassigned
+component: trino-sql-rewriter
 owner: '@ns-mhirwani'
 priority: P1
 category:

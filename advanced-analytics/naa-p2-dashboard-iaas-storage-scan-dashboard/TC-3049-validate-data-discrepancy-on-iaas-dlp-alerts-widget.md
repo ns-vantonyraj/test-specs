@@ -4,7 +4,7 @@ id: TC-3049
 title: Validate Data Discrepancy on IaaS - DLP Alerts widget
 product: Advanced Analytics
 feature: NAA P2 Dashboard IaaS Storage Scan Dashboard
-component: unassigned
+component: looker-dashboards
 owner: '@ns-mhirwani'
 priority: P2
 category:
