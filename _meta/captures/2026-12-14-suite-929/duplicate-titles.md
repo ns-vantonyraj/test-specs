@@ -8,7 +8,8 @@
 | distinct | 105 | the steps differ — different tests sharing a careless title |
 | no-content | 26 | no steps recorded — nothing to compare |
 
-Report only. Nothing here has been merged, renamed, or deprecated.
+Report only — the listing below changes nothing. What was later retired from
+the merge groups is recorded under **Decisions** at the end of this file.
 
 ## merge — 6 group(s)
 
