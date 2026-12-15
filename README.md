@@ -13,9 +13,8 @@ this repo without reading Python.
 <product>/<feature>/TC-xxxx-<slug>.md   specs — human and PR owned
 _meta/products.yaml                     product -> owner, TC id range, TestRail suites
 _meta/testrail-map.yaml                 TestRail custom fields -> frontmatter
-_migration/testrail/<date>/cases.json   frozen TestRail snapshot
-_migration/mapping.json                 TestRail id -> TC id -> test refs
-_migration/review-queue.md              decisions below the confidence threshold
+_meta/captures/<date>-suite-<id>/       frozen TestRail snapshot, reconcile evidence
+_meta/reports/                          dedup and other analysis — regenerable, never applied
 _status/<TC>.json                       per-run state, written by CI
 ```
 
@@ -47,5 +46,17 @@ this repo.
 
 ## Status
 
-M1 scaffold. One worked example in `examples/`. The suite 929 import has not
-run yet.
+Suite 929 (Advanced Analytics) is imported: **2,900 specs** across 158 feature
+folders — 686 automated, 2,173 manual-backlog, 41 not-automatable. Reconciled
+against the code index, 668 automation claims are backed by a bound test, 2,164
+cases are automatable with nothing binding them, and 14 claims have no test
+behind them at all.
+
+Two things are deliberately unfinished: every spec still carries the
+placeholder `owner: '@ns-qlo'` and `component: unassigned`, and
+`_meta/products.yaml` is marked PROVISIONAL until the owning teams confirm the
+suite-to-product mapping. Until then, no one is accountable for a specific
+spec.
+
+`examples/example-spec.md` is documentation and is deliberately outside the
+`TC-*.md` glob, so it is not validated by CI.
