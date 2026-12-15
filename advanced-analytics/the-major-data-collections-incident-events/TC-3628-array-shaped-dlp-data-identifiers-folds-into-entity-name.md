@@ -10,9 +10,13 @@ priority: P1
 category:
 - functional
 test_layer: api
-automation_status: not-automatable
+automation_status: deprecated
 not_automatable_reason: TestRail marks this case not automatable (custom_automatable=0); the original
   reason was not recorded.
+deprecated:
+  reason: 'duplicate of TC-3621'
+  since: '2026-12-15'
+  superseded_by: TC-3621
 automation:
   test_refs: []
 traceability:

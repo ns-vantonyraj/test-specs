@@ -170,3 +170,28 @@ No steps anywhere in the group. Decide whether each is stale or merely undocumen
 | 24 | Looker functionality > Events > Looker Features > Pivot / Double Ranks > NPA (Network) Pivot ranks | npa-category-app-blocked-cate | C51318723 (TC-3714) · automated<br>C51319122 (TC-3845) · manual-backlog |
 | 25 | Looker functionality > Events > Looker Features > Pivot / Double Ranks > NPA (Network) Pivot ranks | npa-category-src-src | C51318725 (TC-3716) · automated<br>C51319124 (TC-3847) · manual-backlog |
 | 26 | Looker functionality > Events > Looker Features > Pivot / Double Ranks > NPA (Network) Pivot ranks | npa-domain-site-user-domain-site | C51318743 (TC-3719) · automated<br>C51319127 (TC-3850) · manual-backlog |
+
+## Decisions — 2026-12-15
+
+The six merge groups above were retired with `rail2git supersede`. No TestRail
+access was needed to decide: within a merge group the steps and the title are
+identical, so a later TestRail id is a copy of the earlier one. **The earliest
+case survives; every later case in the group is retired into it.**
+
+| group | survivor | retired | how |
+|---:|---|---|---|
+| 1 | C2397745 (TC-1587) | C2397755 (TC-1597), C2397765 (TC-1607) | already deprecated — `superseded_by` added, reason and date kept |
+| 2 | C2462390 (TC-2083) | C2462394 (TC-2087) | deprecated as duplicate |
+| 3 | C2462567 (TC-2151) | C2462585 (TC-2169) | deprecated as duplicate |
+| 4 | C2462577 (TC-2161) | C2462631 (TC-2215) | deprecated as duplicate |
+| 5 | C51096790 (TC-3621) | C51096797 (TC-3628) | deprecated as duplicate |
+| 6 | C51096789 (TC-3620) | C51096796 (TC-3627) | deprecated as duplicate |
+
+A retired spec stays in the store with `automation_status: deprecated` and
+`deprecated.superseded_by` naming the survivor, so nothing is lost and the link
+is machine-readable. If a group turns out to hold two genuinely different
+tests, revert the one commit and give them distinct titles instead.
+
+The 105 `distinct` and 26 `no-content` groups are untouched: distinct steps mean
+two real tests that need two titles, and no-content cases have nothing to
+compare until steps are recorded (tracked by the `needs-steps` tag).

@@ -14,6 +14,7 @@ automation_status: deprecated
 deprecated:
   reason: 'TestRail Deprecated section'
   since: '2026-11-26'
+  superseded_by: TC-1587
 automation:
   test_refs: []
 traceability:

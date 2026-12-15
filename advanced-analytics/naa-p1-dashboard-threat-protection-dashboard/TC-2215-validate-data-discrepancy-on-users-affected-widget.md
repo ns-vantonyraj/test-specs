@@ -12,7 +12,11 @@ priority: P2
 category:
 - functional
 test_layer: e2e
-automation_status: manual-backlog
+automation_status: deprecated
+deprecated:
+  reason: 'duplicate of TC-2161'
+  since: '2026-12-15'
+  superseded_by: TC-2161
 automation:
   test_refs: []
 traceability:
